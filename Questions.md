@@ -1,8 +1,3 @@
----
-layout: post
-title: "Qs"
----
-
 (These are some questions, which may well be already addressed in the
 literature, I haven't checked.)
 
