@@ -59,7 +59,7 @@ issue? Can foragers be dynamic?
 If [certain mental traits](https://www.primalpoly.com/the-mating-mind) are
 Zahavian signals that indicate computational resources, does this, pace Miller,
 predict asymmetry in cognitive abilities between the sex that signals and the
-sex that chooses, assuming $$P \neq NP$$?
+sex that chooses, assuming **P** ≠ **NP**?
 
 In Japan, finding a defendant not guilty is culturally frowned upon, and
 the consequences of this are predictably bizarre; see
