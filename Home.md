@@ -1,1 +1,3 @@
-[Hansonian Questions](Hansonian-Questions)
+[Short musings](Short-musings)
+
+[Hansonian questions](Hansonian-questions)
