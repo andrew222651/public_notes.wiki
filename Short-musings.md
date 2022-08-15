@@ -38,7 +38,7 @@ The Enlightenment was about such ideas: approaching economic problems
 rationally where previously no one realized there was a problem.
 
 The rapid decision-making abilities of basketball and soccer players impress me
-as much as the physical.
+as much as their physical skills.
 
 "Up to 40%" of travelers from developed to developing countries get travelers'
 diarrhea; "in the normal population 1% to 2% of persons per year will develop
