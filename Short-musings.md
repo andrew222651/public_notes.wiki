@@ -54,3 +54,6 @@ complexity. Or, to put it even more succinctly, algebraists like lambda calculus
 and analysts like Turing machines.
 
 I'm not sure why placebos aren't used more in health care.
+
+During retirement, write a memoir to be read by your descendants
+if no one else.
