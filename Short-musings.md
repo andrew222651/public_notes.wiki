@@ -57,3 +57,5 @@ I'm not sure why placebos aren't used more in health care.
 
 During retirement, write a memoir to be read by your descendants
 if no one else.
+
+There are too many programming languages.
