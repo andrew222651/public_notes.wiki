@@ -44,6 +44,9 @@ Algorithm `Cycle`:
 
 The algorithm `Cycle` finds rectangles that are underneath all rectangles that they overlap with, and sends them to the top.
 Every rectangle that starts out covered will eventually rise to the top after a finite number of calls (its index in `rectanges` must decrease until it gets added to `to_move`).
-Compare to the [algorithm in VimFx](https://github.com/akhodakivskiy/VimFx/blob/a2f1c749168ef67f1122f60af1eef5369e16ed44/extension/lib/marker-container.coffee#L401).
+
+E.g. if we have `rectangles = [a, b, c, d]` where each rectangle overlaps with its neighbors in the list, one call of `Cycle` could return `[b, d, a, c]`.
+
+Compare to the [algorithm in VimFx](https://github.com/akhodakivskiy/VimFx/blob/a2f1c749168ef67f1122f60af1eef5369e16ed44/extension/lib/marker-container.coffee#L401) and [in Surfingkeys](https://github.com/brookhong/Surfingkeys/blob/1299b0fef7d448d8502c5af0b9b8d9b2690096ad/src/content_scripts/common/hints.js#L278).
 
 To cycle in the revese direction, simply reverse `rectangles`, run `Cycle`, then reverse the output.
