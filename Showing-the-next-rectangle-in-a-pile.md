@@ -49,6 +49,6 @@ E.g. if we have `rectangles = [a, b, c, d]` where each rectangle overlaps with i
 
 Compare to the [algorithm in VimFx](https://github.com/akhodakivskiy/VimFx/blob/a2f1c749168ef67f1122f60af1eef5369e16ed44/extension/lib/marker-container.coffee#L401) and [in Surfingkeys](https://github.com/brookhong/Surfingkeys/blob/1299b0fef7d448d8502c5af0b9b8d9b2690096ad/src/content_scripts/common/hints.js#L278).
 VimFx does slow overlap detection and would just do one promotion: `[b, c, d, a]`.
-Assuming the links have the same z-index, Surfingkeys just reverses the order of all hints and would give `[d, c, b, a]`.
+Assuming the links have the same z-index, Surfingkeys just reverses the order of all hints and would give `[d, c, b, a]` so e.g. `b` would never reach the top.
 
 To cycle in the revese direction, simply reverse `rectangles`, run `Cycle`, then reverse the output.
