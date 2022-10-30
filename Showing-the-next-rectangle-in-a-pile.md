@@ -1,0 +1,48 @@
+Browser exensions like Surfingkeys allow you to click links using the keyboard. To do this you first turn on "link hints", which are sequences of letters shown in a box beside each link on the page. Type the sequence of letters and you go to the link. But what if links are packed tightly together and hints cover each other up?
+
+![Overlapping link hints](https://i.imgur.com/nHxbFEC.png)
+
+One option is to have a keyboard shortcut that changes the z-index of overlapping hints so that ones on the bottom come to the top. That way we can flip through a stack of overlapping hints until we see the one we want.
+Below we describe one approach to implementing this behavior.
+
+First we need an algorithm that takes a set of rectangles on the screen and returns all rectangles that overlap with a given rectangle.
+Doing this by directly checking against every other rectangle is too slow.
+We'll use a pre-processing step initially, which takes the set of all rectangles.
+
+Algorithm `PreProcess`:
+1. `maxwidth` = maximum width over all rectangles
+1. `maxheight` = maximum height over all rectangles
+1. define a grid (`grid`) of `maxwidth`x`maxheight` cells that covers the screen,
+  and for each cell define a set (initially empty) using a hash table from cell indices to sets
+1. for each rectangle
+    1. for each corner of the rectangle
+        1. store the rectangle in the cell of `grid` that contains the corner
+
+Proposition: If a rectangle overlaps with a cell in `grid`, then one of its corners is in that cell.
+
+Then, to compute all rectangles that overlap with a given rectangle, we can do the following since if two rectangles overlap there must be at least one `grid` cell that they both overlap with.
+
+Algorithm `FindOverlappingRectangles`:
+1. Create a set `cands` of candidate rectangles, initially empty
+1. For each corner of the input rectangle, find the cell in `grid` that contains it and add to `cands` all rectangles stored there
+1. Select those rectangles in `cands` that actually overlap with the input rectangle.
+
+This pair of algorithms is reasonably efficient when all rectangles are axis-aligned and roughly the same size, which is the case for link hints. Alternatives for more general scenarios are R-trees and quadtrees.
+
+Now that we can find overlapping rectangles, we need a way to cycle through stacks of overlapping rectangles.
+The following algorithm takes a list `rectangles` where if two rectangles overlap, the one later in the list is shown on top.
+
+Algorithm `Cycle`:
+1. Run `PreProcess` on all rectangles
+1. Define a set `to_move`, initially empty
+1. Define a set `excluded`, initially empty
+1. For each `rectangle` in `rectangles` in order,
+    1. If `rectangle` is in `excluded`, continue
+    1. Run `FindOverlappingRectangles` on `rectangle`
+    1. If there are any rectangles in the output, add them to `excluded` and add `rectangle` to `to_move`
+1. Move all rectangles in `to_move` to the end of `rectangles` and return it
+
+The algorithm `Cycle` finds rectangles that are underneath all rectangles that they overlap with, and sends them to the top.
+Every rectangle that starts out covered will eventually rise to the top after a finite number of calls (its index in `rectanges` must decrease until it gets added to `to_move`).
+
+To cycle in the revese direction, simply reverse `rectangles`, run `Cycle`, then reverse the output.
