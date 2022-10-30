@@ -6,7 +6,7 @@ One option is to have a keyboard shortcut that changes the z-index of overlappin
 Below we describe one approach to implementing this behavior.
 
 First we need an algorithm that takes a set of rectangles on the screen and returns all rectangles that overlap with a given rectangle.
-Doing this by [directly](https://github.com/akhodakivskiy/VimFx/blob/a2f1c749168ef67f1122f60af1eef5369e16ed44/extension/lib/marker-container.coffee#L437) checking against every other rectangle is too slow.
+Doing this by directly checking against every other rectangle is too slow.
 We'll use a pre-processing step initially, which takes the set of all rectangles.
 
 Algorithm `PreProcess`:
