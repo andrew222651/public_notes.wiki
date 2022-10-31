@@ -31,6 +31,7 @@ This pair of algorithms is reasonably efficient when all rectangles are axis-ali
 
 Now that we can find overlapping rectangles, we need a way to cycle through stacks of overlapping rectangles.
 The following algorithm takes a list `rectangles` where if two rectangles overlap, the one later in the list is shown on top.
+In the context of link hints, we'd pass all hints on the screen sorted by z-index.
 
 Algorithm `Cycle`:
 1. Run `PreProcess` on all rectangles
