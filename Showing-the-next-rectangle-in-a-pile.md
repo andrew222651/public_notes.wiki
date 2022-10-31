@@ -51,4 +51,4 @@ Compare to the algorithms [in VimFx](https://github.com/akhodakivskiy/VimFx/blob
 VimFx does slow overlap detection and would just do one promotion: `[b, c, d, a]`.
 Assuming the links have the same z-index, Surfingkeys just reverses the order of all hints and would give `[d, c, b, a]` so e.g. `b` would never reach the top.
 
-To cycle in the revese direction, simply reverse `rectangles`, run `Cycle`, then reverse the output.
+To cycle in the reverse direction, simply reverse `rectangles`, run `Cycle`, then reverse the output.
