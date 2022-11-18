@@ -1,5 +1,3 @@
-latex test: $\pi^2$
-
 To add a **comment** on anything just put it in brackets if it's short or make it its own paragraph otherwise, and include your GitHub username.
 
 Disclaimer: Views expressed here by me are my own and in fact may not reflect my current thoughts.
