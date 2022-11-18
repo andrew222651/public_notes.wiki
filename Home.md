@@ -14,3 +14,5 @@ License: public domain
 [Hansonian questions](Hansonian-questions)
 
 [UI graphics: Showing the next rectangle in a pile](Showing-the-next-rectangle-in-a-pile)
+
+[Highlights of Canadian geography](Highlights-of-Canadian-geography)
