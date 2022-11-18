@@ -2,6 +2,11 @@ To add a **comment** on anything just put it in brackets if it's short or make i
 
 Disclaimer: Views expressed here by me are my own and in fact may not reflect my current thoughts.
 
+License: public domain
+
+
+Contents:
+
 [Short musings](Short-musings)
 
 [Hansonian questions](Hansonian-questions)
