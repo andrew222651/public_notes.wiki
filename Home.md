@@ -9,6 +9,9 @@ License: public domain
 
 ## Contents
 
+<!-- https://stackoverflow.com/a/8972756/371334 -->
+[[Survey: Automatic natural language problem solving in the formal sciences|Survey:-Automatic-natural-language-problem-solving-in-the-formal-sciences]]
+
 [Short musings](Short-musings)
 
 [Hansonian questions](Hansonian-questions)
