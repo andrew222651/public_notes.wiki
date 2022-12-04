@@ -39,7 +39,7 @@ $(a+b+c)^2 \geq 3(a^2+b^2+c^2) = 3(1-d^2) = 3 - 3d^2$.
 Then $(ab+bc+cd) = \frac{1}{2}((a+b+c)^2 - a^2 - b^2 - c^2 - d^2) \leq \frac{1}{2}(3 - 3d^2 - 1 + d^2) = \frac{1}{4}$.
 Equality occurs when $d=0$ and $a=b=c=1/3$.
 
-An interesting but invalid proof.
+An interesting but invalid proof. Other results were similar.
 
 
 ## Other
