@@ -35,15 +35,11 @@ Proof: <https://math.stackexchange.com/questions/1958773/prove-that-abbccd-le-fr
 
 Result (edited)
 > We have that
-\[(a+b+c)^2 \geq 3(a^2+b^2+c^2) = 3(1-d^2) = 3 - 3d^2.\]
-Then
-\begin{align*}
-(ab+bc+cd) &= \frac{1}{2}\left((a+b+c)^2 - a^2 - b^2 - c^2 - d^2\right) \
-&\leq \frac{1}{2}\left(3 - 3d^2 - 1 + d^2\right) = \frac{1}{4}.
-\end{align*}
+$(a+b+c)^2 \geq 3(a^2+b^2+c^2) = 3(1-d^2) = 3 - 3d^2$.
+Then $(ab+bc+cd) = \frac{1}{2}((a+b+c)^2 - a^2 - b^2 - c^2 - d^2) \leq \frac{1}{2}(3 - 3d^2 - 1 + d^2) = \frac{1}{4}$.
 Equality occurs when $d=0$ and $a=b=c=1/3$.
 
-An interesting but false proof.
+An interesting but invalid proof.
 
 
 ## Other
