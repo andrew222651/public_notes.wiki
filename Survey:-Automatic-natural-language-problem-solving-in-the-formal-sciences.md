@@ -1,4 +1,4 @@
-## ChatGPT
+## [ChatGPT](https://chat.openai.com/chat)
 
 Some tests on algorithmic problem solving: <https://hn.algolia.com/?dateRange=all&page=0&prefix=false&query=advent%20of%20code%20chatgpt&sort=byPopularity&type=story>
 
