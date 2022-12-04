@@ -1,6 +1,6 @@
 
 
-ChatGPT
+## ChatGPT
 
 Query
 > What is $\lim_{n \to \infty} \sqrt{n+1} - \sqrt{n}$?
