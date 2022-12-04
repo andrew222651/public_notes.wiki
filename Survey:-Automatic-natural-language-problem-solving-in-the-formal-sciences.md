@@ -5,6 +5,9 @@
 Query
 > What is $\lim_{n \to \infty} \sqrt{n+1} - \sqrt{n}$?
 
+My proof
+> We have $\sqrt{n+1} - \sqrt{n} = \int_m^{m+1} \frac{d}{dx} \sqrt{x} dx \leq \int_m^{m+1} \frac{1}{2}m^{-1/2} dx = \frac{1}{2}m^{-1/2} \to 0$.
+
 Response
 > We can factor $\sqrt{n+1} - \sqrt{n}$ as [
 \sqrt{n+1} - \sqrt{n} = \frac{(\sqrt{n+1} - \sqrt{n})(\sqrt{n+1} + \sqrt{n})}{\sqrt{n+1} + \sqrt{n}} = \frac{1}{\sqrt{n+1} + \sqrt{n}}.
