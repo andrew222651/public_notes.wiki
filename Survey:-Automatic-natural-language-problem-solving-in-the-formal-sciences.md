@@ -4,6 +4,8 @@ Some tests on algorithmic problem solving: <https://hn.algolia.com/?dateRange=al
 
 For math it's not always helpful but sometimes it knows the right answer to questions and sometimes it can even provide proofs.
 
+### Example 1
+
 Query
 > What is $\lim_{n \to \infty} \sqrt{n+1} - \sqrt{n}$?
 
