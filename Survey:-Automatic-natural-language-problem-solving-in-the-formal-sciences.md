@@ -1,6 +1,8 @@
-
-
 ## ChatGPT
+
+Some tests on algorithmic problem solving: <https://hn.algolia.com/?dateRange=all&page=0&prefix=false&query=advent%20of%20code%20chatgpt&sort=byPopularity&type=story>
+
+For math it's not always helpful but sometimes it knows the right answer to questions and sometimes it can even provide proofs.
 
 Query
 > What is $\lim_{n \to \infty} \sqrt{n+1} - \sqrt{n}$?
@@ -21,6 +23,7 @@ Now we take the limit as $n \to \infty$. The numerator of $\frac{1}{\sqrt{n+1} +
 $\lim_{n \to \infty} \sqrt{n+1} - \sqrt{n} = \boxed{0}$.
 
 I.e. do a reverse rationalize-the-denominator and you're done.
+
 
 ## Other
 
