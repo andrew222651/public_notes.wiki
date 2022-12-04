@@ -26,6 +26,25 @@ $\lim_{n \to \infty} \sqrt{n+1} - \sqrt{n} = \boxed{0}$.
 
 I.e. do a reverse rationalize-the-denominator and you're done.
 
+### Example 2
+
+Query
+> If $a, b, c, d \geq 0$ and $a + b + c + d = 1$ then prove that $ab + bc + cd \leq 1/4$.
+
+Proof: <https://math.stackexchange.com/questions/1958773/prove-that-abbccd-le-frac14-if-abcd-1>
+
+Result (edited)
+> We have that
+\[(a+b+c)^2 \geq 3(a^2+b^2+c^2) = 3(1-d^2) = 3 - 3d^2.\]
+Then
+\begin{align*}
+(ab+bc+cd) &= \frac{1}{2}\left((a+b+c)^2 - a^2 - b^2 - c^2 - d^2\right) \
+&\leq \frac{1}{2}\left(3 - 3d^2 - 1 + d^2\right) = \frac{1}{4}.
+\end{align*}
+Equality occurs when $d=0$ and $a=b=c=1/3$.
+
+An interesting but false proof.
+
 
 ## Other
 
