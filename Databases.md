@@ -1,0 +1,123 @@
+verifiers
+* https://github.com/uwdb/Cosette
+* https://github.com/pschanely/CrossHair/discussions/193#discussioncomment-4259307
+
+ChatGPT and SQL
+* query1: Are these two SQL queries equivalent?
+  select parts.pnum from parts;
+  select parts.pnum from parts where false;
+* response: [Yes]
+* query2: What's the difference between these two SQL queries?
+  select parts.pnum from parts;
+  select parts.pnum from parts where false;
+* response: The first query will select all pnum values from the parts table,
+  while the second query will not return any results because the where clause
+  filters out all rows with a false value.
+* query3: What's the difference between these two SQL queries? ["count bug"
+  queries from https://demo.cosette.cs.washington.edu/]
+* response: [...] the first query uses a subquery to filter the parts table,
+  while the second query uses a derived table to join the parts table with the
+  supply table
+* query4: What's a case where these two SQL queries have different results?
+  ["count bug" queries from https://demo.cosette.cs.washington.edu/]
+* response: [cases where they don't have different results]
+
+Suzuki - Internals of PostgreSQL: https://www.interdb.jp/pg/index.html
+* xmax is described as ["first as-yet-unassigned txid"](https://www.interdb.jp/pg/pgsql05.html#:~:text=First%20as%2Dyet%2Dunassigned%20txid)
+  when it's actually 1 + the last inactive txid according to later text
+
+mysql automatically creates indexes for all primary and foreign keys, and
+uniqueness constraints (which it uses to speed up uniqueness enforcement)
+https://dev.mysql.com/doc/refman/8.0/en/constraint-foreign-key.html
+
+the point of normal form is to be DRY and minimize the possibility of
+inconsistencies. if taking a database out of normal form would increase
+performance it's a valid tradeoff to consider.
+
+extracting subqueries:
+* views, "with" clauses https://stackoverflow.com/questions/10674761/difference-between-sql-view-and-with-clause
+* table functions https://wiki.postgresql.org/wiki/Inlining_of_SQL_functions#Table_functions
+* plpgsql functions https://stackoverflow.com/a/24771561/371334
+
+think of `select` as list comprehension
+
+why does select sometimes return duplicates in results? i now think that this
+only happens when selecting a subset of columns such that the results would be
+unique of all columns were included
+
+challenges
+* Joe Celko's SQL Puzzles and Answers
+* HackerRank
+* https://sqlzoo.net/#Assessments:_More_involved_examples_for_confident_users
+* https://stackoverflow.com/search?q=sql+query+answers%3A0+closed%3Ano+is%3Aquestion
+
+https://stackoverflow.com/questions/292026/is-there-a-good-reason-to-use-upper-case-for-sql-keywords
+
+group by x, within group take row that maximizes field
+https://stackoverflow.com/questions/7745609/sql-select-only-rows-with-max-value-on-a-column
+or https://dba.stackexchange.com/a/159899/249985
+
+the docs here https://www.postgresql.org/docs/current/transaction-iso.html#XACT-READ-COMMITTED
+imply that UPDATE, DELETE, and SELECT ... FOR UPDATE work in two phases, one to
+find the rows that match their where clause, then another to operate on each
+found row which involves waiting to get a row lock, updating/selecting/deleting
+the row (if the where clause still matches), then keeping the lock for the rest
+of the transaction. if while waiting for the lock a row is added that matches
+the `where` clause, you won't update/delete/select the new row.
+
+if clients can acquire multiple locks, they have to be acquired in the same
+order. this includes row locks in a single query: https://dba.stackexchange.com/a/257229/249985
+
+`select` with `for update` holds the lock until the end of the _outermost_
+transaction https://www.postgresql.org/message-id/1154639749.24639.22.camel%40dogma.v10.wvs
+
+by default, subqueries of an SQL statement may be evaluated against different
+snapshots of the db from the parent https://stackoverflow.com/a/64070103/371334
+
+give uniqueness (and other) constraints a name like
+`product_no integer CONSTRAINT must_be_different UNIQUE`
+and then you can grep error messages for the name to figure out what the error
+was
+
+In PostgreSQL, if we do these concurrently,
+```sql
+begin;
+insert into table1 (id) values (1);
+insert into table1 (id) values (2);
+commit;
+```
+```sql
+begin;
+select id from table 1;
+commit;
+```
+is it possible that the `select` will get only 1 row? No -- it only sees changes
+that were made by transactions that are committed by the time it starts. see
+https://www.interdb.jp/pg/pgsql05.html
+
+postgres text searching https://dba.stackexchange.com/a/10696/249985
+* equality: default index (BST) is fine
+* LIKE 'blah%': text_pattern_ops index, it works the same as default but default
+  doesn't work for some reason. might as well use for equality too
+* general regexes: https://www.postgresql.org/docs/15/pgtrgm.html
+* natural language search: https://www.postgresql.org/docs/current/textsearch-intro.html
+
+if transaction A does select for update on a row, then transaction B requests an
+exclusive table lock, then transaction C does select for update on a different
+row, when transaction A completes, transaction B will get the lock, then when it
+completes transaction C will get its lock. Even though when transaction C
+requests the lock, there is no lock on that row or the table yet, it waits
+because transaction is already waiting for a table lock (try it).
+https://dba.stackexchange.com/questions/49596/in-what-order-does-postgresql-handle-queries-which-have-conflicting-locks
+
+I _think_ table locks only conflict with table locks, and row locks only
+conflict with row locks (but row operations may do both a table and a row
+lock)
+
+`exclude` constraints generalize `unique` constraints and can e.g. ensure that
+ranges don't overlap. indexes are used for the same reason they are with
+`unique`
+
+postgres throws an error if you try to put a null character in a text
+field ("\x00" in Python). this is a non-printable ascii character.
+
