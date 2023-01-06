@@ -9,6 +9,8 @@ License: public domain
 
 ## Contents
 
+[Databases](Databases)
+
 <!-- https://stackoverflow.com/a/8972756/371334 -->
 [[Survey: Automatic natural language problem solving in the formal sciences|Survey:-Automatic-natural-language-problem-solving-in-the-formal-sciences]]
 
