@@ -1,8 +1,8 @@
-verifiers
+verifiers:
 * https://github.com/uwdb/Cosette
 * https://github.com/pschanely/CrossHair/discussions/193#discussioncomment-4259307
 
-ChatGPT and SQL
+ChatGPT and SQL:
 * query1: Are these two SQL queries equivalent?
   select parts.pnum from parts;
   select parts.pnum from parts where false;
@@ -45,7 +45,7 @@ why does select sometimes return duplicates in results? i now think that this
 only happens when selecting a subset of columns such that the results would be
 unique of all columns were included
 
-challenges
+challenges:
 * Joe Celko's SQL Puzzles and Answers
 * HackerRank
 * https://sqlzoo.net/#Assessments:_More_involved_examples_for_confident_users
@@ -120,4 +120,3 @@ ranges don't overlap. indexes are used for the same reason they are with
 
 postgres throws an error if you try to put a null character in a text
 field ("\x00" in Python). this is a non-printable ascii character.
-
