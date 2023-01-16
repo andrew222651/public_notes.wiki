@@ -59,3 +59,6 @@ During retirement, write a memoir to be read by your descendants
 if no one else.
 
 There are too many programming languages.
+
+Pure math is like one long narrative poem to which people sometimes add
+verses that are consistent with what comes before.
