@@ -17,7 +17,7 @@ I use `alt` as the modifier for movement, and `alt+shift` for selecting. E.g. `a
 These rarely interfere with application shortcuts, and I use `ctrl+alt` or `ctrl+alt+shift` for the main window manager
 actions.
 
-The following are commands that simulate keys for editing actions in many contexts:
+The following are commands that simulate keys for text editing in many contexts:
 * `xvkbd -xsendevent -text '\[Home]'`
 * `xvkbd -xsendevent -text '\C\[Left]'`
 * `xvkbd -xsendevent -text '\[End]'`
