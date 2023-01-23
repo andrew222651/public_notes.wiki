@@ -9,6 +9,8 @@ License: public domain
 
 ## Contents
 
+[Advice for students](Advice-for-students)
+
 [Databases](Databases)
 
 <!-- https://stackoverflow.com/a/8972756/371334 -->
