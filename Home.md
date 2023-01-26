@@ -24,6 +24,8 @@ License: public domain
 
 ### Misc.
 
+[Tricky grammar](Tricky-grammar)
+
 [Advice for students](Advice-for-students)
 
 [Short musings](Short-musings)
