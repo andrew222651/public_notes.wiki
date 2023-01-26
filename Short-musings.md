@@ -55,3 +55,7 @@ if no one else.
 
 Pure math is like one long narrative poem to which people sometimes add
 verses that are consistent with what comes before.
+
+A Paleo home: big house shared by a bunch of individuals and/or families, ample
+yard space, outdoor pool or natural body of water, greenery, fireplace
+
