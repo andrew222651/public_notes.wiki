@@ -7,7 +7,7 @@ and for qtile there's [`lazy.spawn`](https://docs.qtile.org/en/latest/manual/con
 
 *Emacs-y editing*
 
-I've had success with making emacs keybindings available globally, and adding vim keybindings for particular applications via extensions ([IDEs](https://github.com/JetBrains/ideavim), [browsers](https://github.com/brookhong/Surfingkeys/), etc.).
+I've had success with making emacs-y keybindings available globally, and adding vim keybindings for particular applications via extensions ([IDEs](https://github.com/JetBrains/ideavim), [browsers](https://github.com/brookhong/Surfingkeys/), etc.).
 The emacs mappings are a general fallback, and the vim ones are for serious editing.
 
 I don't actually use literal emacs keys though (but again this is just a general fallback).
