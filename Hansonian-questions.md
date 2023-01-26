@@ -20,9 +20,6 @@ other “life/career ruining” reputation attacks?
 How should a country transition to [futarchy](http://mason.gmu.edu/~rhanson/futarchy.html),
 if it starts with a highly corrupt government?
 
-Should children be able to sue parents if they divorce, give birth out of
-wedlock, etc?
-
 People have a tendency, perhaps intentional, to claim that policies themselves,
 rather than the policies’ apparent goals, are axiomatic good things.
 Is this a vulnerability in futarchy, since then they would be voted on as
