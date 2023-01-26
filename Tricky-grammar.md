@@ -1,0 +1,53 @@
+"Does a pronoun in a quotation need to be integrated into the surrounding text?"
+https://style.mla.org/agreement-pronouns-quotations/ recommends not:
+"Laurence is boastful, repeating to his brother that the picture is 'the best
+thing I’ve done yet'."
+
+"one fewer thing to worry about"?
+"one less" is more common but not for any consistent reason. "two fewer things
+to worry about". i.e. my things to worry about are fewer by two than what they
+were. but then it'd be "one fewer things to worry about"? maybe just avoid the
+phrase
+
+I had written "someone and I had spoke" and then I thought, is it spoke or
+spoken? it turns out this is past perfect tense, which is had + past participle.
+wiktionary says the past participle of speak is spoken or spoke but it's
+"colloquial, nonstandard". spoken it is.
+
+'Some dialects (e.g. American English dialects) use both gotten and got as past
+participles, while others (e.g. dialects of Southern England) use only got. In
+dialects that use both, got is used for the meanings "to have" and "to have to",
+while gotten is used for all other meanings.' So there is a 'distinction between
+"I've gotten a ticket" (I have received or obtained a ticket) vs. "I've got a
+ticket" (I currently have a ticket).'
+probably best to just use "have" instead of "have got" and use "gotten" when
+you're using a past participle in a normal manner
+
+"Doug's and my dog fetched the stick" to refer to the dog that Doug and I have
+
+"if there were a person who was/were needed"?
+this says "was" <https://forum.wordreference.com/threads/relative-clauses-and-extensions-of-conditional-sentences.3826657/post-19550367>.
+confirmed by data:
+* https://www.google.com/search?q=%22if+*+were+something+that+was%22+site%3Agutenberg.org
+* https://www.google.com/search?q=%22if+*+were+something+that+were%22+site%3Agutenberg.org
+
+"will be fit" vs "will be fitted"? same with "output".
+wiktionary says the past participle of fit is fitted or fit although fitted
+is only for the meaning "to tailor"
+
+Who and whom:
+* "He's the first pope whom we can actually hear speaking"
+* "I can do all this through him who gives me strength."
+* "Beethoven, who you say was a great composer, wrote only one opera." ("you say he was a great composer")
+
+Speaking about a sports team:
+"Toronto will be unstoppable if they get a new practice facility" implies
+Toronto is plural.
+"This team is" rather than "these team is" or "these team are" implies "team" is
+singular. So I think English is inconsistent about this.
+
+"War is expensive, to who[m]ever is paying"?
+data says "whoever":
+* https://www.google.com/search?q=%22to+whoever+is%22+site%3Agutenberg.org
+* https://www.google.com/search?q=%22to+whomever+is%22+site%3Agutenberg.org
+* https://books.google.com/ngrams/graph?content=to+whoever+is%2Cto+whomever+is&year_start=1800&year_end=2019&corpus=26&smoothing=3&direct_url=t1%3B%2Cto%20whoever%20is%3B%2Cc0%3B.t1%3B%2Cto%20whomever%20is%3B%2Cc0
