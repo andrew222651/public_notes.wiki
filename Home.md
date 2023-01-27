@@ -11,6 +11,8 @@ License: public domain
 
 ### Problem solving
 
+[Problem solving strategy in math and beyond](Problem-solving-strategy-in-math-and-beyond)
+
 <!-- https://stackoverflow.com/a/8972756/371334 -->
 [Survey on computer assisted natural language problem solving in the formal sciences](Survey-on-computer-assisted-natural-language-problem-solving-in-the-formal-sciences)
 
