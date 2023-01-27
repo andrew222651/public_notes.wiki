@@ -26,7 +26,7 @@ can they code?
 * coding tests
   * I reliably make errors on exams that I wouldn't make otherwise, so I often
     got worse results than i thought i deserved. whiteboard problems with
-    someone standing over my shoulder are even worse, I reliably think of the
+    someone looking over my shoulder are even worse, I reliably think of the
     solution within 30 minutes afterwards. on the other hand, tests are better
     than nothing. so i'm happy with tests if other signals aren't available or if
     the candidate doesn't mind.
