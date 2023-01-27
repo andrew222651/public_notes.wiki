@@ -33,7 +33,7 @@ can they code?
     the candidate doesn't mind.
   * an idea for a short but realistic test: code review a PR
   * ideally use previous results from centralized testing service like Triplebyte,
-    training course (e.g. university transcript), or coding contests
+    training course (e.g. college transcript), or coding contests
 
 are they socially skilled? how's their English?
 
