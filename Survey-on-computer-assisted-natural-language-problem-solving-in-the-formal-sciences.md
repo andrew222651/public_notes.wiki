@@ -1,3 +1,7 @@
+Why "computer assisted"? Because although computers might
+not solve your problem, they might generate something that
+gives you a useful idea, see [Problem solving strategy in math and beyond](Problem-solving-strategy-in-math-and-beyond).
+
 ## [ChatGPT](https://chat.openai.com/chat)
 
 Some tests on algorithm design problems: <https://hn.algolia.com/?dateRange=all&page=0&prefix=false&query=advent%20of%20code%20chatgpt&sort=byPopularity&type=story>
