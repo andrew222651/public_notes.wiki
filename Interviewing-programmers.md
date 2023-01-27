@@ -15,8 +15,7 @@ be very valuable to them
 ### Criteria
 
 are they smart?
-* scientific publications (especially single-author), SAT scores and academic contests (as a lower
-  bound, see below about tests), general knowledge, precocity
+* scientific publications (especially single-author), SAT scores and academic contests (but see below about tests), general knowledge, precocity
 
 can they code?
 * work experience
@@ -42,7 +41,7 @@ are they socially skilled? how's their English?
 
 interview goals
 * how much general knowledge and vocabulary do they have
-* how are their communication skills, how "personable" are they
+* how are their communication skills, how personable are they
 * make them feel good about themselves
 * make them want to work there
 * try to get to know the person rather than interrogate them
