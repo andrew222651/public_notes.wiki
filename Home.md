@@ -15,6 +15,11 @@ License: public domain
 [Survey on computer assisted natural language problem solving in the formal sciences](Survey-on-computer-assisted-natural-language-problem-solving-in-the-formal-sciences)
 
 
+### Business
+
+[Interviewing programmers](Interviewing-programmers)
+
+
 ### Software development and IT in general
 
 [Databases](Databases)
@@ -22,6 +27,7 @@ License: public domain
 [UI graphics: Showing the next rectangle in a pile](Showing-the-next-rectangle-in-a-pile)
 
 [Global keyboard shortcuts for ergonomic editing, screenshots, and media controls](Global-keyboard-shortcuts-for-ergonomic-editing,-screenshots,-and-media-controls)
+
 
 ### Misc.
 
