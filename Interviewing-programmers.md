@@ -49,7 +49,7 @@ interview goals
 
 interview questions
 * talk about past coding/writing
-* general discussion about their opinions, history, and interests
+* general discussion about their history, interests, and technology opinions
 * just ask directly whether they have what you're looking for and if so how
   they could convince you
 
