@@ -12,7 +12,7 @@ general heuristics
 * perform change of variables
 * https://en.wikipedia.org/wiki/How_to_Solve_It
 * Schoenfeld, A.H. "Teaching problem-solving skills."
-* Larson, L. C. _Problem-solving through problems_.
+* Ch. 1 of Larson, L. C. _Problem-solving through problems_.
 * if you're working from definitions try leveraging theory or vice versa
 
 Claude Shannon [suggests](http://www1.ece.neu.edu/~naderi/Claude%20Shannon.html)
