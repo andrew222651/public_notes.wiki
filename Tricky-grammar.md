@@ -39,6 +39,10 @@ Who and whom:
 * "He's the first pope whom we can actually hear speaking"
 * "I can do all this through him who gives me strength."
 * "Beethoven, who you say was a great composer, wrote only one opera." ("you say he was a great composer")
+* "War is expensive, to who[m]ever is paying"? data says "whoever":
+  * https://www.google.com/search?q=%22to+whoever+is%22+site%3Agutenberg.org
+  * https://www.google.com/search?q=%22to+whomever+is%22+site%3Agutenberg.org
+  * https://books.google.com/ngrams/graph?content=to+whoever+is%2Cto+whomever+is&year_start=1800&year_end=2019&corpus=26&smoothing=3&direct_url=t1%3B%2Cto%20whoever%20is%3B%2Cc0%3B.t1%3B%2Cto%20whomever%20is%3B%2Cc0
 
 Speaking about a sports team:
 "Toronto will be unstoppable if they get a new practice facility" implies
@@ -46,8 +50,4 @@ Toronto is plural.
 "This team is" rather than "these team is" or "these team are" implies "team" is
 singular. So I think English is inconsistent about this.
 
-"War is expensive, to who[m]ever is paying"?
-data says "whoever":
-* https://www.google.com/search?q=%22to+whoever+is%22+site%3Agutenberg.org
-* https://www.google.com/search?q=%22to+whomever+is%22+site%3Agutenberg.org
-* https://books.google.com/ngrams/graph?content=to+whoever+is%2Cto+whomever+is&year_start=1800&year_end=2019&corpus=26&smoothing=3&direct_url=t1%3B%2Cto%20whoever%20is%3B%2Cc0%3B.t1%3B%2Cto%20whomever%20is%3B%2Cc0
+
