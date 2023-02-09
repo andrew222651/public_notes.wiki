@@ -30,6 +30,8 @@ License: public domain
 
 [Global keyboard shortcuts for ergonomic editing, screenshots, and media controls](Global-keyboard-shortcuts-for-ergonomic-editing,-screenshots,-and-media-controls)
 
+[Expressing confidence within a merge request](Expressing-confidence-within-a-merge-request)
+
 
 ### Misc.
 
