@@ -28,7 +28,8 @@ Response (edited)
 Now we take the limit as $n \to \infty$. The numerator of $\frac{1}{\sqrt{n+1} + \sqrt{n}}$ is fixed, so as $n$ grows large, $\frac{1}{\sqrt{n+1} + \sqrt{n}}$ must approach 0. Thus,
 $\lim_{n \to \infty} \sqrt{n+1} - \sqrt{n} = \boxed{0}$.
 
-I.e. do a reverse rationalize-the-denominator and you're done.
+I.e. do a reverse rationalize-the-denominator and you're done. Mathematica can also
+tell us the answer via `Series[Sqrt[n+1]-Sqrt[n],{n,Infinity,1}]`.
 
 ### Example 2
 
