@@ -14,7 +14,9 @@ Query
 > What is $\lim_{n \to \infty} \sqrt{n+1} - \sqrt{n}$?
 
 My proof
-> We have $\sqrt{n+1} - \sqrt{n} = \int_n^{n+1} \frac{d}{dx} \sqrt{x} dx \leq \int_n^{n+1} \frac{1}{2}n^{-1/2} dx = \frac{1}{2}n^{-1/2} \to 0$.
+> We have $\sqrt{n+1} - \sqrt{n} = \int_n^{n+1} \frac{d}{dx} \sqrt{x} dx \leq \int_n^{n+1} \frac{1}{2}n^{-1/2} dx = \frac{1}{2}n^{-1/2} \to 0$. Alternatively, if $N=1/n$, then $\sqrt{n+1} - \sqrt{n} = \sqrt{n}(\sqrt{1 + N} - 1)$ and the proposition follows
+from a Taylor expansion of $\sqrt{1 + N}$. Mathematica can give us
+this via `Series[Sqrt[n+1]-Sqrt[n],{n,Infinity,1}]`.
 
 Response
 > We can factor $\sqrt{n+1} - \sqrt{n}$ as [
@@ -28,8 +30,9 @@ Response (edited)
 Now we take the limit as $n \to \infty$. The numerator of $\frac{1}{\sqrt{n+1} + \sqrt{n}}$ is fixed, so as $n$ grows large, $\frac{1}{\sqrt{n+1} + \sqrt{n}}$ must approach 0. Thus,
 $\lim_{n \to \infty} \sqrt{n+1} - \sqrt{n} = \boxed{0}$.
 
-I.e. do a reverse rationalize-the-denominator and you're done. Mathematica can also
-tell us the answer via `Series[Sqrt[n+1]-Sqrt[n],{n,Infinity,1}]`.
+I.e. do a reverse rationalize-the-denominator and you're done.
+Unlike my proof it doesn't make use of an asymptotic
+simplification.
 
 ### Example 2
 
