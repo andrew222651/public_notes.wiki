@@ -7,6 +7,9 @@ If we define a "**nice** day" as one where
 * the cloud cover (daily value) is at most 70%, and
 * the UV index (daily value) is at most moderate,
 
+<!-- UV index seems like a daily max because there's uvIndexTime, cloud cover
+doesn't have a cloudCoverTime but it's ok even if it's instantaneous -->
+
 we get:
 
 |City                | Probability of nice day
