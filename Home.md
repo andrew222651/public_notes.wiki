@@ -35,6 +35,8 @@ License: public domain
 
 ### Misc.
 
+[Comparing cities by climate](Comparing-cities-by-climate)
+
 [Tricky grammar](Tricky-grammar)
 
 [Advice for students](Advice-for-students)
