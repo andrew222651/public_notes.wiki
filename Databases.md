@@ -120,3 +120,6 @@ ranges don't overlap. indexes are used for the same reason they are with
 
 postgres throws an error if you try to put a null character in a text
 field ("\x00" in Python). this is a non-printable ascii character.
+
+In postgres, `select pg_typeof('foo');` gives `unknown` but
+`select 'foo' \gdesc` gives `text`
