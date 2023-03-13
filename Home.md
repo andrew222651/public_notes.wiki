@@ -6,6 +6,8 @@ Disclaimer: Views expressed here by me are my own and in fact may no longer refl
 
 License: public domain
 
+Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_Page)
+
 
 ## Contents
 
