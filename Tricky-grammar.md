@@ -50,4 +50,8 @@ Toronto is plural.
 "This team is" rather than "these team is" or "these team are" implies "team" is
 singular. So I think English is inconsistent about this.
 
+"Einstein was starting to lose confidence in whether the work of he and his pacifist
+friends would make a difference." I think it should be "of him", as in "for the life
+of him", "the size of him". Fowler says "of his" is supposed to mean "among his", e.g. "friend of mine"
+meaning "one among my friends".
 
