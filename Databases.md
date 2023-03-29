@@ -93,7 +93,10 @@ commit;
 ```
 is it possible that the `select` will get only 1 row? No -- it only sees changes
 that were made by transactions that are committed by the time it starts. see
-https://www.interdb.jp/pg/pgsql05.html
+<https://www.interdb.jp/pg/pgsql05.html>. However, if you're inserting/updating,
+changes in other in-progress transactions can be visible in a sense:
+e.g. a unique constraint may cause you to wait
+(<https://rcoh.me/posts/postgres-unique-constraints-deadlock/>).
 
 postgres text searching https://dba.stackexchange.com/a/10696/249985
 * equality: default index (BST) is fine
