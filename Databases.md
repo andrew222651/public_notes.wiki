@@ -53,14 +53,14 @@ challenges:
 
 https://stackoverflow.com/questions/292026/is-there-a-good-reason-to-use-upper-case-for-sql-keywords
 
-group by x, within group take row that maximizes field
+group by x, within group take row that maximizes y
 https://stackoverflow.com/questions/7745609/sql-select-only-rows-with-max-value-on-a-column
 or https://dba.stackexchange.com/a/159899/249985
 
 the docs here https://www.postgresql.org/docs/current/transaction-iso.html#XACT-READ-COMMITTED
 imply that UPDATE, DELETE, and SELECT ... FOR UPDATE work in two phases, one to
 find the rows that match their where clause, then another to operate on each
-found row which involves waiting to get a row lock, updating/selecting/deleting
+found row which involves waiting to get a lock, updating/selecting/deleting
 the row (if the where clause still matches), then keeping the lock for the rest
 of the transaction. if while waiting for the lock a row is added that matches
 the `where` clause, you won't update/delete/select the new row.
