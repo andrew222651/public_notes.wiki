@@ -48,6 +48,10 @@ Then $(ab+bc+cd) = \frac{1}{2}((a+b+c)^2 - a^2 - b^2 - c^2 - d^2) \leq \frac{1}{
 Equality occurs when $d=0$ and $a=b=c=1/3$.
 
 An interesting but invalid proof. Other responses were similar.
+Mathematica can do it via
+```mathematica
+Reduce[a>=0&&b>=0&&c>=0&&d>=0&&a+b+c+d==1&&a b+b c+c d>1/4] (* ->> False *)
+```
 
 ### Example 2
 
