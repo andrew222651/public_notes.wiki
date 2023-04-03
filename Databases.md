@@ -2,6 +2,8 @@ verifiers:
 * https://github.com/uwdb/Cosette
 * https://github.com/pschanely/CrossHair/discussions/193#discussioncomment-4259307
 
+type checker? <https://github.com/okbob/plpgsql_check>
+
 ChatGPT and SQL:
 * query1: Are these two SQL queries equivalent?
   select parts.pnum from parts;
