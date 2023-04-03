@@ -20,7 +20,8 @@ ChatGPT and SQL:
   supply table
 * query4: What's a case where these two SQL queries have different results?
   ["count bug" queries from https://demo.cosette.cs.washington.edu/]
-* response: [cases where they don't have different results]
+* GPT3.5 response: [cases where they don't have different results]
+* GPT4 response: "These queries would give different results when there are parts with a qoh value of 0, and there are no matching records in the "supplies" table for those parts"
 
 Suzuki - Internals of PostgreSQL: https://www.interdb.jp/pg/index.html
 * xmax is described as ["first as-yet-unassigned txid"](https://www.interdb.jp/pg/pgsql05.html#:~:text=First%20as%2Dyet%2Dunassigned%20txid)
