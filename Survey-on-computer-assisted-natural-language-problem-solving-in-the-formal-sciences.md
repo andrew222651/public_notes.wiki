@@ -49,6 +49,16 @@ Equality occurs when $d=0$ and $a=b=c=1/3$.
 
 An interesting but invalid proof. Other responses were similar.
 
+### Example 2
+
+> If $a, b, c, d \geq 0$ and $a + b + c + d = 1$ then prove that $ab + bc + cd + da \leq 1/4$.
+
+Response (GPT4): [the proof from <https://math.stackexchange.com/questions/1958773/prove-that-abbccd-le-frac14-if-abcd-1>,
+somewhat abridged]
+
+Note that this proposition is stronger than above but the proof is
+slightly neater.
+
 
 ## Other
 
