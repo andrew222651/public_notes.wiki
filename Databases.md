@@ -6,22 +6,23 @@ ChatGPT and SQL:
 * query1: Are these two SQL queries equivalent?
   select parts.pnum from parts;
   select parts.pnum from parts where false;
-* response: [Yes]
+  * response: [Yes]
 * query2: What's the difference between these two SQL queries?
   select parts.pnum from parts;
   select parts.pnum from parts where false;
-* response: The first query will select all pnum values from the parts table,
+  * response: The first query will select all pnum values from the parts table,
   while the second query will not return any results because the where clause
   filters out all rows with a false value.
 * query3: What's the difference between these two SQL queries? ["count bug"
   queries from https://demo.cosette.cs.washington.edu/]
-* response: [...] the first query uses a subquery to filter the parts table,
+  * response: [...] the first query uses a subquery to filter the parts table,
   while the second query uses a derived table to join the parts table with the
   supply table
 * query4: What's a case where these two SQL queries have different results?
   ["count bug" queries from https://demo.cosette.cs.washington.edu/]
-* GPT3.5 response: [cases where they don't have different results]
-* GPT4 response: "These queries would give different results when there are parts with a qoh value of 0, and there are no matching records in the "supplies" table for those parts"
+  * GPT3.5 response: [cases where they don't have different results]
+  * GPT4 response 1: "These queries would give different results when there are parts with a qoh value of 0, and there are no matching records in the `supplies` table for those parts"
+  * GPT4 response 2: [faulty reasoning that mixes up `count` and `count distinct`]
 
 Suzuki - Internals of PostgreSQL: https://www.interdb.jp/pg/index.html
 * xmax is described as ["first as-yet-unassigned txid"](https://www.interdb.jp/pg/pgsql05.html#:~:text=First%20as%2Dyet%2Dunassigned%20txid)
