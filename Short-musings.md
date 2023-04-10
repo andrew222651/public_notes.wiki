@@ -59,3 +59,4 @@ verses that are consistent with what comes before.
 A Paleo home: big house shared by a bunch of individuals and/or families, ample
 yard space, outdoor pool or natural body of water, greenery, fireplace
 
+Applied mathematics can be split into two clusters: natural sciences (physics, chemistry, biology, neuroscience) and "decision sciences" (economics, statistics, AI, computer science, finance)
