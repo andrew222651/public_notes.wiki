@@ -37,7 +37,7 @@ The following are commands that simulate keys that perform text editing actions 
 * `xvkbd -xsendevent -text '\C\S\[Right]'`
 
 Unfortunately, using `xvkbd` doesn't work in some applications, e.g.
-Firefox and Sublime Text.
+Firefox, Sublime Text, and Chrome's file dialog.
 
 
 *Screenshots*
