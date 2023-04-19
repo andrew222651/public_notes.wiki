@@ -25,10 +25,12 @@ can they code?
   them to write something new if they don't have anything already)
 * coding tests
   * I reliably make errors on exams that I wouldn't make otherwise, so I often
-    got worse results than i thought i deserved. whiteboard problems with
+    got worse results than I thought I deserved. Whiteboard problems with
     someone looking over my shoulder are even worse, I reliably think of the
-    solution within 30 minutes afterwards. on the other hand, tests are better
-    than nothing. so i'm happy with tests if other signals aren't available or if
+    solution within 30 minutes afterwards. If all candidates are affected
+    equally by this and the interviewers take it into account then there's no problem,
+    but I don't know how plausible that is.
+    On the other hand, tests are better than nothing. So I'm happy with tests if other signals aren't available or if
     the candidate doesn't mind.
   * an idea for a short but realistic test: code review a PR
   * ideally use previous results from centralized testing service like Triplebyte,
@@ -55,10 +57,15 @@ interview questions
 
 I included "general discussion" because I assume it can be used
 to assess things like social skills and intelligence, and it
-helps the candidate feel comfortable.
+helps the candidate feel comfortable (improving the quality
+of the interview and making the candidate feel good about the
+experience).
 However, there's [some evidence](https://www.nytimes.com/2017/04/08/opinion/sunday/the-utter-uselessness-of-job-interviews.html)
 that doing anything in an interview other than verifying
-what's on the candidate's resume is a waste of time.
-Hanson [says](https://www.overcomingbias.com/2014/07/firm-inefficiency.html#:~:text=too%20many%20people.-,Too%20Many%20Interviews,-%E2%80%93%20It%20is%20hard)
+what's on the candidate's resume is at best a waste of time.
+(Hanson [says](https://www.overcomingbias.com/2014/07/firm-inefficiency.html#:~:text=too%20many%20people.-,Too%20Many%20Interviews,-%E2%80%93%20It%20is%20hard)
 interviews are used to determine if the candidate would align with the
-interviewer's coalition.
+interviewer's coalition.)
+Maybe there's a way of leaving out general discussion and sticking
+to structured questions but in a way that feels socially natural, I'm
+not sure.
