@@ -1,6 +1,6 @@
 Browser exensions like Surfingkeys allow you to click links using the keyboard. To do this you first turn on "link hints", which are sequences of letters shown in a box beside each link on the page. Type the sequence of letters and you go to the link. But what if links are packed tightly together and hints cover each other up?
 
-![Overlapping link hints](https://i.imgur.com/nHxbFEC.png)
+![Overlapping link hints](https://user-images.githubusercontent.com/889657/233379197-9de0de55-d1dc-4567-9ad2-4b7620c3b8d5.png)
 
 One option is to have a keyboard shortcut that changes the z-index of overlapping hints so that ones on the bottom come to the top. That way we can flip through a stack of overlapping hints until we see the one we want.
 Below we describe one approach to implementing this behavior.
