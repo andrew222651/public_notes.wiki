@@ -88,3 +88,5 @@ Why do people get temporary disabilities (diseases) but not temporary
 superpowers?
 
 Why is anonymous criticism good in peer review but bad in internet comment sections?
+
+Some people say they only sleep 3-5 hours a night. Are they more productive than people who sleep 8?
