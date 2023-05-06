@@ -2,7 +2,7 @@
 
 heuristics are relevant because they sit in between generating candidate
 steps automatically (which requires no special teaching or memory aid) and
-generating them uniformly at random orexhaustively (which is useless).
+generating them uniformly at random or exhaustively (which is useless).
 heuristics may be general (see below) or
 branch-specific (e.g. major counting techiques, inequalities cheat sheet).
 they also may be more for information gathering or more for directly
