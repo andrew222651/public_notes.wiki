@@ -6,7 +6,7 @@ Disclaimer: Views expressed here by me are my own and in fact may no longer refl
 
 License: public domain
 
-Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_Page), [C2](http://wiki.c2.com/)
+Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_Page), [C2](http://wiki.c2.com/), [Xiangfeng Zhu](https://xzhu0027.gitbook.io/blog/)
 
 
 ## Contents
