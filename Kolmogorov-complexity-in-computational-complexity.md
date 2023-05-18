@@ -79,7 +79,7 @@ where the sum is on error inputs of length $n$.
 In particular, if $w^\ast$ is the lexicographically least such input,
 $2^{-K(w^\ast)} \leq f(n)$.
 In other words, $K(w^\ast) \geq \log(1/f(n))$.
-But it is shown in "An Introduction to Kolmogorov Complexity and its Applications"
+But it is shown in Sec. 2.7.1 of "An Introduction to Kolmogorov Complexity and its Applications"
 by Li and Vitanyi
 that no formal system can prove such
 a statement for infinitely many $n$.
