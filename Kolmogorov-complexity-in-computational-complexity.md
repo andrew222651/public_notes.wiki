@@ -4,6 +4,9 @@ both functions defined on finite strings.
 
 For any algorithm, the worst-case running time is within a constant of
 the $m$-expected running time ([link](http://www.scholarpedia.org/article/Algorithmic_probability#Expected_Time.2FSpace_Complexity_of_Algorithms_under_the_Universal_Distribution)).
+So you could do average-case analysis for the uniform distribution
+but by doing worst-case analysis (simpler) you get results for both worst-case
+and $m$-average case.
 
 I suspect resource-bounded KC can't be approximated in the worst case at all,
 since I doubt you can find a shortcut for running most programs for $t$ steps.
@@ -45,12 +48,9 @@ proportional to $2^j$.
 Resource-bounded KC is an upper bound on KC so if returning the length of the
 string is a good approximation for KC, it's even better for R-B KC.
 
-With running times, it turned out that $m$-average times are the same as worst-
-case times, so you could do average-case analysis for the uniform distribution
-but by doing worst-case analysis (simpler) you get results for both worst-case
-and $m$-average case.
-
-What about error instead of time?
+With running times, it turned out that $m$-average times are the same as
+worst-case times. What about error instead of time (probability of erring
+on a decision problem)?
 If an algorithm has worst-case error $1$, i.e. it's wrong at least once on
 every input length, does it have $m$-expected error $1$? Asymptotically? What
 about $0$ error?
