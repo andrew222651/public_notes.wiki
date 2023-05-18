@@ -21,7 +21,7 @@ If the function to be approximated is the constant $1$, then the algorithm
 has worst-case ratio $3$ but $m$-expected ratio $2$.
 
 Of course, this only applies to decidable problems.
-For any performance guarantee $a(n)$ for Kolmogorov complexity (KC), we have
+For any approximation performance guarantee $a(n)$ for Kolmogorov complexity (KC), we have
 $a(n) = \Omega( \sqrt{n/ \lg(n)} )$
 otherwise we have a short algorithm for high-K strings.
 A performance guarantee of $\sqrt{n}$ is possible by simply returning
