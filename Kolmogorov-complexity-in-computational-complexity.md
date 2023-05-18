@@ -26,10 +26,8 @@ $a(n) = \Omega( \sqrt{n/ \lg(n)} )$
 otherwise we have a short algorithm for high-K strings.
 A performance guarantee of $\sqrt{n}$ is possible by simply returning
 $\sqrt{|w|}$.
-The result from the previous paragraph does not preclude better
-$m$-average-case error.
 
-Simply computing $x \mapsto |x|+c$ has u-expected approximation
+Simply computing $x \mapsto |x|+c$ has uniform-expected approximation
 factor
 $$\sum_{i=1}^{n+c} P(K(w)=i\,\big|\,|w|=n) \frac{n+c}{i} = 1 + o(1)$$
 (use partial summation, then apply $P(K(x) \geq |x|-c) \geq 1-(1/2)^c)$,
