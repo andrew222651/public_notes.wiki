@@ -18,6 +18,9 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 <!-- https://stackoverflow.com/a/8972756/371334 -->
 [Survey on computer assisted natural language problem solving in the formal sciences](Survey-on-computer-assisted-natural-language-problem-solving-in-the-formal-sciences)
 
+### Computer science
+
+[Kolmogorov complexity in computational complexity](Kolmogorov-complexity-in-computational-complexity)
 
 ### Business
 
