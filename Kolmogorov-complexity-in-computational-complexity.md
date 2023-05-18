@@ -8,7 +8,7 @@ the $m$-expected running time ([link](http://www.scholarpedia.org/article/Algori
 I suspect resource-bounded KC can't be approximated in the worst case at all,
 since I doubt you can find a shortcut for running most programs for $t$ steps.
 Whatever it is, the best approximation ratio is within a constant factor of
-the best $m$-expected error.
+the best $m$-expected error:
 Analogously to running time, the $m$-expected approximation ratio is within
 constant factors of the worst-case approximation ratio.
 This means the errors are equivalent unless the error is a constant.
