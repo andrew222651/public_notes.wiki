@@ -83,3 +83,8 @@ But it is shown in Sec. 2.7.1 of "An Introduction to Kolmogorov Complexity and i
 by Li and Vitanyi
 that no formal system can prove such
 a statement for infinitely many $n$.
+
+<!--
+See also:
+* [Incompressibility method](https://en.wikipedia.org/w/index.php?title=Incompressibility_method&oldid=1143081380#Turing-machine_time_complexity)
+-->
