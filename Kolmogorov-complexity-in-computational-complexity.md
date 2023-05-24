@@ -72,7 +72,8 @@ I conclude that $m$-expected error deserves to be studied apart from worst-case.
 However, a serious problem shows up with upper bounds.
 Say an algorithm is proved to have at most $m$-expected error $f(n) \to 0$ and
 there are infinitely many wrong answers.
-(We'll be a little lax and use $2^{-K}$ instead of $m$.)
+(We'll be a little lax and use $2^{-K}$ instead of $m$,
+see [bounds](http://www.scholarpedia.org/article/Algorithmic_probability#Discrete_Universal_A_Priori_Probability:~:text=%C2%A0.-,The%20Coding%20Theorem,-of%20L.A).)
 Then for each input length $n$, we have
 $\sum_w 2^{-K(w)} \leq f(n)$,
 where the sum is on error inputs of length $n$.
