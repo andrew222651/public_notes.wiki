@@ -1,7 +1,7 @@
 When submitting a merge request and requesting a code review, authors can
 communicate their confidence in the patch on a three-point scale:
 
-* low = I wouldn’t be surprised if this code has problems
+* low = I would be surprised if this code doesn't have problems
 * medium = I don’t have a strong belief either way
 * high = I would be surprised if this code has problems
 
