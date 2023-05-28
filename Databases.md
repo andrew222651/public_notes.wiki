@@ -134,3 +134,5 @@ In postgres, `select pg_typeof('foo');` gives `unknown` but
 Why wouldn't we use `REPEATABLE READ` by default? Well for example,
 updating a row in a `REPEATABLE READ` transaction that has been
 updated since the transaction started causes an error: <https://www.interdb.jp/pg/pgsql05.html#:~:text=(11)-,ABORT,-this%20transaction%20%20/*%20First>
+
+Write to external system within atomic transaction: "transactional outbox pattern"
