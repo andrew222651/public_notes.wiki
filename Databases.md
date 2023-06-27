@@ -80,8 +80,7 @@ snapshots of the db from the parent https://stackoverflow.com/a/64070103/371334
 
 give uniqueness (and other) constraints a name like
 `product_no integer CONSTRAINT must_be_different UNIQUE`
-and then you can grep error messages for the name to figure out what the error
-was
+to make it easier to identify the origin of an error
 
 In PostgreSQL, if we do these concurrently,
 ```sql
