@@ -19,8 +19,8 @@ are they smart?
 
 can they code?
 * work experience
-* past open source contributions. if they don't have any, give them an open
-  source issue to resolve (maybe even pay them for it)
+* past open source contributions. if they don't have any, give them an [open
+  source issue](https://goodfirstissue.dev/) to resolve (maybe even pay them for it)
 * web Q&A contributions or expository articles about technology (again, invite
   them to write something new if they don't have anything already)
 * coding tests
