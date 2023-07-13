@@ -136,3 +136,8 @@ updating a row in a `REPEATABLE READ` transaction that has been
 updated since the transaction started causes an error: <https://www.interdb.jp/pg/pgsql05.html#:~:text=(11)-,ABORT,-this%20transaction%20%20/*%20First>
 
 Write to external system within atomic transaction: "transactional outbox pattern"
+
+cloud providers offer [managed db services](https://aws.amazon.com/rds/aurora/)
+with the API of postgres
+or mysql but a modified storage layer. they handle storage scaling,
+snapshot backups, replicas, fault tolerance, zero downtime patching.
