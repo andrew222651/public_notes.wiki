@@ -36,8 +36,8 @@ https://dev.mysql.com/doc/refman/8.0/en/constraint-foreign-key.html
 
 the point of normal form is to be DRY and minimize the possibility of
 inconsistencies. if taking a database out of normal form would increase
-performance it's a valid tradeoff to consider. Indeed, caching can
-be thought of intentionally storing data redundantly.
+performance it's a valid tradeoff to consider. Indeed, caching always
+involves storing data redundantly.
 
 extracting subqueries:
 * views, "with" clauses https://stackoverflow.com/questions/10674761/difference-between-sql-view-and-with-clause
