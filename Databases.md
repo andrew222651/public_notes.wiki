@@ -141,3 +141,12 @@ cloud providers offer [managed db services](https://aws.amazon.com/rds/aurora/)
 with the API of postgres
 or mysql but a modified storage layer. they handle storage scaling,
 snapshot backups, replicas, fault tolerance, zero downtime patching.
+
+pattern for data with history: use two columns, `set_at` (datetime)
+and `is_current` (boolean). Exactly one row corresponding to a given
+datum can have `is_current=true`.
+All columns with `is_current=false` are read-only. The `is_current`
+column is always read-only. Update a datum by selecting the current
+row for update, saving the results, updating the row with the new values
+including `set_at`, then inserting a new row equal to the old row with
+`is_current=false`. Might be better to have a "current" table and "non-current" table, then the constraints are easier to realize?
