@@ -55,3 +55,6 @@ friends would make a difference." I think it should be "of him", as in "for the 
 of him", "the size of him". Fowler says "of his" is supposed to mean "among his", e.g. "friend of mine"
 meaning "one among my friends".
 
+"it reminded me of me" vs "it reminded me of myself"? looks like it's "myself":
+* https://www.google.com/search?q=%22reminded+me+of+me%22+site%3Agutenberg.org
+* https://www.google.com/search?q=%22reminded+me+of+myself%22+site%3Agutenberg.org
