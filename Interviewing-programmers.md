@@ -14,8 +14,10 @@ be very valuable to them
 
 ### Criteria
 
+<!--
 are they smart?
 * scientific publications (especially single-author), SAT scores and academic contests (but see below about tests), general knowledge, precocity
+-->
 
 can they code?
 * work experience
