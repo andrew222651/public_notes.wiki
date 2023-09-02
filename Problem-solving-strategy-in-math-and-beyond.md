@@ -56,9 +56,7 @@ equations. Don't expect to just memorize formulas and bash geometry problems."
 * You can't write piano music all in your head, you have to press some keys to
   help prompt ideas. in math, paper is the piano: write stuff down. this can be
   thought of as freeing mental RAM.
-* don't just give up because the solution is not apparent in one step; it might
-  only be discovered after thinking, trying something plausible (e.g. a heuristic), seeing what
-  happens, and using what that generated to come up with new ideas
+* when deciding whether to try something or not, factor in not just how likely it is to solve the problem in one step but also the fact that the process of trying it may help you generate further ideas
 
 
 ### Beyond
