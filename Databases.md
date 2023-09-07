@@ -137,9 +137,9 @@ updated since the transaction started causes an error: <https://www.interdb.jp/p
 
 Write to external system within atomic transaction: "transactional outbox pattern"
 
-cloud providers offer [managed db services](https://aws.amazon.com/rds/aurora/)
-with the API of postgres
-or mysql but a modified storage layer. they handle storage scaling,
+Services like [AWS Aurora](https://aws.amazon.com/rds/aurora/) and
+[YugabyteDB](https://www.yugabyte.com/) offer
+the API of postgres or mysql but a modified storage layer. they handle storage scaling,
 snapshot backups, replicas, fault tolerance, zero downtime patching.
 
 pattern for data with history: use two columns, `set_at` (datetime)
