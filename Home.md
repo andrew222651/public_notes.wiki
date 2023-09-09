@@ -22,6 +22,12 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Kolmogorov complexity in computational complexity](Kolmogorov-complexity-in-computational-complexity)
 
+
+### Economics
+
+[Hansonian questions](Hansonian-questions)
+
+
 ### Business
 
 [Interviewing programmers](Interviewing-programmers)
@@ -47,7 +53,5 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 [Advice for students](Advice-for-students)
 
 [Short musings](Short-musings)
-
-[Hansonian questions](Hansonian-questions)
 
 [Highlights of Canadian geography](Highlights-of-Canadian-geography)
