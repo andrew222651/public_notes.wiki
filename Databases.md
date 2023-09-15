@@ -150,3 +150,5 @@ column is always read-only. Update a datum by selecting the current
 row for update, saving the results, updating the row with the new values
 including `set_at`, then inserting a new row equal to the old row with
 `is_current=false`. Might be better to have a "current" table and "non-current" table, then the constraints are easier to realize?
+
+Why use a 0/1-to-1 relationship? If you use pessimistic concurrency control, the smallest entity you can lock is a row, so if you want to lock only part of a row you can split columns across two tables. Alternatives: Postgres advisory locks only have a 64-bit key. A somewhat better option is to create an auxiliary table, where rows contain a row ID from the main table and a lock type. To modify data from the main table you first lock the corresponding row in the auxiliary table. In both cases it's up to clients to use them.
