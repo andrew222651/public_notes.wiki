@@ -66,6 +66,7 @@ slightly neater.
 
 ## Other
 
+* [Llemma](https://huggingface.co/EleutherAI/llemma_34b), [WizardMath](https://huggingface.co/WizardLM/WizardMath-70B-V1.0)
 * [NaturalProver](https://arxiv.org/abs/2205.12910)
 * [AlphaCode](https://deepmind.com/blog/article/Competitive-programming-with-AlphaCode)
   * Trained on 3GB corpus of algorithm design problems and solutions.
