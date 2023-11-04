@@ -5,8 +5,7 @@ literature, I haven't checked.)
 Should job candidates place [conditional
 bets](http://mason.gmu.edu/~rhanson/dumpceo.html) on how productive they’d be
 if hired?
--->
-<!--
+
 Should other people who know the candidate or company be able to bet too?
 redundant
 -->
@@ -73,7 +72,10 @@ If tastes in physical beauty
 [change](https://www.nytimes.com/1977/10/23/archives/when-fat-was-in-fashion-abundant-flesh-was-a-thing-of-beauty-to.html)
 a lot, to what extent can they be explained by sexual selection?
 
+<!--
 Why are criminals so disliked?
+answered: https://www.overcomingbias.com/p/to-sue-or-to-shun
+-->
 
 In schools, why do teachers but not students get comfortable office chairs?
 
