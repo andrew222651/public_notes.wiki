@@ -164,9 +164,12 @@ Suppose rows in table B reference rows in table A in a many-to-one relationship,
 and we want to impose a constraint on all rows in B that refer to the same
 row in B, e.g. enforce a maximum sum. One option is to lock B whenever we
 insert or update rows there (_Database Systems: The Complete Book_ sec. 18.6.3).
-Another option is to lock the row in A referenced by the rows in B that we're
+Another option is for all transactions to lock the row in A referenced by the rows in B that they're
 working with. In each case more is locked than necessary (although see above
 about 0/1-to-1 relationships). Also in each case we could do the locking
 and checking in a `before insert or update` trigger but applications should
 probably acquire the locks themselves beforehand to make sure the transaction
-gets locks in a certain order to avoid deadlocks.
+gets locks in a certain order to avoid deadlocks. Using a trigger on B
+that locks the row in A and performs the validation is a solution that
+avoids a table lock but also guarantees correctness even if applications
+fail to acquire explicit locks.
