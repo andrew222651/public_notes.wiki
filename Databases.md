@@ -32,7 +32,8 @@ Suzuki - Internals of PostgreSQL: https://www.interdb.jp/pg/index.html
 
 mysql automatically creates indexes for all primary and foreign keys, and
 uniqueness constraints (which it uses to speed up uniqueness enforcement)
-https://dev.mysql.com/doc/refman/8.0/en/constraint-foreign-key.html
+<https://dev.mysql.com/doc/refman/8.0/en/constraint-foreign-key.html>.
+Postgres only creates indexes for primary keys.
 
 the point of normal form is to be DRY and minimize the possibility of
 inconsistencies. if taking a database out of normal form would increase
