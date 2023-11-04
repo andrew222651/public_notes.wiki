@@ -171,5 +171,5 @@ and checking in a `before insert or update` trigger but applications should
 probably acquire the locks themselves beforehand to make sure the transaction
 gets locks in a certain order to avoid deadlocks. Using a trigger on B
 that locks the row in A and performs the validation is a solution that
-avoids a table lock but also guarantees correctness even if som
+avoids a table lock but also guarantees correctness even if some
 applications do not acquire explicit locks.
