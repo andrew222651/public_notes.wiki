@@ -156,7 +156,7 @@ including `set_at`, then inserting a new row equal to the old row with
 Why use a 0/1-to-1 relationship? If you use pessimistic concurrency control, the smallest entity you can lock is a row, so if you want to lock only part of a row you can split columns across two tables. Alternatives: Postgres advisory locks only have a 64-bit key. A somewhat better option is to create an auxiliary table, where rows contain a row ID from the main table and a lock type. To modify data from the main table you first lock the corresponding row in the auxiliary table.
 
 Why not to use `on delete cascade`? A simple method of garbage collection
-is using `on delete restrict` or `on delete cascade` in the referencing
+is using `on delete restrict` or `on delete no action` in the referencing
 tables, and then attempting to delete rows in the referenced table.
 The rows are deleted without error iff they had no references.
 
