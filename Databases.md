@@ -137,10 +137,11 @@ updated since the transaction started causes an error: <https://www.interdb.jp/p
 
 Write to external system within atomic transaction: "transactional outbox pattern"
 
-Services like [AWS Aurora](https://aws.amazon.com/rds/aurora/) and
-[YugabyteDB](https://www.yugabyte.com/) offer
+Services like [AWS Aurora](https://aws.amazon.com/rds/aurora/) offer
 the API of postgres or mysql but a modified storage layer. they handle storage scaling,
 snapshot backups, replicas, fault tolerance, zero downtime patching.
+[YugabyteDB](https://www.yugabyte.com/) has similar features and is
+open source.
 
 pattern for data with history: use two columns, `set_at` (datetime)
 and `is_current` (boolean). Exactly one row corresponding to a given
