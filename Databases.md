@@ -153,7 +153,14 @@ row for update, saving the results, updating the row with the new values
 including `set_at`, then inserting a new row equal to the old row with
 `is_current=false`. Might be better to have a "current" table and "non-current" table, then the constraints are easier to realize?
 
-Why use a 0/1-to-1 relationship? If you use pessimistic concurrency control, the smallest entity you can lock is a row, so if you want to lock only part of a row you can split columns across two tables. Alternatives: Postgres advisory locks only have a 64-bit key. A somewhat better option is to create an auxiliary table, where rows contain a row ID from the main table and a lock type. To modify data from the main table you first lock the corresponding row in the auxiliary table.
+Why might you use a 0/1-to-1 relationship? If you use pessimistic concurrency control, the smallest entity you can lock is a row, so if you want to lock only part of a row you can split columns across two tables. Alternatives: Postgres advisory locks only have a 64-bit key. A somewhat better option is to create an auxiliary table, where rows contain a row ID from the main table and a lock type. To modify data from the main table you first lock the corresponding row in the auxiliary table.
+
+Why might you not use a 0/1-to-1 relationship?
+If you want a composite index, its columns have to be in the same table.
+If you're stuck with two tables and you want to filter based on one column
+from each, you'd have to create a new table-like object with the joined data and a
+composite index; the table-like thing can be a normal table kept up to date
+with triggers, or a materialized view. 
 
 Why not to use `on delete cascade`? A simple method of garbage collection
 is using `on delete restrict` or `on delete no action` in the referencing
