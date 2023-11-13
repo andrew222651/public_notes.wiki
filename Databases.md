@@ -105,8 +105,13 @@ e.g. a unique constraint may cause you to wait
 
 postgres text searching https://dba.stackexchange.com/a/10696/249985
 * equality: default index (BST) is fine
-* LIKE 'blah%': text_pattern_ops index, it works the same as default but default
-  doesn't work for some reason. might as well use for equality too
+* inequalities/prefixes e.g. `LIKE 'blah%'`: if the `text` column has no
+  collation set, run `SHOW LC_COLLATE` to see your default collation.
+  If the collation is POSIX, you can use the default BST index. Otherwise,
+  do
+```
+create index <name> on <table> (<col> collate "<collation>" text_pattern_ops);
+```
 * general regexes: https://www.postgresql.org/docs/15/pgtrgm.html
 * natural language search: https://www.postgresql.org/docs/current/textsearch-intro.html
 
