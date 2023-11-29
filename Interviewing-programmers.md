@@ -14,10 +14,8 @@ be very valuable to them
 
 ### Criteria
 
-<!--
-are they smart?
+are they smart? apparently this is a good predictor of career success
 * scientific publications (especially single-author), SAT scores and academic contests (but see below about tests), general knowledge, precocity
--->
 
 can they code?
 * work experience
@@ -51,23 +49,21 @@ interview goals
 * try to get to know the person rather than interrogate them
 * verify resume or tests
 
-interview questions
-* talk about past coding/writing
-* general discussion about their history, interests, and technology opinions
+selected interview questions
+* technology opinions, e.g. pros and cons of a language/framework
+  * the answer will reveal how much they know about it
+* when/how did you get into programming?
+  * indicates precocity (which isn't necessary, of course)
 * just ask directly whether they have what you're looking for and if so how
   they could convince you
 
-I included "general discussion" because I assume it can be used
-to assess things like social skills and intelligence, and it
-helps the candidate feel comfortable (improving the quality
-of the interview and making the candidate feel good about the
-experience).
-However, there's [some evidence](https://www.nytimes.com/2017/04/08/opinion/sunday/the-utter-uselessness-of-job-interviews.html)
+There's [some evidence](https://www.nytimes.com/2017/04/08/opinion/sunday/the-utter-uselessness-of-job-interviews.html)
 that doing anything in an interview other than verifying
 what's on the candidate's resume is at best a waste of time.
 (Hanson [says](https://www.overcomingbias.com/2014/07/firm-inefficiency.html#:~:text=too%20many%20people.-,Too%20Many%20Interviews,-%E2%80%93%20It%20is%20hard)
 interviews are used to determine if the candidate would align with the
 interviewer's coalition.)
-Maybe there's a way of leaving out general discussion and sticking
-to structured questions but in a way that feels socially natural, I'm
-not sure.
+Given this, I think it's still good to keep the style of interviews as natural and conversational
+as possible, which helps the interviewee feel comfortable (improving the quality
+of the interview and making the candidate feel good about the
+experience).
