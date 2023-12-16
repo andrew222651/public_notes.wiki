@@ -67,7 +67,9 @@ the docs here https://www.postgresql.org/docs/current/transaction-iso.html#XACT-
 imply that UPDATE, DELETE, and SELECT ... FOR UPDATE work in two phases, one to
 find the rows that match their where clause, then another to operate on each
 found row which involves waiting to get a lock, updating/selecting/deleting
-the row (if the where clause still matches), then keeping the lock for the rest
+the row (if the where clause still matches [what if the where clause
+depends on a column from a joined table that's not being locked?]),
+then keeping the lock for the rest
 of the transaction. if while waiting for the lock a row is added that matches
 the `where` clause, you won't update/delete/select the new row.
 
