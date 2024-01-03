@@ -115,7 +115,8 @@ postgres text searching https://dba.stackexchange.com/a/10696/249985
 create index <name> on <table> (<col> collate "<collation>" text_pattern_ops);
 ```
 * general regexes: https://www.postgresql.org/docs/15/pgtrgm.html
-* natural language search: https://www.postgresql.org/docs/current/textsearch-intro.html
+* (basic) natural language search: https://www.postgresql.org/docs/current/textsearch-intro.html
+* more full text search features: <https://github.com/paradedb/paradedb>
 
 if transaction A does select for update on a row, then transaction B requests an
 exclusive table lock, then transaction C does select for update on a different
