@@ -177,7 +177,7 @@ The rows are deleted without error iff they had no references.
 
 Suppose rows in table B reference rows in table A in a many-to-one relationship,
 and we want to impose a constraint on all rows in B that refer to the same
-row in B, e.g. enforce a maximum sum. One option is to lock B whenever we
+row in A, e.g. enforce a maximum sum. One option is to lock B whenever we
 insert or update rows there (_Database Systems: The Complete Book_ sec. 18.6.3).
 Another option is for all transactions to lock the row in A referenced by the rows in B that they're
 working with. In each case more is locked than necessary (although see above
