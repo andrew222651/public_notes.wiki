@@ -44,6 +44,8 @@ Who and whom:
   * https://www.google.com/search?q=%22to+whomever+is%22+site%3Agutenberg.org
   * https://books.google.com/ngrams/graph?content=to+whoever+is%2Cto+whomever+is&year_start=1800&year_end=2019&corpus=26&smoothing=3&direct_url=t1%3B%2Cto%20whoever%20is%3B%2Cc0%3B.t1%3B%2Cto%20whomever%20is%3B%2Cc0
 * Free relative clause: "And now that was who Sam was courting" (from [_Going Infinite_](https://en.wikipedia.org/w/index.php?title=Going_Infinite&oldid=1185709601)) I think should use "whom", but the data from [["that (is OR was) (who OR whom) (he OR she OR we)"]](https://www.google.com/search?q=%22that+%28is+OR+was%29+%28who+OR+whom%29+%28he+OR+she+OR+we%29%22+site%3Agutenberg.org) is small and conflicting. Wikipedia says "Modern guides to English usage say that the relative pronoun should take the case appropriate to the relative clause, not the function performed by that clause within an external clause." If we expand to "And now that was the type of person who[m] Sam was courting" it's definitely "whom".
+  * "Kane had words of praise for Musiala, who he says has been fantastic" I think because you'd say "he says he has been fantastic"
+
 
 Speaking about a sports team:
 "Toronto will be unstoppable if they get a new practice facility" implies
@@ -59,3 +61,10 @@ meaning "one among my friends".
 "it reminded me of me" vs "it reminded me of myself"? looks like it's "myself":
 * https://www.google.com/search?q=%22reminded+me+of+me%22+site%3Agutenberg.org
 * https://www.google.com/search?q=%22reminded+me+of+myself%22+site%3Agutenberg.org
+
+"hold onto" vs "hold on to"
+* there are numerous hits in Gutenberg for both, but the few "onto" ones I checked appeared newer and American
+* other evidence points to "on to"
+  * https://books.google.com/ngrams/graph?content=hold+on+to+it%2Chold+onto+it
+  * [this](https://ell.stackexchange.com/a/124926/9086) grammatical theory makes sense to me
+* thus it's "log in to" not "log into"
