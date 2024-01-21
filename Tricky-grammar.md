@@ -62,7 +62,7 @@ meaning "one among my friends".
 * https://www.google.com/search?q=%22reminded+me+of+me%22+site%3Agutenberg.org
 * https://www.google.com/search?q=%22reminded+me+of+myself%22+site%3Agutenberg.org
 
-"hold onto" vs "hold on to"
+"hold onto" vs "hold on to":
 * there are numerous hits in Gutenberg for both, but the few "onto" ones I checked appeared newer and American
 * other evidence points to "on to"
   * https://books.google.com/ngrams/graph?content=hold+on+to+it%2Chold+onto+it
