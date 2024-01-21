@@ -52,11 +52,17 @@ one? Seasteading? Form more-dynamic enclave within the country? Work in
 digital/crypto realm? Is this a [farmer-forager](http://www.overcomingbias.com/2010/10/fear-made-farmers.html)
 issue? Can foragers be dynamic?
 
+<!--
 In Japan, finding a defendant not guilty is culturally frowned upon, and
 the consequences of this are predictably bizarre; see
 [link1](https://www.youtube.com/watch?v=IRn4xzaugbk),
 [link2](https://en.wikipedia.org/wiki/I_Just_Didn't_Do_It).
 Is there a hidden rationality here?
+
+They care more about false positives than we do.
+https://en.wikipedia.org/wiki/Conviction_rate#Japan
+So prosecutors (who probably have most of the information a court would) don't take cases if they think the suspect didn't do it, which doesn't sound unreasonable. 
+-->
 
 <!-- see comments
 The fact that classical utilitarianism and preference utilitarianism are
