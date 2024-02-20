@@ -68,3 +68,6 @@ meaning "one among my friends".
   * https://books.google.com/ngrams/graph?content=hold+on+to+it%2Chold+onto+it
   * [this](https://ell.stackexchange.com/a/124926/9086) grammatical theory makes sense to me
 * thus it's "log in to" not "log into"
+
+"I who lie here, sweet Ovid, poet of tender passions,
+fell victim to my own sharp wit."
