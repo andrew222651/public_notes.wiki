@@ -9,7 +9,9 @@ License: public domain
 Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_Page), [C2](http://wiki.c2.com/), [Xiangfeng Zhu](https://xzhu0027.gitbook.io/blog/)
 
 
-## Contents
+# Contents
+
+## Formal science
 
 ### Problem solving
 
@@ -22,13 +24,15 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Kolmogorov complexity in computational complexity](Kolmogorov-complexity-in-computational-complexity)
 
-
-### Economics
+## Models
 
 [Hansonian questions](Hansonian-questions)
 
+[Statistics](Statistics)
 
-### Business
+## Engineering
+
+### Business (economic engineering)
 
 [Interviewing programmers](Interviewing-programmers)
 
@@ -44,7 +48,7 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 [Expressing confidence within a merge request](Expressing-confidence-within-a-merge-request)
 
 
-### Misc.
+## Misc.
 
 [Comparing cities by climate](Comparing-cities-by-climate)
 
