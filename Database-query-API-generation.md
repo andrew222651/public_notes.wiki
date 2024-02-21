@@ -31,7 +31,7 @@ Processing
   * SELECT-only permission
   * Use https://github.com/wseaton/sqloxide to validate query
     * whitelist functions
-    * SELECT statement
+    * query must be single SELECT statement
     * no explicit row locking
   * wrap with json_agg
 
