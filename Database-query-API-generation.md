@@ -28,7 +28,11 @@ Processing
   * custom tools
     * how is API schema generated?
 * SQL + row level security
-  * Use https://github.com/wseaton/sqloxide to validate query (whitelist functions, etc)
+  * SELECT-only permission
+  * Use https://github.com/wseaton/sqloxide to validate query
+    * whitelist functions
+    * SELECT statement
+    * no explicit row locking
   * wrap with json_agg
 
 Anti-DoS
