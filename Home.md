@@ -39,6 +39,8 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 ### Software development and IT in general
 
+[API generation](API-generation)
+
 [Databases](Databases)
 
 [UI graphics: Showing the next rectangle in a pile](Showing-the-next-rectangle-in-a-pile)
