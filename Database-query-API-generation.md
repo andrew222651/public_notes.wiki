@@ -28,7 +28,7 @@ Processing
   * custom tools
     * how is API schema generated?
 * SQL + row level security
-  * SELECT-only permission
+  * the user should have SELECT-only permission on whitelisted tables
   * Use https://github.com/wseaton/sqloxide to validate query
     * whitelist functions
     * query must be single SELECT statement
