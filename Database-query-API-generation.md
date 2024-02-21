@@ -4,7 +4,10 @@ Data permissions
     * https://www.postgresql.org/docs/current/functions-admin.html#FUNCTIONS-ADMIN-SET
     * https://github.com/graphile/crystal/issues/542#issuecomment-820271404
   * Impersonate db user https://stackoverflow.com/a/2998680/371334
-* Rewrite query: replace tables with subqueries enforcing permissions in where clause (row level security is probably preferable)
+* Rewrite query: replace tables with subqueries enforcing permissions in where clause
+  * see Zhang, X. "Designing a SQL Query Rewriter to Enforce Database Row Level
+Security." (2016)
+  * row level security is probably preferable
 * use fixed query template with where clause included
 
 Syntax
