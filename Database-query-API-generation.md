@@ -33,9 +33,14 @@ Processing
     * whitelist functions
     * query must be single SELECT statement
     * no explicit row locking (prevent deadlocks)
+    * anti-DoS (see below)
   * wrap with json_agg
 
 Anti-DoS
-* https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-STATEMENT-TIMEOUT
-* check estimated cost from EXPLAIN (can be an underestimate or overestimate, more details [here](https://www.pgmustard.com/blog/2018/12/14/row-count-estimates-in-postgres))
+* a max running time for queries can be set with https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-STATEMENT-TIMEOUT
+* but what if queries can max out CPU/RAM even if not for long? can we detect
+  them ahead of time?
+  * recursive CTEs could become tight loops
+  * same for functions (but they should be whitelisted anyway)
+  * ?
 * SQL Server has per-user [resource limits](https://learn.microsoft.com/en-us/sql/relational-databases/resource-governor/resource-governor?view=sql-server-ver16)
