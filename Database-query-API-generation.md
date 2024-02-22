@@ -32,9 +32,10 @@ Processing
   * Use https://github.com/wseaton/sqloxide to validate query
     * whitelist functions
     * query must be single SELECT statement
-    * no explicit row locking
+    * no explicit row locking (prevent deadlocks)
   * wrap with json_agg
 
 Anti-DoS
 * https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-STATEMENT-TIMEOUT
-* check estimated cost from EXPLAIN
+* check estimated cost from EXPLAIN (can be an underestimate or overestimate, more details [here](https://www.pgmustard.com/blog/2018/12/14/row-count-estimates-in-postgres))
+* SQL Server has per-user [resource limits](https://learn.microsoft.com/en-us/sql/relational-databases/resource-governor/resource-governor?view=sql-server-ver16)
