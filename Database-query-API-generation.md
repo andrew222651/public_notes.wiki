@@ -37,9 +37,14 @@ Processing
   * wrap with json_agg
 
 Anti-DoS
-* a max running time for queries can be set with https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-STATEMENT-TIMEOUT
-* but what if queries can max out CPU/RAM even if not for long? can we detect
-  them ahead of time?
+* max running time for queries can be set with https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-STATEMENT-TIMEOUT
+* According to [this](https://stackoverflow.com/a/61348800/371334), RAM usage for a connection is at most temp_buffers + work_mem (both terms are configurable)
+* is this sufficient?
+  * filling storage is infeasible because it's slow
+  * in e.g. 100ms, I was unable to run `select * from generate_series(1, n)` for
+  values of `n` large enough to send much data over the network 
+  * the query will be using a combination of scarce CPU and I/O time for its duration. the kernel will allocate this \~proportionally among connections (each is a single-threaded process assuming parallelism is disabled).
+* if it's somehow not, can we detect resource-hungry queries ahead of time?
   * recursive CTEs could become tight loops
   * same for functions (but they should be whitelisted anyway)
   * ?
