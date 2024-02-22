@@ -1,3 +1,15 @@
+Suzuki, H. _Internals of PostgreSQL_.: https://www.interdb.jp/pg/index.html
+* xmax is described as ["first as-yet-unassigned txid"](https://www.interdb.jp/pg/pgsql05.html#:~:text=First%20as%2Dyet%2Dunassigned%20txid)
+  when it's actually 1 + the last inactive txid according to later text
+
+Postgres-compatible tools adding sharding, failover, backups, zero-downtime patching, etc:
+* [AWS Aurora](https://aws.amazon.com/rds/aurora/)
+* [YugabyteDB](https://www.yugabyte.com/)
+* [Citus](https://github.com/citusdata/citus)
+
+
+## SQL
+
 verifiers:
 * https://github.com/uwdb/Cosette
 * https://github.com/pschanely/CrossHair/discussions/193#discussioncomment-4259307
@@ -26,30 +38,12 @@ ChatGPT and SQL:
   * GPT4 response 1: "These queries would give different results when there are parts with a qoh value of 0, and there are no matching records in the `supplies` table for those parts"
   * GPT4 response 2: [faulty reasoning that mixes up `count` and `count distinct`]
 
-Suzuki - Internals of PostgreSQL: https://www.interdb.jp/pg/index.html
-* xmax is described as ["first as-yet-unassigned txid"](https://www.interdb.jp/pg/pgsql05.html#:~:text=First%20as%2Dyet%2Dunassigned%20txid)
-  when it's actually 1 + the last inactive txid according to later text
-
-mysql automatically creates indexes for all primary and foreign keys, and
-uniqueness constraints (which it uses to speed up uniqueness enforcement)
-<https://dev.mysql.com/doc/refman/8.0/en/constraint-foreign-key.html>.
-Postgres only creates indexes for primary keys.
-
-the point of normal form is to be DRY and minimize the possibility of
-inconsistencies. if taking a database out of normal form would increase
-performance it's a valid tradeoff to consider. Indeed, caching always
-involves storing data redundantly.
-
-extracting subqueries:
+compositionality:
 * views, "with" clauses https://stackoverflow.com/questions/10674761/difference-between-sql-view-and-with-clause
 * table functions https://wiki.postgresql.org/wiki/Inlining_of_SQL_functions#Table_functions
 * plpgsql functions https://stackoverflow.com/a/24771561/371334
 
 think of `select` as list comprehension
-
-why does select sometimes return duplicates in results? i now think that this
-only happens when selecting a subset of columns such that the results would be
-unique of all columns were included
 
 challenges:
 * Joe Celko's SQL Puzzles and Answers
@@ -63,15 +57,45 @@ group by x, within group take row that maximizes y
 https://stackoverflow.com/questions/7745609/sql-select-only-rows-with-max-value-on-a-column
 or https://dba.stackexchange.com/a/159899/249985
 
-the docs here https://www.postgresql.org/docs/current/transaction-iso.html#XACT-READ-COMMITTED
-imply that UPDATE, DELETE, and SELECT ... FOR UPDATE work in two phases, one to
-find the rows that match their where clause, then another to operate on each
-found row which involves waiting to get a lock, updating/selecting/deleting
-the row (if the where clause still matches [what if the where clause
-depends on a column from a joined table that's not being locked?]),
-then keeping the lock for the rest
-of the transaction. if while waiting for the lock a row is added that matches
-the `where` clause, you won't update/delete/select the new row.
+give uniqueness (and other) constraints a name like
+`product_no integer CONSTRAINT must_be_different UNIQUE`
+to make it easier to identify the origin of an error
+
+`exclude` constraints generalize `unique` constraints and can e.g. ensure that
+ranges don't overlap. indexes are used for the same reason they are with
+`unique`
+
+In postgres, `select pg_typeof('foo');` gives `unknown` but
+`select 'foo' \gdesc` gives `text`
+
+
+## Performance
+
+mysql automatically creates indexes for all primary and foreign keys, and
+uniqueness constraints (which it uses to speed up uniqueness enforcement)
+<https://dev.mysql.com/doc/refman/8.0/en/constraint-foreign-key.html>.
+Postgres only creates indexes for primary keys.
+
+the point of normal form is to be DRY and minimize the possibility of
+inconsistencies. if taking a database out of normal form would increase
+performance it's a valid tradeoff to consider. Indeed, caching always
+involves storing data redundantly.
+
+postgres text searching https://dba.stackexchange.com/a/10696/249985
+* equality: default index (BST) is fine
+* inequalities/prefixes e.g. `LIKE 'blah%'`: if the `text` column has no
+  collation set, run `SHOW LC_COLLATE` to see your default collation.
+  If the collation is POSIX, you can use the default BST index. Otherwise,
+  do
+```
+create index <name> on <table> (<col> collate "<collation>" text_pattern_ops);
+```
+* general regexes: https://www.postgresql.org/docs/15/pgtrgm.html
+* (basic) natural language search: https://www.postgresql.org/docs/current/textsearch-intro.html
+* more full text search features: <https://github.com/paradedb/paradedb>
+
+
+## Concurrency control features
 
 if clients can acquire multiple locks, they have to be acquired in the same
 order. this includes row locks in a single query: https://dba.stackexchange.com/a/257229/249985
@@ -82,9 +106,15 @@ transaction https://www.postgresql.org/message-id/1154639749.24639.22.camel%40do
 by default, subqueries of an SQL statement may be evaluated against different
 snapshots of the db from the parent https://stackoverflow.com/a/64070103/371334
 
-give uniqueness (and other) constraints a name like
-`product_no integer CONSTRAINT must_be_different UNIQUE`
-to make it easier to identify the origin of an error
+the docs here https://www.postgresql.org/docs/current/transaction-iso.html#XACT-READ-COMMITTED
+imply that UPDATE, DELETE, and SELECT ... FOR UPDATE work in two phases, one to
+find the rows that match their where clause, then another to operate on each
+found row which involves waiting to get a lock, updating/selecting/deleting
+the row (if the where clause still matches [what if the where clause
+depends on a column from a joined table that's not being locked?]),
+then keeping the lock for the rest
+of the transaction. if while waiting for the lock a row is added that matches
+the `where` clause, you won't update/delete/select the new row.
 
 In PostgreSQL, if we do these concurrently,
 ```sql
@@ -105,19 +135,6 @@ changes in other in-progress transactions can be visible in a sense:
 e.g. a unique constraint may cause you to wait
 (<https://rcoh.me/posts/postgres-unique-constraints-deadlock/#why-does-this-happen>).
 
-postgres text searching https://dba.stackexchange.com/a/10696/249985
-* equality: default index (BST) is fine
-* inequalities/prefixes e.g. `LIKE 'blah%'`: if the `text` column has no
-  collation set, run `SHOW LC_COLLATE` to see your default collation.
-  If the collation is POSIX, you can use the default BST index. Otherwise,
-  do
-```
-create index <name> on <table> (<col> collate "<collation>" text_pattern_ops);
-```
-* general regexes: https://www.postgresql.org/docs/15/pgtrgm.html
-* (basic) natural language search: https://www.postgresql.org/docs/current/textsearch-intro.html
-* more full text search features: <https://github.com/paradedb/paradedb>
-
 if transaction A does select for update on a row, then transaction B requests an
 exclusive table lock, then transaction C does select for update on a different
 row, when transaction A completes, transaction B will get the lock, then when it
@@ -130,27 +147,12 @@ I _think_ table locks only conflict with table locks, and row locks only
 conflict with row locks (but row operations may do both a table and a row
 lock)
 
-`exclude` constraints generalize `unique` constraints and can e.g. ensure that
-ranges don't overlap. indexes are used for the same reason they are with
-`unique`
-
-postgres throws an error if you try to put a null character in a text
-field ("\x00" in Python). this is a non-printable ascii character.
-
-In postgres, `select pg_typeof('foo');` gives `unknown` but
-`select 'foo' \gdesc` gives `text`
-
 Why wouldn't we use `REPEATABLE READ` by default? Well for example,
 updating a row in a `REPEATABLE READ` transaction that has been
 updated since the transaction started causes an error: <https://www.interdb.jp/pg/pgsql05.html#:~:text=(11)-,ABORT,-this%20transaction%20%20/*%20First>
 
-Write to external system within atomic transaction: "transactional outbox pattern"
 
-Services like [AWS Aurora](https://aws.amazon.com/rds/aurora/) offer
-the API of postgres or mysql but a modified storage layer. they handle storage scaling,
-snapshot backups, replicas, fault tolerance, zero downtime patching.
-[YugabyteDB](https://www.yugabyte.com/) has similar features and is
-open source.
+## Data modeling
 
 pattern for data with history: use two columns, `set_at` (datetime)
 and `is_current` (boolean). Exactly one row corresponding to a given
@@ -189,4 +191,5 @@ that locks the row in A and performs the validation is a solution that
 avoids a table lock but also guarantees correctness even if some
 applications do not acquire explicit locks.
 
-distributed tables for postgres: [Citus](https://github.com/citusdata/citus)
+postgres throws an error if you try to put a null character in a text
+field ("\x00" in Python). this is a non-printable ascii character.
