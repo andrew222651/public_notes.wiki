@@ -7,6 +7,10 @@ Postgres-compatible tools adding sharding, failover, backups, zero-downtime patc
 * [YugabyteDB](https://www.yugabyte.com/)
 * [Citus](https://github.com/citusdata/citus)
 
+Postgres-backed task queues:
+* [pgq](https://github.com/pgq/pgq)
+* [Procrastinate](https://procrastinate.readthedocs.io/en/stable/)
+* [Hatchet](https://github.com/hatchet-dev/hatchet)
 
 ## SQL
 
