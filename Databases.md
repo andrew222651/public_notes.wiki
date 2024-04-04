@@ -2,10 +2,27 @@ Suzuki, H. _Internals of PostgreSQL_.: https://www.interdb.jp/pg/index.html
 * xmax is described as ["first as-yet-unassigned txid"](https://www.interdb.jp/pg/pgsql05.html#:~:text=First%20as%2Dyet%2Dunassigned%20txid)
   when it's actually 1 + the last inactive txid according to later text
 
-Postgres-compatible tools adding sharding, failover, backups, zero-downtime patching, etc:
+Postgres-compatible tools adding sharding, failover, backups, zero-downtime
+patching, etc:
+* CockroachDB: distributed database
+  * ["guarantees serializable SQL transactions"](https://www.cockroachlabs.com/docs/v23.2/frequently-asked-questions#how-is-cockroachdb-strongly-consistent)
+    and "this is the only isolation level we offer"
+  * [consistency model](https://www.cockroachlabs.com/blog/consistency-model/#cockroachdbs-consistency-model-more-than-serializable-less-than-strict-serializability):
+    * more than serializable:
+      * if tx1 occurs before tx2, tx2 will see read writes from tx1
+    * less than strict serializable:
+      * the order of two transactions that do writes may be swapped
+  * [nodes](https://www.cockroachlabs.com/docs/stable/architecture/reads-and-writes-overview):
+    data is partitioned into ranges, which are stored on replicas. one replica
+    per range ("leaseholder") serves all consistent reads.
+  * [faster but inconsistent reads may be requested](https://www.cockroachlabs.com/blog/follower-reads-stale-data/)
 * [AWS Aurora](https://aws.amazon.com/rds/aurora/)
-* [YugabyteDB](https://www.yugabyte.com/)
-* [Citus](https://github.com/citusdata/citus)
+* [YugabyteDB](https://www.yugabyte.com/): distributed database
+* [Citus](https://github.com/citusdata/citus): sharding
+  * ["not ACID but eventually consistent"](https://dev.to/yugabyte/citus-is-not-acid-but-eventually-consistent-3711)
+* [Patroni](https://github.com/zalando/patroni): replication for high
+  availability
+  * independent of sharding
 
 Postgres-backed task queues:
 * [pgq](https://github.com/pgq/pgq)
@@ -176,7 +193,7 @@ If you want a composite index, its columns have to be in the same table.
 If you're stuck with two tables and you want to filter based on one column
 from each, you'd have to create a new table-like object with the joined data and a
 composite index; the table-like thing can be a normal table kept up to date
-with triggers, or a materialized view. 
+with triggers, or a materialized view.
 
 Why not to use `on delete cascade`? A simple method of garbage collection
 is using `on delete restrict` or `on delete no action` in the referencing
@@ -199,3 +216,4 @@ applications do not acquire explicit locks.
 
 postgres throws an error if you try to put a null character in a text
 field ("\x00" in Python). this is a non-printable ascii character.
+
