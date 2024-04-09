@@ -169,9 +169,10 @@ formal specifications
   * TLA+ book https://lamport.azurewebsites.net/tla/book-21-07-04.pdf
   * cheatsheet: https://mbt.informal.systems/docs/tla_basics_tutorials/tla+cheatsheet.html
   * incorporating z3: https://mbt.informal.systems/docs/tla_basics_tutorials/apalache_vs_tlc.html
+  * the model checker can test safety as well as liveness properties
   * if a fairness condition is not part of the description of the algorithm, processes can stutter forever. it's
     probably more convenient to explicitly have a `hasCrashed` variable for each process, and
-    include fairness
+    [include fairness](https://www.binwang.me/2020-10-06-Understand-Liveness-and-Fairness-in-TLA.html)
 * others
   * Isabelle https://lawrencecpaulson.github.io/2022/10/12/verifying-distributed-systems-isabelle.html
   * https://spinroot.com/spin/whatispin.html
