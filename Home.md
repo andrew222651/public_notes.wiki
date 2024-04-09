@@ -24,6 +24,8 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Kolmogorov complexity in computational complexity](Kolmogorov-complexity-in-computational-complexity)
 
+[Distributed algorithms](Distributed-algorithms)
+
 ## Models
 
 [Hansonian questions](Hansonian-questions)
