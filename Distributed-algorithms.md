@@ -14,7 +14,6 @@ election in a ring, spanning trees]"
     address = &quot;New York, NY, USA&quot;,
     url = &quot;https://doi.org/10.1145/1835698.1835700&quot;,
     doi = &quot;10.1145/1835698.1835700&quot;,
-    abstract = &quot;Roughly speaking, and if one ignores important research topics driven by modern applications of distributed computing (like, e.g., P2P systems and multi-core technology), the PODC community can be viewed as the union of two non-necessarily disjoint sub-communities. One is mostly focussing on the combined impact of asynchronism and faults on distributed computation, while the other is mostly focussing on the impact of network structural properties on distributed computation. Both communities address various forms of distributed computational complexities, through the analysis of different concepts. This includes, e.g., failure detectors and wait-free hierarchy for the former community, and compact labeling schemes and computing with advice for the latter community. This talk will describe examples taken from these latter frameworks aiming at demonstrating that many important notions of Distributed Computing seem to fit well with standard computational complexity, although they are not expressed using the traditional computational complexity format, i.e., complexity classes. The thesis that will be defended in the talk is that the traditional computational complexity format might well apply to Distributed Computing, and that our community may in fact take benefit from expressing its main challenges in this standard framework for making them accessible to a wider audience.&quot;,
     booktitle = &quot;Proceedings of the 29th ACM SIGACT-SIGOPS Symposium on Principles of Distributed Computing&quot;,
     pages = &quot;171–172&quot;,
     numpages = &quot;2&quot;,
@@ -39,7 +38,6 @@ transaction problem for synchronous systems <abbr title="Guerraoui - Revisiting 
     publisher = &quot;Springer Berlin Heidelberg&quot;,
     address = &quot;Berlin, Heidelberg&quot;,
     pages = &quot;87--100&quot;,
-    abstract = &quot;This paper discusses the relationship between the Non-Blocking Atomic Commitment problem (NB-AC) and the Consensus problem in asynchronous systems with unreliable failure detectors. We first confirm that NB-AC is harder than Consensus. In contrast to Consensus, NB-AC is impossible to solve with unreliable failure detectors even with a single crash failure. We define a weaker problem than NB-AC, called Non-Blocking Weak Atomic Commitment (NB-WAC), which is sufficient to solve for most practical situations. A fundamental characteristic of NB-WAC is its reducibility to Consensus. The previous results on solving Consensus with unreliable failure detectors apply therefore to NB-WAC. An interesting intermediate result of this reducibility is that Uniform Consensus and Consensus are equivalent problems. We show actually that any algorithm that solves Consensus with unreliable failure detectors also solves Uniform Consensus.&quot;,
     isbn = &quot;978-3-540-44783-2&quot;
 }
 ">[G95, Sec 1]</abbr>
@@ -92,6 +90,7 @@ proofs of correctness of distributed algorithms
     publisher = &quot;Chapman and Hall/CRC&quot;
 }
 ">[G06, §13.4.1]</abbr>
+* see also TLA book
 
 TCP is reliable under temporary link failures, see
 <abbr title="Lynch - Distributed algorithms (1996)" data-bibtex="@book{lynch1996distributed,
@@ -164,13 +163,15 @@ formal specifications
   * Raft specified
   * Paxos specified and proof checked
   * TLA book https://lamport.azurewebsites.net/tla/science.pdf
+    * precedence: $\square F \vee G = (\square F) \vee G$
+    * weak fairness means roughly that a process cannot forever be able to do a state
+      transition but not do one
   * TLA+ book https://lamport.azurewebsites.net/tla/book-21-07-04.pdf
   * cheatsheet: https://mbt.informal.systems/docs/tla_basics_tutorials/tla+cheatsheet.html
   * incorporating z3: https://mbt.informal.systems/docs/tla_basics_tutorials/apalache_vs_tlc.html
-  * a process can "crash" by having a hasCrashed variable for each process,
-    the process can do something only if it hasn't crashed
-    * isn't this implicit? a process may stutter forever unless otherwise
-      specified?
+  * if a fairness condition is not part of the description of the algorithm, processes can stutter forever. it's
+    probably more convenient to explicitly have a `hasCrashed` variable for each process, and
+    include fairness
 * others
   * Isabelle https://lawrencecpaulson.github.io/2022/10/12/verifying-distributed-systems-isabelle.html
   * https://spinroot.com/spin/whatispin.html
@@ -199,7 +200,6 @@ Omega -> consensus
     issn = &quot;0004-5411&quot;,
     url = &quot;https://doi.org/10.1145/234533.234549&quot;,
     doi = &quot;10.1145/234533.234549&quot;,
-    abstract = &quot;We determine what information about failures is necessary and sufficient to solve Consensus in asynchronous distributed systems subject to crash failures. In Chandra and Toueg [1996], it is shown that W, a failure detector that provides surprisingly little information about which processes have crashed, is sufficient to solve Consensus in asynchronous systems with a majority of correct processes. In this paper, we prove that to solve Consensus, any failure detector has to provide at least as much information as W. Thus, W is indeed the weakest failure detector for solving Consensus in asynchronous systems with a majority of correct processes.&quot;,
     journal = &quot;J. ACM&quot;,
     month = &quot;jul&quot;,
     pages = &quot;685–722&quot;,
@@ -219,7 +219,6 @@ a different failure detector -> consensus
     address = &quot;New York, NY, USA&quot;,
     url = &quot;https://doi.org/10.1145/1011767.1011818&quot;,
     doi = &quot;10.1145/1011767.1011818&quot;,
-    abstract = &quot;We determine the weakest failure detectors to solve several fundamental problems in distributed message-passing systems, for all environments -- i.e., regardless of the number and timing of crashes. The problems that we consider are: implementing an atomic register, solving consensus, solving quittable consensus (a variant of consensus in which processes have the option to decide &#x27;quit&#x27; if a failure occurs), and solving non-blocking atomic commit.&quot;,
     booktitle = &quot;Proceedings of the Twenty-Third Annual ACM Symposium on Principles of Distributed Computing&quot;,
     pages = &quot;338–346&quot;,
     numpages = &quot;9&quot;,
@@ -239,7 +238,6 @@ a complicated failure detector -> distributed transaction
     address = &quot;New York, NY, USA&quot;,
     url = &quot;https://doi.org/10.1145/1011767.1011818&quot;,
     doi = &quot;10.1145/1011767.1011818&quot;,
-    abstract = &quot;We determine the weakest failure detectors to solve several fundamental problems in distributed message-passing systems, for all environments -- i.e., regardless of the number and timing of crashes. The problems that we consider are: implementing an atomic register, solving consensus, solving quittable consensus (a variant of consensus in which processes have the option to decide &#x27;quit&#x27; if a failure occurs), and solving non-blocking atomic commit.&quot;,
     booktitle = &quot;Proceedings of the Twenty-Third Annual ACM Symposium on Principles of Distributed Computing&quot;,
     pages = &quot;338–346&quot;,
     numpages = &quot;9&quot;,
@@ -270,7 +268,6 @@ total order broadcast <-> consensus
     issn = &quot;0360-0300&quot;,
     url = &quot;https://doi.org/10.1145/1041680.1041682&quot;,
     doi = &quot;10.1145/1041680.1041682&quot;,
-    abstract = &quot;Total order broadcast and multicast (also called atomic broadcast/multicast) present an important problem in distributed systems, especially with respect to fault-tolerance. In short, the primitive ensures that messages sent to a set of processes are, in turn, delivered by all those processes in the same total order.&quot;,
     journal = &quot;ACM Comput. Surv.&quot;,
     month = &quot;dec&quot;,
     pages = &quot;372–421&quot;,
@@ -291,7 +288,6 @@ consensus !-> distributed transaction
     publisher = &quot;Springer Berlin Heidelberg&quot;,
     address = &quot;Berlin, Heidelberg&quot;,
     pages = &quot;87--100&quot;,
-    abstract = &quot;This paper discusses the relationship between the Non-Blocking Atomic Commitment problem (NB-AC) and the Consensus problem in asynchronous systems with unreliable failure detectors. We first confirm that NB-AC is harder than Consensus. In contrast to Consensus, NB-AC is impossible to solve with unreliable failure detectors even with a single crash failure. We define a weaker problem than NB-AC, called Non-Blocking Weak Atomic Commitment (NB-WAC), which is sufficient to solve for most practical situations. A fundamental characteristic of NB-WAC is its reducibility to Consensus. The previous results on solving Consensus with unreliable failure detectors apply therefore to NB-WAC. An interesting intermediate result of this reducibility is that Uniform Consensus and Consensus are equivalent problems. We show actually that any algorithm that solves Consensus with unreliable failure detectors also solves Uniform Consensus.&quot;,
     isbn = &quot;978-3-540-44783-2&quot;
 }
 ">[G95]</abbr>
