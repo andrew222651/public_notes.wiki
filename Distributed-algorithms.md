@@ -134,8 +134,14 @@ probabilistic failure detectors <abbr title="Hayashibara and Defago and Yared et
 ">[HDY+04]</abbr>
 * used in Cassandra
 
-mutual exclusion, i.e. distributed locks: according to [@van2017distributed,
-§5.3.6], in practice this is done via a centralized server which is equivalent
+mutual exclusion, i.e. distributed locks: according to
+<abbr title="Steen and Tanenbaum - Distributed systems (2017)" data-bibtex="@book{van2017distributed,
+    author = &quot;Van Steen, Maarten and Tanenbaum, Andrew S&quot;,
+    title = &quot;Distributed systems&quot;,
+    year = &quot;2017&quot;,
+    publisher = &quot;Maarten van Steen Leiden, The Netherlands&quot;
+}
+">[ST17, §5.3.6]</abbr>, in practice this is done via a centralized server which is equivalent
 to postgres locking w/ `idle_in_transaction_session_timeout`
 
 according to <abbr title="Kleppmann - Designing data-intensive applications: The big ideas behind reliable, scalable, and maintainable systems (2017)" data-bibtex="@book{kleppmann2017designing,
