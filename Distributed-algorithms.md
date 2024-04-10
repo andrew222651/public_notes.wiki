@@ -165,7 +165,7 @@ formal specifications
   * TLA book https://lamport.azurewebsites.net/tla/science.pdf
     * precedence: $\square F \vee G = (\square F) \vee G$
     * weak fairness means roughly that a process cannot forever be able to do a state
-      transition but not do one
+      transition but not do any
   * TLA+ book https://lamport.azurewebsites.net/tla/book-21-07-04.pdf
   * cheatsheet: https://mbt.informal.systems/docs/tla_basics_tutorials/tla+cheatsheet.html
   * incorporating z3: https://mbt.informal.systems/docs/tla_basics_tutorials/apalache_vs_tlc.html
