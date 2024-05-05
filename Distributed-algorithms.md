@@ -173,6 +173,7 @@ formal specifications
     * weak fairness means roughly that a process cannot forever be able to do a state
       transition but not do any
   * TLA+ book https://lamport.azurewebsites.net/tla/book-21-07-04.pdf
+  * in TLA+ you're verifying a specification against its specification
   * cheatsheet: https://mbt.informal.systems/docs/tla_basics_tutorials/tla+cheatsheet.html
   * incorporating z3: https://mbt.informal.systems/docs/tla_basics_tutorials/apalache_vs_tlc.html
   * the model checker can test safety as well as liveness properties
