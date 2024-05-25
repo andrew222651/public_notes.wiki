@@ -12,6 +12,7 @@
   * replace a-b with (a-x)+(x-b)
   * rationalize the denominator
   * etc.
+
   the value depends on how easy it is to search (e.g. tags?), how much
   work it takes to build the database, how likely new problems are to be
   solved by past tricks vs. new tricks, whether people would already have
