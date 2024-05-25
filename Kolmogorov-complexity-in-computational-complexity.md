@@ -39,9 +39,9 @@ which is the best we can get without an approximation scheme.
 What if we use $m$ as input distribution?
 Assuming the number of strings of length $n$ with KC $j$ is proportional
 to $2^j$, we might have that returning $cn$ attains optimal error:
-Heuristically, the expected error looks like this
-`Sum[2^j 2^-j j/n, {j, 1, n + c}]/Sum[2^j 2^-j, {j, 1, n + c}]`
-(Mathematica code)
+Heuristically, the expected error looks like
+$$\left(\sum_{j=1}^{n+c} 2^j 2^{-j} j/n\right) {\Huge /}
+\left(\sum_{j=1}^{n+c} 2^j 2^{-j}\right),$$
 where there are $2^j$ strings with KC $j$, and each has probability
 proportional to $2^j$.
 
