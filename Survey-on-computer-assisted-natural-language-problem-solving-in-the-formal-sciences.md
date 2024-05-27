@@ -53,7 +53,7 @@ Mathematica can do it via
 Reduce[a>=0&&b>=0&&c>=0&&d>=0&&a+b+c+d==1&&a b+b c+c d>1/4] (* ->> False *)
 ```
 
-### Example 2
+### Example 3
 
 > If $a, b, c, d \geq 0$ and $a + b + c + d = 1$ then prove that $ab + bc + cd + da \leq 1/4$.
 
@@ -63,6 +63,25 @@ somewhat abridged]
 Note that this proposition is stronger than above but the proof is
 slightly neater.
 
+### Prompt engineering
+
+If we take Example 2 above, after ChatGPT fails once, we can follow [Problem solving strategy in math and beyond](Problem-solving-strategy-in-math-and-beyond) and say
+> That's an incorrect proof. Try using a heuristic first like generalizing the problem, applying a useful theorem, or using induction.
+
+and in some brief testing this gives better results than just saying "Try again".
+
+Jeremy Howard's general purpose [prompt](https://news.ycombinator.com/item?id=40476183) includes
+> Since you are autoregressive, each token you produce is another opportunity to use computation, therefore you always spend a few sentences explaining background context assumptions and step-by-step thinking BEFORE you try to answer a question.
+
+Perhaps it is useful for ChatGPT to inspire itself the same way humans can be inspired by facts and perspectives gained from trying heuristics. We could explicitly walk through the problem solving process, e.g.
+
+> What are some problem solving heuristics we could use to attack the following problem? ...
+
+> Try out one of the above heuristics and see what you can find out. Solve the problem if possible
+
+> Try out one of the above heuristics and see what you can find out. Solve the problem if possible
+
+> ...
 
 ## Other
 
