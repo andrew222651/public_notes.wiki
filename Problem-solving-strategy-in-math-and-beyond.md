@@ -1,3 +1,9 @@
+> One doesn't discover new lands without consenting to lose sight, for a very long time, of the shore.
+>
+> -André Gide
+
+
+
 ### Math
 
 heuristics are relevant because they sit in between generating candidate
