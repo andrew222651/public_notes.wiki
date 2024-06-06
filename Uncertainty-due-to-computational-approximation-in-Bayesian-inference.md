@@ -17,8 +17,9 @@ $$
 What is $P\left(f(a)=x \,|\, a, \tilde{f}(a)\right)$?
 Well, if $f$ is hard to compute then we probably can't gather much data, so
 there are various options to produce a subjective belief:
-* average-case analysis of $\tilde{f}$ with an uninformed prior, e.g.
-  probabilistic numerics
+* average-case analysis of $\tilde{f}$ with an uninformed prior
+* in probabilistic numerics for example we may estimate a definite integral by taking a prior on functions, sampling the function, then forming a posterior on functions and hence on the integral
+* we can have an estimate of the probability of a Turing machine halting by forming a prior on how many steps it takes before halting, running it for $n$ steps, then using the posterior. this can be extended to other problems via [reductions](https://en.wikipedia.org/w/index.php?title=RE_(complexity)&oldid=1171980812#RE-complete)
 * reference classes of "similar" cases
 * uniform distribution across worst-case bounds
 * past empirical experience
@@ -60,9 +61,8 @@ algorithm (instead of computing Kolmogorov complexity), PASS-GLM, MCMC
 sampling, numerical methods, approximation algorithms, probabilistic
 data structures, et cetera.
 
-Is this ultimately rigorous in a decision theoretic sense? I don't think so,
-but
-[what is rigorous](http://amacfie.github.io/2017/10/10/probability-riemann-hypothesis/)
-can easily be mathematically intractable.
-So whatever, it's a heuristic.
+Is this ultimately rigorous in a decision theoretic sense? I don't think so, because the optimal computation would require proving something like an average-case hardness of approximation lower bound which is generally
+difficult.
+[See also this.](http://amacfie.github.io/2017/10/10/probability-riemann-hypothesis/)
+So it's a heuristic, no more no less.
 
