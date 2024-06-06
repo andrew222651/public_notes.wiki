@@ -18,7 +18,7 @@ What is $P\left(f(a)=x \,|\, a, \tilde{f}(a)\right)$?
 Well, if $f$ is hard to compute then we probably can't gather much data, so
 there are various options to produce a subjective belief:
 * average-case analysis of $\tilde{f}$ with an uninformed prior
-* in probabilistic numerics for example we may estimate a definite integral by taking a prior on functions, sampling the function, then forming a posterior on functions and hence on the integral
+* in probabilistic numerics for example we may estimate a definite integral by taking a prior on integrands, sampling the integrand, then forming a posterior on integrands and hence on the integral
 * we can have an estimate of the probability of a Turing machine halting by forming a prior on how many steps it takes before halting, running it for $n$ steps, then using the posterior. this can be extended to other problems via [reductions](https://en.wikipedia.org/w/index.php?title=RE_(complexity)&oldid=1171980812#RE-complete)
 * reference classes of "similar" cases
 * uniform distribution across worst-case bounds
