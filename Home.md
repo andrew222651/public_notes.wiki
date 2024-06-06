@@ -32,6 +32,8 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Statistics](Statistics)
 
+[Uncertainty due to computational approximation in Bayesian inference](Uncertainty-due-to-computational-approximation-in-Bayesian-inference)
+
 ## Engineering
 
 ### Business (economic engineering)
