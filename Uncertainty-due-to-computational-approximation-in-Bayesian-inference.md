@@ -20,7 +20,8 @@ there are various options to produce a subjective belief:
 * average-case analysis of $\tilde{f}$ with an uninformed prior
 * in probabilistic numerics for example we may estimate a definite integral by taking a prior on integrands, sampling the integrand, then forming a posterior on integrands and hence on the integral
 * we can have an estimate of the probability of a Turing machine halting by forming a prior on how many steps it takes before halting, running it for $n$ steps, then using the posterior. this can be extended to other problems via [reductions](https://en.wikipedia.org/w/index.php?title=RE_(complexity)&oldid=1171980812#RE-complete)
-* the linearization in macroeconomic models is a single-iteration Newton method; error bounds are related to Taylor's theorem
+* the linearization in macroeconomic models is a single-iteration Newton method; error bounds are related to Taylor's theorem, see also
+  [Propagation of uncertainty through a linear system of equations](https://stats.stackexchange.com/questions/57532/propagation-of-uncertainty-through-a-linear-system-of-equations)
 * reference classes of "similar" cases
 * uniform distribution across worst-case bounds; interval arithmetic may be useful
 * past empirical experience
