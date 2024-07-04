@@ -95,7 +95,7 @@ In postgres, `select pg_typeof('foo');` gives `unknown` but
 mysql automatically creates indexes for all primary and foreign keys, and
 uniqueness constraints (which it uses to speed up uniqueness enforcement)
 <https://dev.mysql.com/doc/refman/8.0/en/constraint-foreign-key.html>.
-Postgres only creates indexes for primary keys.
+Postgres doesn't create indexes for foreign keys.
 
 the point of normal form is to be DRY and minimize the possibility of
 inconsistencies. if taking a database out of normal form would increase
