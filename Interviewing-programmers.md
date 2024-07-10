@@ -33,7 +33,7 @@ can they code?
     On the other hand, tests are better than nothing. So I'm happy with tests if other signals aren't available or if
     the candidate doesn't mind.
   * an idea for a short but realistic test: code review a PR
-  * ideally use previous results from centralized testing service like Triplebyte,
+  * ideally use previous results from centralized testing service like [Otherbranch](https://www.otherbranch.com/),
     training course (e.g. college transcript), or coding contests
 
 are they socially skilled? how's their English?
