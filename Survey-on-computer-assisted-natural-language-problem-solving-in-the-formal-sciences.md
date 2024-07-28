@@ -92,3 +92,4 @@ Perhaps it is useful for ChatGPT to inspire itself the same way humans can be in
   * The output text is executable code which has certain advantages.
 * <https://pile.eleuther.ai/#:~:text=leaderboard>
 * [my experiment with GPT-2](https://github.com/amacfie/mathtext/tree/master/text_gen) (poor results)
+* Machine language proofs: See [Lean](https://en.wikipedia.org/wiki/Lean_%28proof_assistant%29#Artificial_intelligence)
