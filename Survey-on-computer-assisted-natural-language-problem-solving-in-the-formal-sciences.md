@@ -53,6 +53,9 @@ Mathematica can do it via
 Reduce[a>=0&&b>=0&&c>=0&&d>=0&&a+b+c+d==1&&a b+b c+c d>1/4] (* ->> False *)
 ```
 
+Response ([Qwen2](https://huggingface.co/spaces/Qwen/Qwen2-72B-Instruct)): correct proof
+
+
 ### Example 3
 
 > If $a, b, c, d \geq 0$ and $a + b + c + d = 1$ then prove that $ab + bc + cd + da \leq 1/4$.
