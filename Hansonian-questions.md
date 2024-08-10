@@ -29,11 +29,15 @@ in casinos? As binary options are prone to fraud according to Wikipedia, what
 does that say about the viability of
 [prediction markets](https://en.wikipedia.org/wiki/Prediction_market)?
 
+<!--
 How should we apply and evaluate informal models, e.g. the broad theories of
 Carl Jung and
 [Stephen Wolfram](https://www.wolframscience.com/nks/)?
 Does abstract/vague/informal/subjective/qualitative imply unfalsifiable or is
 there a way of formalizing the informal?
+
+[answered in notes]
+-->
 
 If the health system is
 [inefficient](http://www.overcomingbias.com/2007/05/rand_health_ins.html), how
