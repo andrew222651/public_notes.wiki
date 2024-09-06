@@ -9,7 +9,7 @@ $$|z - p| = \rho|z - q|,\ 0 < \rho < 1\  \Longleftrightarrow \ \left| z - q - \f
 
 ## Elementary Complex Functions
 
-$${e^{a + ib} = e^{a}\left( \sin b + i\cos b \right)
+$${e^{a + ib} = e^{a}\left( \cos b + i\sin b \right)
 }{= \sum_{j \geq 0}^{}\frac{(a + ib)^{j}}{j!},\ \ a,b\in ℝ}$$
 
 The [exponential
