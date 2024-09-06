@@ -2,7 +2,7 @@
 
 [Taylor’s
 theorem](http://en.wikipedia.org/wiki/Taylor%27s_theorem#Explicit_formulae_for_the_remainder):
-Let $f\mathbb{:R \rightarrow R}$ be $k + 1$ times differentiable on the
+Let $f: ℝ \rightarrow ℝ$ be $k + 1$ times differentiable on the
 open interval and continuous on the closed interval between $x$ and $a$.
 Then there exists $\xi$ in between $a$ and $x$ such that
 
@@ -58,7 +58,7 @@ Looking at positive elements,
 $${\min{\mathbb{F}(b,t,L,U) = b^{l - 1}},
 }{\max{\mathbb{F}(b,t,L,U)} = \left( 1 - b^{- t} \right)b^{U}.}$$
 
-Define $fl:\mathbb{R}_{+}\mathbb{\rightarrow F}(b,t,L,U)$
+Define $fl:ℝ_{+}\rightarrow \mathbb{F}(b,t,L,U)$
 ```math
 fl\left( b^{e}\left( 0.a_{1}a_{2}\ldots \right)_{b} \right) = \left\{ \begin{array}{r}
 b^{e}\left( 0.a_{1}\ldots a_{t} \right)_{b},\ \ if\ 0 \leq a_{t + 1} < b/2 \\
@@ -81,9 +81,9 @@ where $e$, the *exponent* of the representation, comes from the
 representation of $x$ as in the definition of $fl$, above.
 
 Let
-$\mathbb{\odot :R \times R \rightarrow F,\ }(x,y) \mapsto fl\left( fl(x) \cdot fl(y) \right)$
+$\odot :ℝ \times ℝ \rightarrow \mathbb{F},\ (x,y) \mapsto fl\left( fl(x) \cdot fl(y) \right)$
 where $`\cdot \in \left\{ + , - ,*, \div \right\}`$. Then for
-$x,y\mathbb{\in R,}$
+$x,y\in ℝ$,
 
 $$x \odot y = (x \cdot y)(1 + \delta),\ |\delta| \leq u,$$
 
@@ -107,7 +107,7 @@ A $k$-Lipshitz function with $k \in \lbrack 0,1)$ is called a
 [contraction](http://en.wikipedia.org/wiki/Contraction_mapping). Being
 $k$-Lipshitz implies being uniform continuous.
 
-Let $I$ be a closed interval in $\mathbb{R}$, $g:I \rightarrow I$ be a
+Let $I$ be a closed interval in $ℝ$, $g:I \rightarrow I$ be a
 contraction, $x_{0} \in I$, and $x_{n + 1} = g\left( x_{n} \right).$
 Then $g$ has a unique fixed point $l$ in $I$ and $x_{n} \rightarrow l$.
 
@@ -138,7 +138,7 @@ and substitute into Taylor-Lagrange expansion around $x_{n}$ at $l$ to
 get
 $e_{n + 1} = \frac{f''\left( \xi_{n} \right)}{2f'\left( x_{n} \right)}e_{n}^{2}$.
 
-If $f \in C^{2}\left( \mathbb{R} \right)$ is strictly increasing, convex
+If $f \in C^{2}\left( ℝ \right)$ is strictly increasing, convex
 and has a zero $l$, then the zero is unique and the Newton method will
 converge to it from any starting point.
 Proof idea: The sequence $`(x_n)_n`$ is decreasing and bounded by $l$.
@@ -152,13 +152,13 @@ implies $f\left( x^{*} \right) = 0$.
 
 The Lagrange polynomial at
 $\left( x_{i},y_{i} \right),\ \ i = 1,\ldots,n$ is the unique polynomial
-$`P \in \mathbb{R}_{n - 1}\lbrack x\rbrack`$ such that
+$`P \in ℝ_{n - 1}\lbrack x\rbrack`$ such that
 $P\left( x_{i} \right) = y_{i}$, $i = 1,\ldots,n$. Uniqueness follows
 from the identity principle (if
-$\mathfrak{p,q \in}\mathbb{R}_{n - 1}\lbrack x\rbrack$ are equal at $n$
+$\mathfrak{p,q \in}ℝ_{n - 1}\lbrack x\rbrack$ are equal at $n$
 points, then $\mathfrak{p - q} = 0$).
 
-Let $f:\lbrack a,b\rbrack\mathbb{\rightarrow R}$ be a continuous
+Let $f:\lbrack a,b\rbrack\rightarrow ℝ$ be a continuous
 function and $x_{1} < x_{2} < \ldots < x_{n} \in \lbrack a,b\rbrack$.
 Let $w_{n}(x) = \left( x - x_{1} \right)\ldots\left( x - x_{n} \right)$
 and let $P$ be the Lagrange polynomial (aka interpolation polynomial) of
@@ -219,10 +219,10 @@ j \neq i
 ```
 if
 $x = x_{i}$ and $0$ if $x = x_{j},j \neq i$ (these form a basis of
-$\mathbb{R}_{n - 1}\lbrack x\rbrack$).
+$ℝ_{n - 1}\lbrack x\rbrack$).
 
 Here’s another method to find $P$: A basis for
-$`\mathbb{R}_{n - 1}\lbrack x\rbrack`$ is
+$`ℝ_{n - 1}\lbrack x\rbrack`$ is
 $`w_{i}(x) = \prod_{j = 1}^{i}\left( x - x_{j} \right),\ 0 \leq i \leq n - 1`$.
 We have $P(x) = \sum_{j = 0}^{n - 1}{\alpha_{j}w_{j}(x)}$, where
 
@@ -308,7 +308,7 @@ $`R_{2} \leq \frac{(b - a)^{4}}{6}\left\| f^{(3)} \right\|_{\infty}`$.
 Break the interval of integration up into $m$ segments of length $h$ and
 use one of the rules above on each interval. We say the order of
 approximation of $I = \int_{a}^{b}f$ by $I_{h}$ is
-$p \in \mathbb{R}^{*}$ if there exists $C > 0$ such that
+$p \in ℝ^{*}$ if there exists $C > 0$ such that
 $\left| I - I_{h} \right| \leq Ch^{p}$ <span class="mark">for all</span>
 $h$.
 
@@ -345,7 +345,7 @@ R = \left\{ (t,x):\left| t - t_{0} \right| \leq \alpha,\ \left| x - x_{0} \right
 ```
 
 then there is a solution
-$`x:\left\{ t:\left| t - t_{0} \right| \leq \min\left( \alpha,\frac{\beta}{M} \right) \right\}\mathbb{\rightarrow R}`$,
+$`x:\left\{ t:\left| t - t_{0} \right| \leq \min\left( \alpha,\frac{\beta}{M} \right) \right\}\rightarrow ℝ`$,
 where $M = \max_{R}f$. If $\frac{\partial f}{\partial x}$ exists and is
 continuous on $R$ then the solution is unique.
 
@@ -403,10 +403,11 @@ and each root of modulus $1$ has multiplicity $1.$ The multistep scheme
 is consistent if $p(1) = 0,\ p'(1) = q(1)$. Multistep methods are
 convergent iff they are consistent and stable.
 
-Systems of ODEs: Let $X\mathbb{:R \rightarrow}\mathbb{R}^{n}$ be a
+Systems of ODEs: Let $X:ℝ \rightarrowℝ^{n}$ be a
 vector function satisfying
 $X'(t) = F\left( X(t),t \right),\ X(0) = X_{0}$. The methods above
 have analogs: Forward Euler is
 $X_{n + 1} = X_{n} + hF\left( X_{n},t_{n} \right)$. Backward Euler is
 $X_{n + 1} = X_{n} + hF\left( X_{n + 1},t_{n + 1} \right)$, which
 requires solving a system of equations (in real numbers).
+
