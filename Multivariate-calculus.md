@@ -42,7 +42,8 @@ equivalent: a) $S$ is closed and bounded b) every [open
 cover](http://en.wikipedia.org/wiki/Open_cover) (cover of open sets) of
 $S$ has a finite subcover.
 
-[**Differentiation**](http://en.wikipedia.org/wiki/Derivative)
+
+# Differentiation
 
 A [diff’ble](http://en.wikipedia.org/wiki/Differentiability) function of
 diff’ble functions is diff’ble.
@@ -160,7 +161,8 @@ If $AC - B^{2} < 0$ 🡪 saddle point
 
 If $AC - B^{2} = 0$ 🡪 test inconclusive
 
-[**Integration**](http://en.wikipedia.org/wiki/Integrable_function)
+
+# Integration 1
 
 “[Integrable](http://en.wikipedia.org/wiki/Darboux_integral)”: a) l.u.b.
 of upper sums = g.l.b of upper sums b) there is always a partition such
@@ -201,7 +203,7 @@ exists, then the integral of $f$ is the iterated integral.
 constant and finding what the remaining double integral looks like
 
 
-# Integration
+# Integration 2
 
 [Arc](http://en.wikipedia.org/wiki/Arc_(geometry)): invertible curve
 
