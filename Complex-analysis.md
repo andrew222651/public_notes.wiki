@@ -1,7 +1,7 @@
 ## Properties of Complex Numbers
 
 $$
-{|a + ib| = \sqrt{a^{2} + b^{2}} = \sqrt{(a + ib)\overline{(a + ib)}} \geq 0,\ \ a,b\mathbb{\in R}}$$
+{|a + ib| = \sqrt{a^{2} + b^{2}} = \sqrt{(a + ib)\overline{(a + ib)}} \geq 0,\ \ a,b\in ℝ}$$
 
 $$|z + w| \leq |z| + |w|,\ \ \left| |z| - |w| \right| \leq |z - w|$$
 
@@ -10,7 +10,7 @@ $$|z - p| = \rho|z - q|,\ 0 < \rho < 1\  \Longleftrightarrow \ \left| z - q - \f
 ## Elementary Complex Functions
 
 $${e^{a + ib} = e^{a}\left( \sin b + i\cos b \right)
-}{= \sum_{j \geq 0}^{}\frac{(a + ib)^{j}}{j!},\ \ a,b\mathbb{\in R}}$$
+}{= \sum_{j \geq 0}^{}\frac{(a + ib)^{j}}{j!},\ \ a,b\in ℝ}$$
 
 The [exponential
 function](http://en.wikipedia.org/wiki/Exponential_function) maps
@@ -27,7 +27,7 @@ $$\log z = \ln|z| + i\arg z,\ \ \log\ z^{a} ≢ a\ \log\ z$$
 
 $$u^{w} = e^{w\log u}$$
 
-$$u \in z^{v} \Longleftrightarrow z \in u^{\frac{1}{v}},\ \ 0 \neq u,z,v\mathbb{\in C}$$
+$$u \in z^{v} \Longleftrightarrow z \in u^{\frac{1}{v}},\ \ 0 \neq u,z,v\in ℂ$$
 
 $$e^{a + b} = e^{a}e^{b}$$
 
@@ -43,9 +43,9 @@ $$\tan z = \frac{\sin z}{\cos z},\ \ \cot z = \frac{\cos z}{\sin z},\ \ \sec z =
 
 $$\sin(z + 2\pi) = \sin(z),\ \ \cos(z + 2\pi) = \cos(z)$$
 
-$$\cos{(x + iy) = \cos x\cosh y - i\sin x\sinh y},\ \ x,y\mathbb{\in R}$$
+$$\cos{(x + iy) = \cos x\cosh y - i\sin x\sinh y},\ \ x,y\in ℝ$$
 
-$$\sin(x + iy) = \sin x\cosh y + i\cos x\sinh y,\ \ x,y\mathbb{\in R}$$
+$$\sin(x + iy) = \sin x\cosh y + i\cos x\sinh y,\ \ x,y\in ℝ$$
 
 $$\cosh u = \frac{1}{2}\left( e^{u} + e^{- u} \right),\ \ \sinh u = \frac{1}{2}\left( e^{u} - e^{- u} \right)$$
 
@@ -121,7 +121,7 @@ $\left| \sum_{}^{}z_{j} \right| \leq \sum_{}^{}\left| z_{j} \right|$. A
 complex series converges iff the real and the imaginary series converge.
 
 If $\sum_{}^{}{a_{n}z^{n}}$ has radius of convergence
-$`r \in \mathbb{R}_{+} \cup \left\{ \infty \right\}`$, then
+$`r \in ℝ_{+} \cup \left\{ \infty \right\}`$, then
 ```math
 {\frac{1}{r} = {\lim\ \sup}_{n \rightarrow \infty}\sqrt[n]{\left| a_{n} \right|}
 }{= \lim_{n \rightarrow \infty}{\left| \frac{a_{n + 1}}{a_{n}} \right|\ } = \lim_{n \rightarrow \infty}\sqrt[n]{\left| a_{n} \right|},}
@@ -129,10 +129,10 @@ $`r \in \mathbb{R}_{+} \cup \left\{ \infty \right\}`$, then
 
 if the limits exist.
 
-Let $f:D\mathbb{\rightarrow C}$, $z \mapsto \sum_{}^{}{a_{n}z^{n}}$ be
+Let $f:D\rightarrow ℂ$, $z \mapsto \sum_{}^{}{a_{n}z^{n}}$ be
 defined (converge) on an open disc centered at zero. Then $f$ is
 differentiable on $D$, with derivative $z \mapsto \sum na_{n}z^{n - 1}$.
-If $g:D\mathbb{\rightarrow C}$ is differentiable at a point, then its
+If $g:D\rightarrow ℂ$ is differentiable at a point, then its
 Taylor series at the point has nonzero radius of convergence and is
 equal to $g$ where it converges. A power series may converge at all,
 some, or none of the points on the boundary of the disc of convergence.
@@ -147,9 +147,9 @@ saying $0^{0} = 1$.
 
 The [Jordan Curve
 Theorem](http://en.wikipedia.org/wiki/Jordan_curve_theorem) for
-$\mathbb{C}$: If $\gamma:\lbrack 0,1\rbrack\mathbb{\rightarrow C}$ is a
+$ℂ$: If $\gamma:\lbrack 0,1\rbrack\rightarrow ℂ$ is a
 continuous simple closed curve, then
-$\mathbb{C \smallsetminus}Im(\gamma)$ consists of two disjoint open
+$ℂ \smallsetminusIm(\gamma)$ consists of two disjoint open
 sets, one bounded and the other unbounded.
 
 A curve $\gamma$ is *smooth* iff $\gamma'(t) = x'(t) + iy'(t)$
@@ -161,7 +161,7 @@ A closed curve is positively
 [oriented](http://en.wikipedia.org/wiki/Curve_orientation) if the inside
 is on the left.
 
-If $\gamma$ is a smooth curve and $u:Im\ \gamma\mathbb{\rightarrow C}$
+If $\gamma$ is a smooth curve and $u:Im\ \gamma\rightarrow ℂ$
 is
 [continuous](http://en.wikipedia.org/wiki/Continuous_function#Continuous_functions_between_topological_spaces),
 then the integral of $u$ along $\gamma$ is
@@ -173,7 +173,7 @@ integrals along the smooth sections. The reverse is that
 
 $$\int_{a}^{b}{g(x)dx} = \int_{\gamma}^{}{\frac{g\left( \gamma^{- 1}(z) \right)}{\gamma'\left( \gamma^{- 1}(z) \right)}dz},$$
 
-where $\gamma:\lbrack a,b\rbrack\mathbb{\rightarrow C}$ is an invertible
+where $\gamma:\lbrack a,b\rbrack\rightarrow ℂ$ is an invertible
 contour.
 
 We have
@@ -190,7 +190,7 @@ $$\left| \int_{\gamma}^{}u \right| \leq \left( \max_{z \in Im(\gamma)}\left| u(z
 *Green’s Theorem*: Consider a domain $\Omega$, whose positively oriented
 boundary $\Gamma$ is a finite set of disjoint piecewise smooth simple
 closed curves $\gamma_{1},\ldots,\gamma_{n}$. If
-$f:\Gamma\mathbb{\rightarrow C}$ is $C^{0}$ then
+$f:\Gamma\rightarrow ℂ$ is $C^{0}$ then
 
 $$\int_{\Gamma}^{}f = \sum_{j = 1}^{n}{\int_{\gamma_{j}}^{}f}.$$
 
@@ -199,7 +199,7 @@ $\Omega$ and $\Gamma.$ Let $f(x + iy) = f(x,y) = p(x,y) + iq(x,y),$
 where $p$ and $q$ are real, and say
 $\frac{\partial p}{\partial x},\frac{\partial p}{\partial y},\frac{\partial q}{\partial x},$
 and $\frac{\partial p}{\partial y}$ are continuous on the
-$\mathbb{R}^{2}$ version of $D$. Let
+$ℝ^{2}$ version of $D$. Let
 
 $$\frac{\partial f}{\partial x} = \frac{\partial p}{\partial x} + i\frac{\partial q}{\partial x},\ \ \frac{\partial f}{\partial y} = \frac{\partial p}{\partial y} + i\frac{\partial q}{\partial y},$$
 
@@ -210,7 +210,7 @@ $$\int_{\Gamma}^{}f = i\iint_{\Omega}^{}{\frac{\partial f}{\partial x} + i\frac{
 ## Contour Integration Theorems
 
 If $f$ is analytic on a simply connected domain $D$, then there exists
-$g:D\mathbb{\rightarrow C}$ such that $g' = f$ on $D$, and for any
+$g:D\rightarrow ℂ$ such that $g' = f$ on $D$, and for any
 piecewise smooth curve $\gamma:\lbrack 0,1\rbrack \rightarrow D$,
 
 $$\int_{\gamma}^{}{f(z)dz} = g(1) - g(0).$$
@@ -319,8 +319,8 @@ $$\int_{\gamma}^{}{f(z)dz} = 2\pi i\sum_{z_{k}\ inside\ \gamma}^{}{Res\left( f;z
 
 ## Real Integrals
 
-If $P$ and $Q$ are polynomials that are real-valued on $\mathbb{R}$ and
-$\deg(Q) \geq \deg(P) + 2$ and $0 \notin Q\left( \mathbb{R} \right)$
+If $P$ and $Q$ are polynomials that are real-valued on $ℝ$ and
+$\deg(Q) \geq \deg(P) + 2$ and $0 \notin Q\left( ℝ \right)$
 then
 
 $$\int_{- \infty}^{\infty}{\frac{P(x)}{Q(x)}dx} = 2\pi i\sum_{z_{j} \in U}^{}{Res\left( \frac{P}{Q};z_{j} \right)},$$
@@ -359,7 +359,7 @@ residue theorem gives the real integral.
 A [linear fractional
 transformation](http://mathworld.wolfram.com/LinearFractionalTransformation.html)
 is a function
-$`f:\mathbb{C \smallsetminus}\left\{ - \frac{d}{c} \right\}\mathbb{\rightarrow C}`$
+$`f:ℂ \smallsetminus\left\{ - \frac{d}{c} \right\}\rightarrow ℂ`$
 in the form
 
 $$f(z) = \frac{az + b}{cz + d},$$
@@ -382,7 +382,7 @@ Let $z_{0}$ be a point in a domain $D$. Let
 $\gamma_{1}:\lbrack 0,1\rbrack \rightarrow D$ and
 $\gamma_{2}:\lbrack 0,1\rbrack \rightarrow D$ be smooth curves such that
 $\gamma_{1}\left( t_{0} \right) = \gamma_{2}\left( s_{0} \right) = z_{0}$
-for some $t_{0},s_{0} \in (0,1)$. The $f:D\mathbb{\rightarrow C}$ is
+for some $t_{0},s_{0} \in (0,1)$. The $f:D\rightarrow ℂ$ is
 [conformal](http://en.wikipedia.org/wiki/Conformal_map) at $z_{0}$ iff
 
 $$\arg{\gamma_{1}'\left( t_{0} \right)} - \arg{\gamma_{2}'\left( t_{0} \right)} = \arg{\left( f \circ \gamma_{1} \right)'\left( t_{0} \right)} - \arg{\left( f \circ \gamma_{2} \right)'\left( t_{0} \right)}.$$
