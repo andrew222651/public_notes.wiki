@@ -37,7 +37,7 @@ $\left| f\left( x_{1} \right) - f(x) \right| < \epsilon$. A continuous
 function on a closed bounded region is uniformly continuous.
 
 [Heine-Borel](http://en.wikipedia.org/wiki/Heine-Borel_theorem) theorem:
-For a subset $S$ of $\mathbb{R}^{n}$, the following two statements are
+For a subset $S$ of $ℝ^{n}$, the following two statements are
 equivalent: a) $S$ is closed and bounded b) every [open
 cover](http://en.wikipedia.org/wiki/Open_cover) (cover of open sets) of
 $S$ has a finite subcover.
@@ -208,7 +208,7 @@ constant and finding what the remaining double integral looks like
 *Smooth curve*: $x'(t),\ \ y'(t),\ \ z'(t)$ are continuous and
 for no $t \in (a,b)$ we have $x'(t) = y'(t) = z'(t) = 0$.
 
-If $P:\lbrack a,b\rbrack \rightarrow \mathbb{R}^{3}$ parameterizes the
+If $P:\lbrack a,b\rbrack \rightarrow ℝ^{3}$ parameterizes the
 smooth arc $C$,
 
 $$\int_{C}^{}{f(x,y,z)dx = \int_{a}^{b}{f\left( P(t) \right)x'(t)dt}}.$$
@@ -231,7 +231,7 @@ Note that we cannot say $\int_{C}^{}{x\ y\ dx} = y\int_{C}^{}{x\ dx}$.
 
 [Green’s Theorem](http://en.wikipedia.org/wiki/Green%27s_theorem): Let
 $C$ be a positively oriented piecewise smooth simple closed curve in
-$\mathbb{R}^{2}$ and let $D$ be the region bounded by $C$. If $L$ and
+$ℝ^{2}$ and let $D$ be the region bounded by $C$. If $L$ and
 $M$ are functions defined on an open region containing $D$ and have
 continuous partial derivatives on $D$, then
 
@@ -337,7 +337,7 @@ $$\frac{\ln(n)}{n} \rightarrow 0$$
 
 $$n^{\frac{1}{n}} \rightarrow 1$$
 
-$$\left( 1 + \frac{x}{n} \right)^{n} \rightarrow e^{x},\ \ x\mathbb{\in R}$$
+$$\left( 1 + \frac{x}{n} \right)^{n} \rightarrow e^{x},\ \ x\in ℝ$$
 
 [Convergence tests](http://en.wikipedia.org/wiki/Convergence_tests)
 
@@ -365,7 +365,7 @@ $\lim_{n \rightarrow \infty}{\sqrt[n]{a_{n}}\ }=L$,
 
 [Integral
 test](http://en.wikipedia.org/wiki/Integral_test_for_convergence): If
-$f\mathbb{:R \rightarrow R}$ is continuous and nonincreasing on
+$f:ℝ \rightarrow ℝ$ is continuous and nonincreasing on
 $\lbrack 1,\infty)$, then
 $\sum_{}^{}{f(n)}$ converges iff $\int_{1}^{\infty}{f(x)dx}$ converges.
 
@@ -468,7 +468,7 @@ then $R = 1/L$. ([extended real
 line](http://en.wikipedia.org/wiki/Extended_real_number_line)
 operations).
 
-Let $`\left\{ a_{n} \right\} \in \mathbb{R}^{\infty}`$. Then $b$ is a
+Let $`\left\{ a_{n} \right\} \in ℝ^{\infty}`$. Then $b$ is a
 [cluster
 point](http://en.wikipedia.org/wiki/Cluster_point#Cluster_point) a.k.a.
 an accumulation point of $`\left\{ a_{n} \right\}`$ iff every interval
