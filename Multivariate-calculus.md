@@ -55,7 +55,7 @@ maximum](http://en.wikipedia.org/wiki/Relative_Maxima) at an interior
 point $P$, and if all partial derivatives exist at $P$ then they are all
 zero.
 
-$$df(x,dx) = f^{'}(x)dx$$
+$$df(x,dx) = f'(x)dx$$
 
 $$df(x,y;dx,dy) = f_{x}(x,y)dx + f_{y}(x,y)dy$$
 
@@ -248,9 +248,9 @@ D_{v}\left( f(u,v) \right) & D_{v}\left( g(u,v) \right)
 
 *Change of variables*: Let $x = f(u,v)$, $y = g(u,v)$ and
 $u = \phi(x,y),\ v = \psi(x,y)$. These functions must be continuous and
-have continuous first partials. Then, if $J \neq 0$ on $R^{'}$,
+have continuous first partials. Then, if $J \neq 0$ on $R'$,
 ```math
-\iint_{R}^{}{F(x,y)dx\ dy} = \iint_{R^{'}}^{}{F\left( f(u,v),g(u,v) \right)|J|du\ dv},
+\iint_{R}^{}{F(x,y)dx\ dy} = \iint_{R'}^{}{F\left( f(u,v),g(u,v) \right)|J|du\ dv},
 ```
 where
 $`R' = \left\{ (u,v) \middle| \left( f(u,v),g(u,v) \right) \in R \right\}`$.
@@ -454,7 +454,7 @@ interval $S$ which converges uniformly to $f$.
 
 - If $`\left\{ f_{n} \right\}_{n}`$ are
   [diff’ble](http://en.wikipedia.org/wiki/Uniform_convergence#To_differentiability)
-  functions and $`\left\{ f_{n}^{'} \right\}_{n}`$ converges uniformly to
+  functions and $`\left\{ f_{n}' \right\}_{n}`$ converges uniformly to
   $g$, then $f' = g$.
 
 If $\sum_{}^{}{a_{n}x^{n}}$ has [radius of
