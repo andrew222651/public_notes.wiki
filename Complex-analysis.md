@@ -112,8 +112,6 @@ Theorem](http://en.wikipedia.org/wiki/Liouville%27s_theorem_%28complex_analysis%
 If $f$ is an entire function and there exists $M \geq 0$ such that
 $f(z) \leq M$ for all $z$, then $f$ is constant.
 
-https://github.com/amacfie/public_notes/wiki/Complex-analysis/_edit
-
 Analytic inversion. Rudin 2 p214-217:
 Analytic functions $f$ locally have analytic inverses $f^{-1}$ around points
 $z$ where $f'(z) \neq 0$.
