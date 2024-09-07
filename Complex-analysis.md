@@ -112,6 +112,44 @@ Theorem](http://en.wikipedia.org/wiki/Liouville%27s_theorem_%28complex_analysis%
 If $f$ is an entire function and there exists $M \geq 0$ such that
 $f(z) \leq M$ for all $z$, then $f$ is constant.
 
+https://github.com/amacfie/public_notes/wiki/Complex-analysis/_edit
+
+Analytic inversion. Rudin 2 p214-217:
+Analytic functions $f$ locally have analytic inverses $f^{-1}$ around points
+$z$ where $f'(z) \neq 0$.
+
+Analytic continuation. Rudin 2 p323: Main idea:
+An analytic function admits at most one analytic continuation along a path.
+
+Singular inversion: Flajolet&Sedgewick p277.
+If $f$ is analytic at $z_0$ but $f'(z_0) = 0$ (and $f''(z_0) \neq 0$),
+there are two local inverses of $f$ around $z_0$ and they both have a branch
+cut at $f(z_0)$.
+Proof: See Flajolet&Sedgewick. number of solutions given by zero counting. Any
+solution at a point can be continued in at most one way on the (simply
+connected) slit disc.
+Imagine there is some boundary point where it cannot be continued, then there
+are two inverses around that point, meaning more than two nearby.
+
+Rudin p282 (Montel's theorem):
+Suppose $𝓕 \subseteq H(\Omega)$ and $𝓕$ is uniformly
+bounded on each compact subset of the region $\Omega$.
+Then $𝓕$ is a normal family, that is, each sequence in $𝓕$
+has a subsequence which converges uniformly on compact subsets of $\Omega$.
+If $𝓕$ is _not_ locally bounded: e.g. take $f_n(z) = z^n$ and take
+$\Omega = D(0, 2)$;
+then on $\Omega$, $f_n$ does not converge uniformly or to an analytic limit.
+
+Rudin p214:
+Let $`\{f_n\}`$ be a sequence of analytic functions that locally uniformly
+converges to $f$. Then $f$ is analytic and in fact $`\{f_n'\} \to f'`$.
+Proof: Morera's theorem.
+
+the func $z \mapsto |z|^2$ has a complex derivative at 0 but not in any 'hood
+
+
+
+
 ## [Power Series](http://en.wikipedia.org/wiki/Power_series)
 
 As with real series, $\sum_{}^{}\left| z_{j} \right|$ converging implies
@@ -143,13 +181,36 @@ absolute on the interior).
 If we say $f(0) = \sum_{n \geq 0}^{}{a_{n}0^{n}} = a_{0}$, then we are
 saying $0^{0} = 1$.
 
+Function continuous on natural boundary: https://mathoverflow.net/questions/10831/example-of-continuous-function-that-is-analytic-on-the-interior-but-cannot-be-an
+This is a requirement for the use case of Darboux's method beyond singularity
+analysis (Flajolet&Sedgewick p436). Also see Flajolet&Sedgewick VI.32.
+
+Flajolet&Sedgewick IV.23:
+If a series has integer coefficients and converges in the unit disc, either it
+defines a rational function or is lacunary
+
+Suppose $f$ is holomorphic around 0 and has no singularities on the disc
+$`\{z: |z| \leq 1\}`$. Then for some $\epsilon > 0$, $f$ has no singularities
+on the disc $`\{z: |z| < 1 + \epsilon\}`$.
+* Proof 1: functions holomorphic at 0 are holomorphic for $|z| < R$ where $R$
+  is the minimum absolute value of singularities. $R$ cannot be $1$ because
+  $f$ is holomorphic for $|z| = 1$ so $R > 1$.
+* Proof 2: Suppose there are singularities of $f$ arbitrarily close to the
+  unit circle. let $a_n$ be a point on the circle with a singularity within a
+  distance of $2^{-n}$. Since the unit circle is sequentially compact, there is a
+  subsequence of $a_n$ that converges to a point $A$ on the circle. but at
+  $A$ there is an open disc in which $f$ is holomorphic, contradiction
+
+
+
+
 ## [Contour Integration](http://en.wikipedia.org/wiki/Line_integral#Complex_line_integral)
 
 The [Jordan Curve
 Theorem](http://en.wikipedia.org/wiki/Jordan_curve_theorem) for
 $ℂ$: If $\gamma:\lbrack 0,1\rbrack\rightarrow ℂ$ is a
 continuous simple closed curve, then
-$ℂ \smallsetminusIm(\gamma)$ consists of two disjoint open
+$ℂ \smallsetminus Im(\gamma)$ consists of two disjoint open
 sets, one bounded and the other unbounded.
 
 A curve $\gamma$ is *smooth* iff $\gamma'(t) = x'(t) + iy'(t)$
@@ -282,6 +343,32 @@ neighbourhood of $z_{0}$ and
 $h\left( z_{0} \right) = 0,h'(z_{0}) \neq 0$, then
 
 $$Res\left( f,z_{0} \right) = \frac{g\left( z_{0} \right)}{h'\left( z_{0} \right)}.$$
+
+
+Rudin 2 p208 (identity theorem):
+Analytic functions have isolated zeros, unless they are exactly $0$.
+If $0$ was a limit point of zeros of $f \not\equiv 0$, we have $f(0) = 0$ by
+continuity.
+But around $0$ we have $f(z) = z^k g(z)$ where $g(0) \neq 0$.
+By continuity there is a neighborhood of $0$ where $g(z) \neq 0$, so $0$ cannot
+be a limit point of zeros.
+Cor: meromorphic functions have isolated poles, so the set of poles in a finite
+domain is finite.
+
+Rudin 2 p208 (identity theorem):
+Analytic functions have isolated zeros, unless they are exactly $0$.
+If $0$ was a limit point of zeros of $f \not\equiv 0$, we have $f(0) = 0$ by
+continuity.
+But around $0$ we have $f(z) = z^k g(z)$ where $g(0) \neq 0$.
+By continuity there is a neighborhood of $0$ where $g(z) \neq 0$, so $0$ cannot
+be a limit point of zeros.
+Cor: meromorphic functions have isolated poles, so the set of poles in a finite
+domain is finite.
+
+Rudin p304: If $A \subseteq \mathbb{C}$ has no limit point, there is an entire
+function which interpolates any given values on $A$.
+
+
 
 ## Laurent Series
 
