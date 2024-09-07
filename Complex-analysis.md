@@ -119,16 +119,6 @@ $z$ where $f'(z) \neq 0$.
 Analytic continuation. Rudin 2 p323: Main idea:
 An analytic function admits at most one analytic continuation along a path.
 
-Singular inversion: Flajolet&Sedgewick p277.
-If $f$ is analytic at $z_0$ but $f'(z_0) = 0$ (and $f''(z_0) \neq 0$),
-there are two local inverses of $f$ around $z_0$ and they both have a branch
-cut at $f(z_0)$.
-Proof: See Flajolet&Sedgewick. number of solutions given by zero counting. Any
-solution at a point can be continued in at most one way on the (simply
-connected) slit disc.
-Imagine there is some boundary point where it cannot be continued, then there
-are two inverses around that point, meaning more than two nearby.
-
 Rudin p282 (Montel's theorem):
 Suppose $𝓕 \subseteq H(\Omega)$ and $𝓕$ is uniformly
 bounded on each compact subset of the region $\Omega$.
@@ -374,6 +364,15 @@ domain is finite.
 Rudin p304: If $A \subseteq \mathbb{C}$ has no limit point, there is an entire
 function which interpolates any given values on $A$.
 
+Singular inversion: Flajolet&Sedgewick p277.
+If $f$ is analytic at $z_0$ but $f'(z_0) = 0$ (and $f''(z_0) \neq 0$),
+there are two local inverses of $f$ around $z_0$ and they both have a branch
+cut at $f(z_0)$.
+Proof: See Flajolet&Sedgewick. number of solutions given by zero counting. Any
+solution at a point can be continued in at most one way on the (simply
+connected) slit disc.
+Imagine there is some boundary point where it cannot be continued, then there
+are two inverses around that point, meaning more than two nearby.
 
 
 ## Laurent Series
