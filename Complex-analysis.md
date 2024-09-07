@@ -145,6 +145,11 @@ Proof: Morera's theorem.
 
 the func $z \mapsto |z|^2$ has a complex derivative at 0 but not in any 'hood
 
+Rudin 2 p212. Flajolet&Sedgewick p275
+Maximum modulus theorem. Suppose $f$ is analytic on $D(a, r)$.
+Then $|f(a)| \leq \max_\theta |f(a + r e^{i\theta})|$.
+In other words, $|f|$ cannot have strict local maxima.
+It can obviously have a local minimum where $|f| = 0$.
 
 
 
@@ -343,15 +348,18 @@ $h\left( z_{0} \right) = 0,h'(z_{0}) \neq 0$, then
 $$Res\left( f,z_{0} \right) = \frac{g\left( z_{0} \right)}{h'\left( z_{0} \right)}.$$
 
 
-Rudin 2 p208 (identity theorem):
-Analytic functions have isolated zeros, unless they are exactly $0$.
-If $0$ was a limit point of zeros of $f \not\equiv 0$, we have $f(0) = 0$ by
-continuity.
-But around $0$ we have $f(z) = z^k g(z)$ where $g(0) \neq 0$.
-By continuity there is a neighborhood of $0$ where $g(z) \neq 0$, so $0$ cannot
-be a limit point of zeros.
-Cor: meromorphic functions have isolated poles, so the set of poles in a finite
-domain is finite.
+
+Rudin 2 p225. Flajolet&Sedgewick p270.
+Locating zeros: Argument principle and Rouché's theorem.
+The number of zeros (counting multiplicities) of $f$ in an analytic domain
+bounded by $C$ is $\frac{1}{2\pi i} \int_C \frac{f'(z)}{f(z)}dz$, which is the
+same as the winding number of $f \circ C$.
+Proof: straightforward computation.
+For analytic functions $f$ and $g$, if $|f(z) - g(z)| < |f(z)|$ on $C$ then
+they have equal numbers of zeros inside $C$.
+Cor: Fundamental thm of algebra with $f(z)=p_n z^n$, $g(z) = p(z) - f(z)$.
+
+
 
 Rudin 2 p208 (identity theorem):
 Analytic functions have isolated zeros, unless they are exactly $0$.
