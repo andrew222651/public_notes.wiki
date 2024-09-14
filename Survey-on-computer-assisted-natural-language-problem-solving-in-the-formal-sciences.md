@@ -86,6 +86,10 @@ Perhaps it is useful for ChatGPT to inspire itself the same way humans can be in
 
 > ...
 
+### GPT-o1
+
+<https://mathstodon.xyz/@tao/113132502735585408>
+
 ## Other
 
 * [Llemma](https://huggingface.co/EleutherAI/llemma_34b), [WizardMath](https://huggingface.co/WizardLM/WizardMath-70B-V1.0)
