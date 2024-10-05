@@ -51,7 +51,7 @@ off of your own discoveries while making attempts towards a solution.
 
 computer tools for generating ideas:
 * https://github.com/amacfie/mathtext/tree/master/info_retrieval
-* [Survey on computer assisted natural language problem solving in the formal sciences](Survey-on-computer-assisted-natural-language-problem-solving-in-the-formal-sciences)
+* AI
 
 RE bootstrapping: Richard Rusczyk's [top tip](https://artofproblemsolving.com/news/articles/dealing-with-hard-problems): "Do something ... At some point you have to stop
 staring and start trying stuff".
