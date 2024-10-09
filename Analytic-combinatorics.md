@@ -78,8 +78,8 @@ $$[z^n]f(z) = o(n^{\alpha-1} (\log n)^\beta).$$ Proof: Cauchy’s formula
 with particular contour related to $\Delta$.
 
 Note that this is not always tight! E.g. if $f = A^{-\alpha}L^\beta$ and
-$\alpha \in \mathbb{Z}_{\leq 0}$ and
-$\beta \not\in \mathbb{Z}_{\geq 0}$.
+$\alpha \in ℤ_{\leq 0}$ and
+$\beta \not\in ℤ_{\geq 0}$.
 
 If this gives $O$ results, why is the method usually used to get very
 precise results? Generally you will start with an exact specification of
