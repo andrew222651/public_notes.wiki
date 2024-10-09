@@ -133,6 +133,8 @@ Let $`\{f_n\}`$ be a sequence of analytic functions that locally uniformly
 converges to $f$. Then $f$ is analytic and in fact $`\{f_n'\} \to f'`$.
 Proof: Morera's theorem.
 
+<https://math.stackexchange.com/questions/386545/showing-a-sequence-of-analytic-functions-converges-locally-uniformly>
+
 the func $z \mapsto |z|^2$ has a complex derivative at 0 but not in any 'hood
 
 Rudin 2 p212. Flajolet&Sedgewick p275
