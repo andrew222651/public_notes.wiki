@@ -132,8 +132,6 @@ asymptotics.
 
 # Convergence in distribution and multivariate series
 
-<https://math.stackexchange.com/questions/386545/showing-a-sequence-of-analytic-functions-converges-locally-uniformly>
-
 Typically, convergent first and second moments imply discrete limit,
 first and second moments going to infinity implies continuous limit
 
