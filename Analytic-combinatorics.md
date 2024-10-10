@@ -120,7 +120,8 @@ integrals. We may apply it to Cauchy integrals to obtain coefficient
 asymptotics.
 
 * Susceptible functions: fast growth at singularity or $+\infty$
-* Singularity type: essential singularity Typical example: solution to linear
+* Singularity type: essential singularity
+* Typical example: solution to linear
   ODE with irregular singular point
 * How to use: verify conditions on Cauchy integral so central piece (around
   saddle point) is small enough to have uniformly locally quadratic property,
