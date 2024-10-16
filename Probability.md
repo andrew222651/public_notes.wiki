@@ -423,11 +423,7 @@ Corollary 5.5.1:
     distribution function $`F = P \circ X^{-1}`$ and suppose
     $`g: (𝔼, 𝓔) \leadsto (ℝ_{+}, 𝓑(ℝ_{+}))`$
     is a non-negative measurable function. Then
-    ``` math
-
-      E(g(X)) = \int_{x \in 𝔼} g(x) F(dx).
-      
-    ```
+    $E(g(X)) = \int_{x \in 𝔼} g(x) F(dx)$.
 
 Proof technique for properties of random variables: Show property holds
 for simple functions and go from there.
