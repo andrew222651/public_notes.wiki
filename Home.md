@@ -26,6 +26,8 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Numerical analysis](Numerical-analysis)
 
+[Probability](Probability)
+
 [Analytic combinatorics](Analytic-combinatorics)
 
 ### Computer science
