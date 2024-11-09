@@ -15,7 +15,7 @@ be very valuable to them
 ### Criteria
 
 are they smart? apparently this is a good predictor of career success
-* scientific publications (especially single-author), SAT scores and academic contests (but see below about tests), general knowledge, precocity
+* scientific publications (especially single-author), SAT scores and academic contests (but see below about tests), general knowledge, precocity, good ideas or problems solved in past projects
 
 can they code?
 * work experience
@@ -35,6 +35,7 @@ can they code?
   * an idea for a short but realistic test: code review a PR
   * ideally use previous results from centralized testing service like [Otherbranch](https://www.otherbranch.com/),
     training course (e.g. college transcript), or coding contests
+  * you can try to look up what the interview processes were at the candidate's previous companies. if the candidate has passed similar tests before you may not need to do much additional testing.
 
 are they socially skilled? how's their English?
 
@@ -56,6 +57,7 @@ selected interview questions
   * indicates precocity (which isn't necessary, of course)
 * just ask directly whether they have what you're looking for and if so how
   they could convince you
+* thinking about past projects, does anything stand out in terms of good ideas you had or gnarly problems you solved? to help jog memory: what was the hardest part? how is what you built better than what others might build?
 
 There's [some evidence](https://www.nytimes.com/2017/04/08/opinion/sunday/the-utter-uselessness-of-job-interviews.html)
 that doing anything in an interview other than verifying
