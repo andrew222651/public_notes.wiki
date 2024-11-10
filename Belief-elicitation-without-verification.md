@@ -86,6 +86,7 @@ applications:
     ground truth
   * contract: with probability $p$, i'll spend the time to find the answer
     myself and i'll publish my findings.
+  * ask dentist to "prove" the claim, e.g. by referencing a dentistry textbook
   * dentists could publish their patients' overall rate of procedures and/or
     dental health outcomes in some verifiable way. we'd also need info on other
     factors like patient age.
