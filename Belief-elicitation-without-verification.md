@@ -1,4 +1,4 @@
-dimensions
+dimensions:
 * whether the mechanism can verify least some questions, possibly at a cost
 * whether there must be multiple questions, and whether agents must all answer
   the same questions
@@ -43,7 +43,7 @@ recent lit review: <abbr title="Kong - Dominantly Truthful Peer Prediction Mecha
 whom should we trust? if someone told the truth in the past are they trustworthy
 in the future? large literature on reputation in econ
 
-applications
+applications:
 * product reviews
   * some ground truth may be available:
     amazon could have a per-product prediction market on what percentage of
