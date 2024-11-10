@@ -43,6 +43,8 @@ recent lit review: <abbr title="Kong - Dominantly Truthful Peer Prediction Mecha
 whom should we trust? if someone told the truth in the past are they trustworthy
 in the future? large literature on reputation in econ
 
+In the absence of a mechanism with a truthful outcome, presumably the equilibrium is to shade beliefs away from the outcome for which there is an outside incentive.
+
 applications:
 * product reviews
   * some ground truth may be available:
