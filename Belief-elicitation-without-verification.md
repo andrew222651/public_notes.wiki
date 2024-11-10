@@ -1,5 +1,5 @@
 dimensions:
-* whether the mechanism can verify least some questions, possibly at a cost
+* whether the mechanism can verify at least some questions, possibly at a cost
 * whether there must be multiple questions, and whether agents must all answer
   the same questions
 * how many agents there can be
