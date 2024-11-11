@@ -7,11 +7,6 @@ dimensions:
 * whether reputation is a factor
 * whether agents have full information or just a signal
 
-if a majority of agents have full information, and they have an outside
-incentive to persuade the mechanism of a particular dishonest outcome, no
-mechanism can stop them unless it can access ground truth at least some of the
-time.
-
 "Robust Bayesian Truth Serum" (RBTS) has good but not perfect theoretical
 properties
 
@@ -44,6 +39,15 @@ whom should we trust? if someone told the truth in the past are they trustworthy
 in the future? large literature on reputation in econ
 
 In the absence of a mechanism with a truthful outcome, presumably the equilibrium is to shade beliefs away from the outcome for which there is an outside incentive.
+
+Suppose the signals are 50-50 binary and highly correlated (e.g. there is a single coin flip and the agents all see the result), and the mechanism gives a constant reward for consistency (agreeing with a random other agent), which is typical in this special case.
+All agents reporting truthfully and all agents reporting untruthfully are both equilibria. If one agent always reports truthfully, the remaining agents still have the two equilibria but now honesty is Pareto optimal.
+If a set of agents have an outside
+incentive to persuade the mechanism of the false outcome, whether honesty is Pareto optimal depends on the parameters.
+If the proportion of incentivized agents is 100% - $\epsilon$, they will lie.
+Suppose the proportion is 50% + $\epsilon$, and the rest are truth-tellers.
+If each incentivized agent gets a utility increase of $c$ if they all lie, the consistency reward must be greater than $2c$ for the incentivized agents to choose truth.
+
 
 applications:
 * product reviews
@@ -93,6 +97,3 @@ applications:
   * dentists could publish their patients' overall rate of procedures and/or
     dental health outcomes in some verifiable way. we'd also need info on other
     factors like patient age.
-
-
-
