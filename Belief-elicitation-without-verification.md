@@ -35,6 +35,8 @@ recent lit review: <abbr title="Kong - Dominantly Truthful Peer Prediction Mecha
 }
 ">[K24, Sec 2]</abbr>
 
+Twitter's [Community Notes](https://vitalik.eth.limo/general/2023/08/16/communitynotes.html) system assumes that users will be politically biased in their reports at least some of the time. But if a note receives bipartisan support, it is promoted.
+
 whom should we trust? if someone told the truth in the past are they trustworthy
 in the future? large literature on reputation in econ
 
