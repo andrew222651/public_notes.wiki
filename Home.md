@@ -46,6 +46,8 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Belief elicitation without verification](Belief-elicitation-without-verification)
 
+[Value of deduplication moderation for user submissions](Value-of-deduplication-moderation-for-user-submissions)
+
 ## Engineering
 
 ### Business (economic engineering)
