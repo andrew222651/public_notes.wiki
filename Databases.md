@@ -28,6 +28,7 @@ Postgres-backed task queues:
 * [pgq](https://github.com/pgq/pgq)
 * [Procrastinate](https://procrastinate.readthedocs.io/en/stable/)
 * [Hatchet](https://github.com/hatchet-dev/hatchet)
+* [apscheduler](https://github.com/agronholm/apscheduler)
 
 ## SQL
 
