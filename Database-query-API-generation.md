@@ -35,6 +35,7 @@ Processing
     * no explicit row locking (prevent deadlocks)
     * anti-DoS (see below)
   * wrap with json_agg
+  * use `REPEATABLE READ` isolation level
 
 Anti-DoS
 * max running time for queries can be set with https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-STATEMENT-TIMEOUT
