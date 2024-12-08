@@ -20,9 +20,11 @@ patching, etc:
 * [YugabyteDB](https://www.yugabyte.com/): distributed database
 * [Citus](https://github.com/citusdata/citus): sharding
   * ["not ACID but eventually consistent"](https://dev.to/yugabyte/citus-is-not-acid-but-eventually-consistent-3711)
-* [Patroni](https://github.com/zalando/patroni): replication for high
-  availability
+* replication for high availability
   * independent of sharding
+  * https://github.com/sorintlab/stolon
+  * [Patroni](https://github.com/zalando/patroni)
+
 
 Postgres-backed task queues:
 * [pgq](https://github.com/pgq/pgq)
