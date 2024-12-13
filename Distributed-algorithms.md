@@ -338,3 +338,17 @@ the algorithm in <abbr title="Lee and Park and Kejriwal et al - Implementing lin
 ">[LPK+15]</abbr> also uses durable storage
 
 Application: garbage collection
+
+i've used the following pattern when syncing data between two systems:
+* i own system A, i don't own system B, but writes to B are only done by me
+* if data exists in A, it must also exist in B but not vice versa
+* writes are done in B first, deletes are done in A first
+* writes in B must handle the case that the data already exists
+* we allow a user to use data in B if it exists in A
+* e.g. a user's authenticated domains in sendgrid, or a customer's account in
+  stripe
+  * i.e. objects exist in B and we have to associate them with users or search
+    them
+* alternative: write operations go in an async task that retries until remote
+  operations go through and gets retried if it fails
+
