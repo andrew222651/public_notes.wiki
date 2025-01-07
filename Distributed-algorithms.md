@@ -185,11 +185,6 @@ formal specifications
   * https://spinroot.com/spin/whatispin.html
   * process calculus https://pron.github.io/posts/tlaplus_part3
 
-AI
-* OpenAI o1 is able to come up with systems that satisfy given properties, where both the input and output are in natural language.
-  * It can also translate systems to TLA+ (although sometimes it starts and stops and has to be told to "continue")
-  * It's not able to generate proofs in TLAPS, even if examples are included in the prompt.
-
 
 # reductions
 
