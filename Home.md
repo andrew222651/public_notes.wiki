@@ -85,7 +85,5 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Short musings](Short-musings)
 
-[Highlights of Canadian geography](Highlights-of-Canadian-geography)
-
 [Project ideas](Project-ideas)
 
