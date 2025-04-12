@@ -1,11 +1,6 @@
 When I was 17 my lowest grade was in math and I thought I wasn't good at it.
 One year later I was obsessed with it. Things can change.
 
-Robin Hanson says that academia views impractical research as more prestigious.
-Yes, pure mathematics and theoretical physics are impractical and prestigious
-but ceteris paribus a research finding plus an application is more prestigious
-than just a research finding.
-
 There's a meta-contrarian idea that the mechanisms of academia exclude some
 really good science that's just too unconventional. This is not true to the
 extent claimed.
