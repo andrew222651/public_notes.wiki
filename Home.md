@@ -46,7 +46,16 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Belief elicitation without verification](Belief-elicitation-without-verification)
 
+[Comment ranking algorithms: Hacker News vs. YouTube vs. Reddit](https://andrew222651.com/2020/05/21/comment-ranking/)
+
 [Value of deduplication moderation for user submissions](Value-of-deduplication-moderation-for-user-submissions)
+
+[Belief aggregation with computational constraints](https://andrew222651.com/2019/09/30/bayesian-aggregation/)
+
+[Ascending auction bidder strategy](https://andrew222651.com/2019/11/05/smra-strategy/)
+
+[The Fundamental Theorem of Asset Pricing is Bayesianism](https://andrew222651.com/2017/08/17/ftap-bayes/)
+
 
 ## Engineering
 
@@ -81,3 +90,4 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 [Highlights of Canadian geography](Highlights-of-Canadian-geography)
 
 [Project ideas](Project-ideas)
+
