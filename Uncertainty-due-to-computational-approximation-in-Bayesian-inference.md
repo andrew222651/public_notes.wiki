@@ -65,6 +65,6 @@ data structures, et cetera.
 
 Is this ultimately rigorous in a decision theoretic sense? I don't think so, because the optimal computation would require proving something like an average-case hardness of approximation lower bound which is generally
 difficult.
-[See also this.](http://amacfie.github.io/2017/10/10/probability-riemann-hypothesis/)
+[See also this.](http://andrew222651.com/2017/10/10/probability-riemann-hypothesis/)
 So it's a heuristic, no more no less.
 

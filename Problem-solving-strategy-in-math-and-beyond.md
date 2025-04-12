@@ -50,7 +50,7 @@ Two possible methods are computer tools or bootstrapping by riffing
 off of your own discoveries while making attempts towards a solution.
 
 computer tools for generating ideas:
-* https://github.com/amacfie/mathtext/tree/master/info_retrieval
+* https://github.com/andrew222651/mathtext/tree/master/info_retrieval
 * AI
 
 RE bootstrapping: Richard Rusczyk's [top tip](https://artofproblemsolving.com/news/articles/dealing-with-hard-problems): "Do something ... At some point you have to stop

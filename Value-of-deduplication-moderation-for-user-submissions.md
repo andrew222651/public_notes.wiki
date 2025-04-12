@@ -14,4 +14,4 @@ If `max_unique_comments` is 18:
 
 So in conclusion: There is value in removing duplicates manually, not just leaving it up to the voting system.
 
-Code: https://gist.github.com/amacfie/cc32d857d9078f38a7b4c4b70c74ff51
+Code: https://gist.github.com/andrew222651/cc32d857d9078f38a7b4c4b70c74ff51
