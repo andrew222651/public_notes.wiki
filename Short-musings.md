@@ -21,11 +21,8 @@ Re: [Where are All the Successful Rationalists?](https://applieddivinitystudies.
 rationality is an important scientific concept in AI, finance, and statistics;
 its value as a self-help technique is not so clear.
 
-Juergen Schmidhuber is right and Tyler Cowen is wrong: China will surpass
+Juergen Schmidhuber is right<!-- and Tyler Cowen is wrong-->: China will surpass
 the US in dominance this century.
-
-Robin Hanson says meditation is about signaling who's a better meditator.
-This is an example of meta-contrarianism at one too many levels of meta.
 
 [Here](http://mason.gmu.edu/~rhanson/gamblesuits.html) Robin Hanson
 proposes a much more efficient method of small claims resolution.
