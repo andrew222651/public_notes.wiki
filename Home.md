@@ -81,8 +81,6 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Comparing cities by climate](Comparing-cities-by-climate)
 
-[Tricky grammar](Tricky-grammar)
-
 [Advice for students](Advice-for-students)
 
 [Short musings](Short-musings)
