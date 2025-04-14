@@ -88,3 +88,5 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 [Project ideas](Project-ideas)
 
 [Paleo meal-replacement shake recipes](Paleo-meal-replacement-shake-recipes)
+
+[Paleo cereal recipe](Paleo-cereal-recipe)
