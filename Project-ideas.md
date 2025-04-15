@@ -31,3 +31,4 @@
   * GPT explores the website and gathers API calls or is given the API schema
   * ask it to come up with requests that might gain privileges, so it might add `?is_admin=1` for example. it would know the context and terminology of the API so if it's a site for running clubs it might add `?is_club_leader=1`
 * gym+restaurant with scheduled group eating times
+* develop bidding strategies for spectrum auctions by training neural autobidders
