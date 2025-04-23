@@ -2,7 +2,14 @@
 >
 > -André Gide
 
-
+> One of the things that I often faced in my clinical practice and with the
+> students that I mentored was this confusion about acting. "I don't know what to
+> do, so what should I do? Well nothing, I'll wait around until I figure out what
+> to do." No you should put together a bad plan and you should implement it
+> because even if you fail in the implementation you'll gather information and
+> then you can rectify the plan.
+>
+> -Jordan Peterson
 
 ### Math
 
