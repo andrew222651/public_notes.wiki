@@ -17,6 +17,7 @@ are they smart? apparently this is a good predictor of career success
 * scientific publications (especially single-author)
 * SAT scores and academic contests (but see below about tests) 
 * general knowledge
+  * "we can easily judge other people's intelligence if we hear them say [...] insightful things" -Geoffrey Miller
 * precocity
 * good ideas or problems solved in past projects
 
