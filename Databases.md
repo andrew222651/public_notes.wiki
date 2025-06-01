@@ -81,10 +81,6 @@ group by x, within group take row that maximizes y
 https://stackoverflow.com/questions/7745609/sql-select-only-rows-with-max-value-on-a-column
 or https://dba.stackexchange.com/a/159899/249985
 
-give uniqueness (and other) constraints a name like
-`product_no integer CONSTRAINT must_be_different UNIQUE`
-to make it easier to identify the origin of an error
-
 `exclude` constraints generalize `unique` constraints and can e.g. ensure that
 ranges don't overlap. indexes are used for the same reason they are with
 `unique`
