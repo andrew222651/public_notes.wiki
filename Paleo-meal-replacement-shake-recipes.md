@@ -101,3 +101,8 @@ flavor:
   * 111 cal/CAD
 * spices? msg?
 
+liquid:
+
+* water 
+* dealcoholized red wine
+  * mostly doesn't go well with the other ingredients
