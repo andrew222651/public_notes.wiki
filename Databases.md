@@ -32,6 +32,29 @@ Postgres-backed task queues:
 * [Hatchet](https://github.com/hatchet-dev/hatchet)
 * [apscheduler](https://github.com/agronholm/apscheduler)
 
+
+In Postgres, the following will cause the error "[27000] ERROR: tuple to be updated was already modified by an operation triggered by the current command"; whereas if the trigger is `after update` the table will have one row with `n=2`:
+```
+create table t (
+  n int
+);
+
+create function fn() returns trigger as $$
+begin
+update t set n = 2;
+return new;
+end;
+$$ language plpgsql;
+
+create trigger trg before update on t
+  for each row
+  when (NEW.n = 1)
+  execute procedure fn();
+
+insert into t (n) values (3);
+update t set n = 1;
+```
+
 ## SQL
 
 verifiers:
