@@ -106,3 +106,8 @@ liquid:
 * water 
 * dealcoholized red wine
   * mostly doesn't go well with the other ingredients
+
+## Tools
+
+* Extra-large (32oz+) shaker bottle for double servings (use two whisk balls)
+* Self-cleaning blender e.g. Cuisinart
