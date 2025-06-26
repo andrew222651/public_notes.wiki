@@ -111,6 +111,11 @@ ranges don't overlap. indexes are used for the same reason they are with
 In postgres, `select pg_typeof('foo');` gives `unknown` but
 `select 'foo' \gdesc` gives `text`
 
+Postgres has a limit on the total length of a query, but there are other limits
+that may be hit first:
+* the query `SELECT $1::INTEGER + $2::INTEGER + $1::INTEGER + $2::INTEGER + ...` can cause `stack depth limit exceeded`
+* the query `SELECT * FROM USER WHERE id IN ($1::UUID, $2::UUID, $3::UUID, $4::UUID, ...)` can cause an error in clients since [the maximum number of arguments is 32767](https://github.com/MagicStack/asyncpg/issues/127)
+
 
 ## Performance
 
