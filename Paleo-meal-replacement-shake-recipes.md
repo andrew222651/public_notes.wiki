@@ -113,3 +113,5 @@ liquid:
 * Blender
 
 Either of these can be cleaned by shaking/blending with water and detergent. Some blenders have a self-clean mode that uses heat and pulses. A dishwasher can also be used.
+
+Use extra-large straws for hands-free drinking.
