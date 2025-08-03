@@ -340,4 +340,5 @@ the algorithm in <abbr title="Lee and Park and Kejriwal et al - Implementing lin
 }
 ">[LPK+15]</abbr> also uses durable storage
 
-Application: garbage collection
+Application: garbage collection -- deleting data once all remote references are gone. "Broadly speaking, techniques for distributed GC fall under the same two paradigms as single-site
+techniques: tracing, also known as marking, and reference tracking, a generalized form of reference counting." See [A survey of distributed garbage collection techniques](https://inria.hal.science/hal-01248224/file/SDGC_iwmm95.pdf)
