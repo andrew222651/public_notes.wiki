@@ -37,9 +37,9 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 #### Distributed algorithms
 
-[Correctness of distributed algorithms](Correctness-of-distributed-algorithms)
-
 [Fundamental distributed problems](Fundamental-distributed-problems)
+
+[Correctness of distributed algorithms](Correctness-of-distributed-algorithms)
 
 
 ## Models
