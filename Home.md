@@ -37,7 +37,7 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 #### Distributed algorithms
 
-[Distributed algorithms](Distributed-algorithms)
+[Design of distributed algorithms](Design-of-distributed-algorithms)
 
 
 ## Models
