@@ -61,6 +61,8 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Ascending auction bidder strategy](https://andrew222651.com/2019/11/05/smra-strategy/)
 
+[Game Theory and Strategy by Philip Straffin](Game-Theory-and-Strategy-by-Philip-Straffin)
+
 
 ## Engineering
 
