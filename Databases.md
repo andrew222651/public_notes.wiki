@@ -164,6 +164,9 @@ then keeping the lock for the rest
 of the transaction. if while waiting for the lock a row is added that matches
 the `where` clause, you won't update/delete/select the new row.
 
+in postgres, inserting a row with a foreign key reference to another row
+involves acquiring a `FOR KEY SHARE` lock on the other row. (see <https://www.cybertec-postgresql.com/en/row-locks-in-postgresql/>)
+
 In PostgreSQL, if we do these concurrently,
 ```sql
 begin;
