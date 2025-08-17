@@ -57,7 +57,7 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Value of deduplication moderation for user submissions](Value-of-deduplication-moderation-for-user-submissions)
 
-[Belief aggregation with computational constraints](https://andrew222651.com/2019/09/30/bayesian-aggregation/)
+[Belief aggregation with computational constraints](Belief-aggregation-with-computational-constraints)
 
 [Ascending auction bidder strategy](https://andrew222651.com/2019/11/05/smra-strategy/)
 
