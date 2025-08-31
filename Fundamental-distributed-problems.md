@@ -1,3 +1,6 @@
+Conferences: 
+* [Principles of Distributed Computing](https://dl.acm.org/conference/podc)
+
 this field is "the union of two [...] sub-communities. One is mostly focussing
 on the combined impact of asynchronism and faults [...], while the other is
 mostly focussing on the impact of network structural properties [e.g. leader
