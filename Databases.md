@@ -204,7 +204,42 @@ updated since the transaction started causes an error: <https://www.interdb.jp/p
 
 Serializable get-or-create: <https://stackoverflow.com/a/78195304/371334>
 
+An example of SERIALIZABLE isolation level being overzealous follows.
+According to [this discussion](https://www.postgresql.org/message-id/1434461532.3040.1%40smtp.gmail.com) this may be a bug.
+Removing the foreign key constraint or setting it to `deferrable initially deferred` removes the error.
+```sql
+-- schema
+create table parent (
+  id int primary key
+);
+create table child (
+  id int primary key,
+  parent_id int references parent(id)
+);
 
+-- tx A
+begin;
+set transaction isolation level serializable;
+insert into parent values (1);
+insert into child values (1, 1);
+
+-- tx B
+begin;
+set transaction isolation level serializable;
+insert into parent values (2);
+insert into child values (2, 2);
+
+-- tx A
+insert into parent values (3);
+insert into child values (3, 3);
+commit;
+
+-- tx B
+commit;
+-- ERROR! could not serialize access due to read/write dependencies among
+-- transactions
+
+```
 ## Data modeling
 
 pattern for data with history: use two columns, `set_at` (datetime)
