@@ -76,7 +76,7 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Database query API generation](Database-query-API-generation)
 
-[Databases](Databases)
+[Postgres](Postgres)
 
 [UI graphics: Showing the next rectangle in a pile](Showing-the-next-rectangle-in-a-pile)
 
