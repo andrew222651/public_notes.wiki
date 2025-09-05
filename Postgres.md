@@ -195,12 +195,10 @@ insert into child values (2, 2);
 -- if we just did `insert into child values (3, 1)` here that would be ok
 insert into parent values (3);
 insert into child values (3, 3);
-commit;
 
--- tx B
-commit;
--- ERROR! could not serialize access due to read/write dependencies among
--- transactions
+-- commit each transaction in either order
+-- ERROR! "could not serialize access due to read/write dependencies among
+-- transactions"
 ```
 
 
