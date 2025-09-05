@@ -55,50 +55,17 @@ insert into t (n) values (3);
 update t set n = 1;
 ```
 
+postgres throws an error if you try to put a null character in a text
+field ("\x00" in Python). this is a non-printable ascii character.
+
 ## SQL
 
-verifiers:
-* https://github.com/uwdb/Cosette
-* https://github.com/pschanely/CrossHair/discussions/193#discussioncomment-4259307
-
-type checker? <https://github.com/okbob/plpgsql_check>
-
-ChatGPT and SQL:
-* query1: Are these two SQL queries equivalent?
-  select parts.pnum from parts;
-  select parts.pnum from parts where false;
-  * response: [Yes]
-* query2: What's the difference between these two SQL queries?
-  select parts.pnum from parts;
-  select parts.pnum from parts where false;
-  * response: The first query will select all pnum values from the parts table,
-  while the second query will not return any results because the where clause
-  filters out all rows with a false value.
-* query3: What's the difference between these two SQL queries? ["count bug"
-  queries from https://demo.cosette.cs.washington.edu/]
-  * response: [...] the first query uses a subquery to filter the parts table,
-  while the second query uses a derived table to join the parts table with the
-  supply table
-* query4: What's a case where these two SQL queries have different results?
-  ["count bug" queries from https://demo.cosette.cs.washington.edu/]
-  * GPT3.5 response: [cases where they don't have different results]
-  * GPT4 response 1: "These queries would give different results when there are parts with a qoh value of 0, and there are no matching records in the `supplies` table for those parts"
-  * GPT4 response 2: [faulty reasoning that mixes up `count` and `count distinct`]
+type checker <https://github.com/okbob/plpgsql_check>
 
 compositionality:
 * views, "with" clauses https://stackoverflow.com/questions/10674761/difference-between-sql-view-and-with-clause
 * table functions https://wiki.postgresql.org/wiki/Inlining_of_SQL_functions#Table_functions
 * plpgsql functions https://stackoverflow.com/a/24771561/371334
-
-think of `select` as list comprehension
-
-challenges:
-* Joe Celko's SQL Puzzles and Answers
-* HackerRank
-* https://sqlzoo.net/#Assessments:_More_involved_examples_for_confident_users
-* https://stackoverflow.com/search?q=sql+query+answers%3A0+closed%3Ano+is%3Aquestion
-
-https://stackoverflow.com/questions/292026/is-there-a-good-reason-to-use-upper-case-for-sql-keywords
 
 group by x, within group take row that maximizes y
 https://stackoverflow.com/questions/7745609/sql-select-only-rows-with-max-value-on-a-column
@@ -123,11 +90,6 @@ mysql automatically creates indexes for all primary and foreign keys, and
 uniqueness constraints (which it uses to speed up uniqueness enforcement)
 <https://dev.mysql.com/doc/refman/8.0/en/constraint-foreign-key.html>.
 Postgres doesn't create indexes for foreign keys.
-
-the point of normal form is to be DRY and minimize the possibility of
-inconsistencies. if taking a database out of normal form would increase
-performance it's a valid tradeoff to consider. Indeed, caching always
-involves storing data redundantly.
 
 postgres text searching https://dba.stackexchange.com/a/10696/249985
 * equality: default index (BST) is fine
@@ -238,47 +200,6 @@ commit;
 commit;
 -- ERROR! could not serialize access due to read/write dependencies among
 -- transactions
-
 ```
-## Data modeling
 
-pattern for data with history: use two columns, `set_at` (datetime)
-and `is_current` (boolean). Exactly one row corresponding to a given
-datum can have `is_current=true`.
-All columns with `is_current=false` are read-only. The `is_current`
-column is always read-only. Update a datum by selecting the current
-row for update, saving the results, updating the row with the new values
-including `set_at`, then inserting a new row equal to the old row with
-`is_current=false`. Might be better to have a "current" table and "non-current" table, then the constraints are easier to realize?
-
-Why might you use a 0/1-to-1 relationship? If you use pessimistic concurrency control, the smallest entity you can lock is a row, so if you want to lock only part of a row you can split columns across two tables. Alternatives: Postgres advisory locks only have a 64-bit key. A somewhat better option is to create an auxiliary table, where rows contain a row ID from the main table and a lock type. To modify data from the main table you first lock the corresponding row in the auxiliary table.
-
-Why might you not use a 0/1-to-1 relationship?
-If you want a composite index, its columns have to be in the same table.
-If you're stuck with two tables and you want to filter based on one column
-from each, you'd have to create a new table-like object with the joined data and a
-composite index; the table-like thing can be a normal table kept up to date
-with triggers, or a materialized view.
-
-Why not to use `on delete cascade`? A simple method of garbage collection
-is using `on delete restrict` or `on delete no action` in the referencing
-tables, and then attempting to delete rows in the referenced table.
-The rows are deleted without error iff they had no references.
-
-Suppose rows in table B reference rows in table A in a many-to-one relationship,
-and we want to impose a constraint on all rows in B that refer to the same
-row in A, e.g. enforce a maximum sum. One option is to lock B whenever we
-insert or update rows there (_Database Systems: The Complete Book_ sec. 18.6.3).
-Another option is for all transactions to lock the row in A referenced by the rows in B that they're
-working with. In each case more is locked than necessary (although see above
-about 0/1-to-1 relationships). Also in each case we could do the locking
-and checking in a `before insert or update` trigger but applications should
-probably acquire the locks themselves beforehand to make sure the transaction
-gets locks in a certain order to avoid deadlocks. Using a trigger on B
-that locks the row in A and performs the validation is a solution that
-avoids a table lock but also guarantees correctness even if some
-applications do not acquire explicit locks.
-
-postgres throws an error if you try to put a null character in a text
-field ("\x00" in Python). this is a non-printable ascii character.
 
