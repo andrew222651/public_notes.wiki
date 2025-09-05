@@ -23,7 +23,7 @@ taking a step towards a solution.
 
 general heuristics
 * perform change of variables
-* https://en.wikipedia.org/wiki/How_to_Solve_It
+* [How to Solve It](https://en.wikipedia.org/w/index.php?title=How_to_Solve_It&oldid=1241682409#Heuristics)
 * Schoenfeld, A.H. "Teaching problem-solving skills."
 * Ch. 1 of Larson, L. C. _Problem-solving through problems_.
 * if you're working from definitions try leveraging theory or vice versa
