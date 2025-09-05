@@ -192,6 +192,7 @@ insert into parent values (2);
 insert into child values (2, 2);
 
 -- tx A
+-- if we just did `insert into child values (3, 1)` here that would be ok
 insert into parent values (3);
 insert into child values (3, 3);
 commit;
