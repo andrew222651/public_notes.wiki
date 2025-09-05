@@ -78,6 +78,8 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Postgres](Postgres)
 
+[Data modeling](Data-modeling)
+
 [UI graphics: Showing the next rectangle in a pile](Showing-the-next-rectangle-in-a-pile)
 
 [Global keyboard shortcuts for ergonomic editing, screenshots, and media controls](Global-keyboard-shortcuts-for-ergonomic-editing,-screenshots,-and-media-controls)
