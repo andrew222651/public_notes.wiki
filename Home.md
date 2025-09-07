@@ -82,8 +82,6 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [UI graphics: Showing the next rectangle in a pile](Showing-the-next-rectangle-in-a-pile)
 
-[Global keyboard shortcuts for ergonomic editing, screenshots, and media controls](Global-keyboard-shortcuts-for-ergonomic-editing,-screenshots,-and-media-controls)
-
 [Expressing confidence within a merge request](Expressing-confidence-within-a-merge-request)
 
 
