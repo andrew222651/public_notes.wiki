@@ -54,6 +54,17 @@ specifically for these cases.
 hybrid: after a certain number of retries, get a write lock on the whole db
 e.g. use reflection to get list of all tables, get lock on each
 
+The documentation for Postgres says when using SSI, "Don't put more into a single transaction than needed for integrity purposes".
+If you can take a transaction with a read and a write and break it into two transactions, this
+would indeed reduce the chance of a failure.
+However, suppose you have a group of statements which I'll call a "unit", and suppose
+that two units always conflict.
+If you have two workers to run two transactions, each with $n$ units, one will commit, the other will fail,
+but when it's retried it will commit.
+If you break one of these transactions into $n$ transactions with 1 unit each, it's now
+likely that the small transactions will commit but the large transaction will
+repeatedly fail, possibly exhausting the application's retry strategy.
+
 Hatchet uses locks to improve performance for loads with high data contention
 https://github.com/hatchet-dev/hatchet/discussions/1979
 but locks can also be added on top of serializable isolation level to get 
