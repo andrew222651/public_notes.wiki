@@ -200,5 +200,30 @@ insert into child values (3, 3);
 -- ERROR! "could not serialize access due to read/write dependencies among
 -- transactions"
 ```
+Another example follows. If we use the primary key in the `where` clause instead of the other column, there's no error.
+```sql
+-- schema
+create table t (
+  id int primary key,
+  n int
+);
 
+-- tx A
+begin;
+set transaction isolation level serializable;
+insert into t values (1, 1);
 
+-- tx B
+begin;
+set transaction isolation level serializable;
+insert into t values (2, 2);
+
+-- tx A
+select * from t where n = 1;
+
+-- tx B
+select * from t where n = 2;
+
+-- commit in either order
+-- ERROR
+```
