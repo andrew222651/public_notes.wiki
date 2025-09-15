@@ -89,7 +89,8 @@ mutual exclusion, i.e. distributed locks: according to
     publisher = &quot;Maarten van Steen Leiden, The Netherlands&quot;
 }
 ">[ST17, §5.3.6]</abbr>, in practice this is done via a centralized server which is equivalent
-to postgres locking w/ `idle_in_transaction_session_timeout`
+to postgres locking w/ `idle_in_transaction_session_timeout`.
+However, to avoid holding a database connection, specialized services like [etcd](https://etcd.io/docs/v3.6/dev-guide/api_concurrency_reference_v3/) can be used.
 
 according to <abbr title="Kleppmann - Designing data-intensive applications: The big ideas behind reliable, scalable, and maintainable systems (2017)" data-bibtex="@book{kleppmann2017designing,
     author = &quot;Kleppmann, Martin&quot;,
