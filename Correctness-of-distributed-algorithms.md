@@ -85,15 +85,23 @@ AI:
 * You can ask OpenAI o1-preview to come up with a description of a distributed system given some assumptions and constraints, but even for simple examples it sometimes fails to give a good solution. It can also do a rough job of translating a description to TLA+. It doesn't really know how to generate proofs in TLAPS.
 
 
-
-
 # applications
 
-Application: you use the stripe API to send a payment and you want it to only
+If you have to replicate data across a local and a remote database, it can be
+helpful to store the local primary key in metadata associated with the remote data record
+
+To avoid race conditions while working with distributed state, use a distributed lock
+
+The order of operations can matter, e.g. suppose you have a row replicated across a
+local and remote database and you want to delete both. If you can handle only the local row
+existing but not only the remote row existing, delete the remote row first. 
+If the process crashes, the system will not be in a broken state.
+
+Suppose you use the stripe API to send a payment and you want it to only
 happen once. In practice, keep sending it along with an idempotency key until
 confirmation is received
 
-Application: you have a task queue and you want tasks to run exactly once.
+Suppose you have a task queue and you want tasks to run exactly once.
 so deciding to commit is not the issue, it's figuring out what to do if the
 committer crashes before reporting that the work is done. in
 <abbr title="Ghosh - Distributed systems: an algorithmic approach (2006)" data-bibtex="@book{ghosh2006distributed,
@@ -123,5 +131,5 @@ the algorithm in <abbr title="Lee and Park and Kejriwal et al - Implementing lin
 }
 ">[LPK+15]</abbr> also uses durable storage
 
-Application: garbage collection -- deleting data once all remote references are gone. "Broadly speaking, techniques for distributed GC fall under the same two paradigms as single-site
+garbage collection -- deleting data once all remote references are gone. "Broadly speaking, techniques for distributed GC fall under the same two paradigms as single-site
 techniques: tracing, also known as marking, and reference tracking, a generalized form of reference counting." See [A survey of distributed garbage collection techniques](https://inria.hal.science/hal-01248224/file/SDGC_iwmm95.pdf)
