@@ -88,14 +88,15 @@ AI:
 # applications
 
 If you have to replicate data across a local and a remote database, it can be
-helpful to store the local primary key in metadata associated with the remote data record
+helpful to store the local primary key in metadata associated with the remote data record.
+This way, e.g. if rows can be deleted, we know if the remote data is associated with the current local instance of the data.
 
 To avoid race conditions while working with distributed state, use a distributed lock
 
 The order of operations can matter, e.g. suppose you have a row replicated across a
 local and remote database and you want to delete both. If you can handle only the local row
 existing but not only the remote row existing, delete the remote row first. 
-If the process crashes, the system will not be in a broken state.
+If the process crashes after that, the system will not be in a broken state.
 
 Suppose you use the stripe API to send a payment and you want it to only
 happen once. In practice, keep sending it along with an idempotency key until
