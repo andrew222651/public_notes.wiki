@@ -91,7 +91,7 @@ If you have to replicate data across a local and a remote database, it can be
 helpful to store the local primary key in metadata associated with the remote data record.
 This way, e.g. if rows can be deleted, we know if the remote data is associated with the current local instance of the data.
 
-To avoid race conditions while working with distributed state, use a distributed lock
+To avoid race conditions while working with distributed state, use a distributed lock, or concurrency control at the [task queue level](https://procrastinate.readthedocs.io/en/stable/howto/advanced/locks.html)
 
 The order of operations can matter, e.g. suppose you have a row replicated across a
 local and remote database and you want to delete both. If you can handle only the local row
