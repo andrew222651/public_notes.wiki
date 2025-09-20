@@ -102,6 +102,10 @@ Suppose you use the stripe API to send a payment and you want it to only
 happen once. In practice, keep sending it along with an idempotency key until
 confirmation is received
 
+When saving data from a remote service, it's possible that the data
+has become stale between fetching it and saving it. When saving,
+check to make sure that a newer version hasn't come in.
+
 Suppose you have a task queue and you want tasks to run exactly once.
 so deciding to commit is not the issue, it's figuring out what to do if the
 committer crashes before reporting that the work is done. in
