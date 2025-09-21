@@ -81,8 +81,10 @@ formal specifications
   * https://spinroot.com/spin/whatispin.html
   * process calculus https://pron.github.io/posts/tlaplus_part3
 
-AI:
-* You can ask OpenAI o1-preview to come up with a description of a distributed system given some assumptions and constraints, but even for simple examples it sometimes fails to give a good solution. It can also do a rough job of translating a description to TLA+. It doesn't really know how to generate proofs in TLAPS.
+AI: LLMs can be used for
+* designing ad-hoc distributed algorithms
+* writing TLA+
+* writing TLAPS proofs
 
 
 # applications
