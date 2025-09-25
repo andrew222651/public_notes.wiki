@@ -43,6 +43,8 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Correctness of distributed algorithms](Correctness-of-distributed-algorithms)
 
+[Applications of distributed algorithms](Applications-of-distributed-algorithms)
+
 
 ## Models
 
