@@ -27,7 +27,7 @@ and execution time is about 50/50 between long and short, even if the txs arrive
 at a rate that a CPU could handle serially, the long ones will almost always be
 rolled back and they'll start to accumulate
 
-Simulation study:
+Simulation studies:
 <abbr title="Ports and Grittner - Serializable snapshot isolation in PostgreSQL (2012)" data-bibtex="@article{ports2012serializable,
     author = &quot;Ports, Dan RK and Grittner, Kevin&quot;,
     title = &quot;Serializable snapshot isolation in PostgreSQL&quot;,
