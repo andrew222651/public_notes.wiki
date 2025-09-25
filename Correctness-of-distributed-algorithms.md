@@ -82,7 +82,7 @@ formal specifications
   * process calculus https://pron.github.io/posts/tlaplus_part3
 
 AI: LLMs can be used for
-* designing ad-hoc distributed algorithms
+* designing ad hoc distributed algorithms
 * writing TLA+
 * writing TLAPS proofs
 
