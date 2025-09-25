@@ -227,3 +227,9 @@ select * from t where n = 2;
 -- commit in either order
 -- ERROR
 ```
+
+acquiring locks in a global order: given a pgsql function, maybe we could
+extract the locks acquired using a sequence of `explain (format json)` calls.
+we'd still have to inspect application code though. maybe an LLM checker could
+work.
+
