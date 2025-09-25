@@ -25,12 +25,9 @@ txs arrive every $n$ steps), it might not be sustainable for this iso level
 also if there are long transactions and short transactions that all conflict,
 and execution time is about 50/50 between long and short, even if the txs arrive
 at a rate that a CPU could handle serially, the long ones will almost always be
-rolled back they'll start to accumulate
+rolled back and they'll start to accumulate
 
-maybe one or both of the above issues could be ameliorated with a random
-increasing pause between retries?
-
-I guess simulations are needed to understand performance. Some have been done
+Simulation study:
 <abbr title="Ports and Grittner - Serializable snapshot isolation in PostgreSQL (2012)" data-bibtex="@article{ports2012serializable,
     author = &quot;Ports, Dan RK and Grittner, Kevin&quot;,
     title = &quot;Serializable snapshot isolation in PostgreSQL&quot;,
@@ -48,8 +45,7 @@ I guess simulations are needed to understand performance. Some have been done
     year = &quot;1987&quot;,
     publisher = &quot;ACM New York, NY, USA&quot;
 }
-">[ACL87, Sec. 5]</abbr> but not
-specifically for these cases.
+">[ACL87, Sec. 5]</abbr>
 
 hybrid: after a certain number of retries, get a write lock on the whole db
 e.g. use reflection to get list of all tables, get lock on each
@@ -66,9 +62,7 @@ likely that the small transactions will commit but the large transaction will
 repeatedly fail, possibly exhausting the application's retry strategy.
 
 Hatchet uses locks to improve performance for loads with high data contention
-https://github.com/hatchet-dev/hatchet/discussions/1979
-but locks can also be added on top of serializable isolation level to get 
-befefits of both
+<https://github.com/hatchet-dev/hatchet/discussions/1979>
 
 if application A uses locking and application B uses SSI, it's possible to add
 locking on top of SSI in application B for data that they both access
