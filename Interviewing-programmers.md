@@ -22,7 +22,7 @@ are they smart? apparently this is a good predictor of career success
 * good ideas or problems solved in past projects
 
 can they code?
-* work experience
+* work experience ("best predictor of future performance")
 * past open source contributions. if they don't have any, give them an [open
   source issue](https://goodfirstissue.dev/) to resolve (maybe even pay them for it)
 * web Q&A contributions or expository articles about technology (again, invite
