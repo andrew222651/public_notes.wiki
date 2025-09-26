@@ -8,6 +8,9 @@ and overhead to determine whether to abort is apparently small https://github.co
 
 implementation in FoundationDB: https://www.mydistributed.systems/2021/02/how-to-prove-serializability.html
 
+if application A uses locking and application B uses SSI, it's possible to add
+locking on top of SSI in application B for data that they both access
+
 what's the performance penalty of retries?
 suppose we have a stream of identical conflicting txs. at any
 given time, one executing tx will commit and the rest will be rolled back.
@@ -64,8 +67,6 @@ repeatedly fail, possibly exhausting the application's retry strategy.
 Hatchet uses locks to improve performance for loads with high data contention
 <https://github.com/hatchet-dev/hatchet/discussions/1979>
 
-if application A uses locking and application B uses SSI, it's possible to add
-locking on top of SSI in application B for data that they both access
 
 finding conflicts statically: <abbr title="Fekete and Liarokapis and O&#x27;Neil et al - Making snapshot isolation serializable (2005)" data-bibtex="@article{fekete2005making,
     author = &quot;Fekete, Alan and Liarokapis, Dimitrios and O&#x27;Neil, Elizabeth and O&#x27;Neil, Patrick and Shasha, Dennis&quot;,
