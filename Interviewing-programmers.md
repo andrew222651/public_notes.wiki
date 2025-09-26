@@ -14,19 +14,13 @@ them
 ### Criteria
 
 are they smart? apparently this is a good predictor of career success
-* scientific publications (especially single-author)
-* SAT scores and academic contests (but see below about tests) 
-* general knowledge
-  * "we can easily judge other people's intelligence if we hear them say [...] insightful things" -Geoffrey Miller
-* precocity
-* good ideas or problems solved in past projects
 
 can they code?
 * work experience ("best predictor of future performance")
 * past open source contributions. if they don't have any, give them an [open
   source issue](https://goodfirstissue.dev/) to resolve (maybe even pay them for it)
-* web Q&A contributions or expository articles about technology (again, invite
-  them to write something new if they don't have anything already)
+  * this includes writing: web Q&A contributions or expository articles about technology (again, invite
+    them to write something new if they don't have anything already)
 * coding tests
   * I reliably make errors on exams that I wouldn't make otherwise, so I often
     got worse results than I thought I deserved. Whiteboard problems with
@@ -49,13 +43,10 @@ are they socially skilled? how's their English?
 
 ### In the interview
 
-interview goals
-* how much general knowledge and vocabulary do they have
-* how are their communication skills, how personable are they
+interview goals to keep in mind
 * make them feel good about themselves
 * make them want to work there
 * try to get to know the person rather than interrogate them
-* verify resume or tests
 
 There's [some evidence](https://www.nytimes.com/2017/04/08/opinion/sunday/the-utter-uselessness-of-job-interviews.html)
 that doing anything in an interview other than verifying what's on the
