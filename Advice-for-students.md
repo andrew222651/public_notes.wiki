@@ -21,7 +21,6 @@
     The mentorship will be valuable and with just publications and reference
     letters applying to grad school is an option (see e.g.
     [link](https://en.wikipedia.org/w/index.php?title=Vladimir_Voevodsky&oldid=1078337374#Early_life_and_education)).
-  * If you need an industry credential, write open-source code, do a coding contest, or use a testing service like Triplebyte.
 * If you formally take a course, ideally learn the material by yourself
   beforehand (paradoxical as that sounds).
 * Don't go to a bad grad school. At the graduate level, low-status schools
