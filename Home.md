@@ -35,8 +35,6 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Kolmogorov complexity in computational complexity](Kolmogorov-complexity-in-computational-complexity)
 
-[Serializable snapshot isolation](Serializable-snapshot-isolation)
-
 #### Distributed algorithms
 
 [Fundamental distributed problems](Fundamental-distributed-problems)
