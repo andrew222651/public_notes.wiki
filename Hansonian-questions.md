@@ -24,11 +24,6 @@ rather than the policies’ apparent goals, are axiomatic good things.
 Is this a vulnerability in futarchy, since then they would be voted on as
 values rather than bet on as beliefs?
 
-Why is betting psychologically safe in finance (that is, trading) but dangerous
-in casinos? As binary options are prone to fraud according to Wikipedia, what
-does that say about the viability of
-[prediction markets](https://en.wikipedia.org/wiki/Prediction_market)?
-
 <!--
 How should we apply and evaluate informal models, e.g. the broad theories of
 Carl Jung and
