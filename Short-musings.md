@@ -12,10 +12,6 @@ mathematical work is hard.
 As Robin Hanson and Steve Levitt say, life is long. There's lots of time to
 do lots of different things.
 
-Re: [Where are All the Successful Rationalists?](https://applieddivinitystudies.com/2020/09/05/rationality-winning/),
-rationality is an important scientific concept in AI, finance, and statistics;
-its value as a self-help technique is not so clear.
-
 Juergen Schmidhuber is right<!-- and Tyler Cowen is wrong-->: China will surpass
 the US in dominance this century.
 
