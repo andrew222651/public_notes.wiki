@@ -33,7 +33,7 @@ log the average number of upvotes per visitor which we use as our
 utility function.
 
 See [Python source
-code](https://github.com/andrew222651/andrew222651.github.io/tree/master/_posts/comment_orderings)
+code](https://github.com/andrew222651/comment_orderings)
 for full details.
 
 Of course this is not a perfect model of every comment section. These
