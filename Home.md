@@ -85,7 +85,7 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 [Expressing confidence within a merge request](Expressing-confidence-within-a-merge-request)
 
 
-## Misc.
+## Other
 
 [Comparing cities by climate](Comparing-cities-by-climate)
 
