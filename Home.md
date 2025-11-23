@@ -60,7 +60,7 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Belief aggregation with computational constraints](Belief-aggregation-with-computational-constraints)
 
-[Ascending auction bidder strategy](https://andrew222651.com/2019/11/05/smra-strategy/)
+[Ascending auction bidder strategy](Ascending-auction-bidder-strategy)
 
 [Game Theory and Strategy by Philip Straffin](Game-Theory-and-Strategy-by-Philip-Straffin)
 
