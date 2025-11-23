@@ -54,7 +54,7 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Belief elicitation without verification](Belief-elicitation-without-verification)
 
-[Comment ranking algorithms: Hacker News vs. YouTube vs. Reddit](https://andrew222651.com/2020/05/21/comment-ranking/)
+[Comment ranking algorithms](Comment-ranking-algorithms)
 
 [Value of deduplication moderation for user submissions](Value-of-deduplication-moderation-for-user-submissions)
 
