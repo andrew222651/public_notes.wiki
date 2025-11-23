@@ -27,3 +27,5 @@
   have poor funding, low research activity, and few students.
 * Get a thesis supervisor who is unambiguously an expert in the field.
 * Attend economics seminars because they're a blast.
+* When I was 17 my lowest grade was in math and I thought I wasn't good at it.
+One year later I was obsessed with it. Things can change.
