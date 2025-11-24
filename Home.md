@@ -22,6 +22,8 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Multivariate calculus](Multivariate-calculus)
 
+[Metric spaces](Metric-spaces)
+
 [Complex analysis](Complex-analysis)
 
 [Numerical analysis](Numerical-analysis)
