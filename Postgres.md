@@ -128,7 +128,7 @@ the `where` clause, you won't update/delete/select the new row.
 
 in postgres, inserting a row in table A with a foreign key reference to a row in table B
 involves acquiring a `FOR KEY SHARE` lock on the row in table B. (see <https://www.cybertec-postgresql.com/en/row-locks-in-postgresql/>.)
-use `FOR NO KEY UPDATE` if you don't want to conflict with this lock and you don't change the referenced columns.
+use `SELECT ... FOR NO KEY UPDATE` if you don't want to conflict with this lock.
 
 In PostgreSQL, if we do these concurrently,
 ```sql
