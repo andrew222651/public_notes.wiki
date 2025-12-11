@@ -126,8 +126,9 @@ then keeping the lock for the rest
 of the transaction. if while waiting for the lock a row is added that matches
 the `where` clause, you won't update/delete/select the new row.
 
-in postgres, inserting a row with a foreign key reference to another row
-involves acquiring a `FOR KEY SHARE` lock on the other row. (see <https://www.cybertec-postgresql.com/en/row-locks-in-postgresql/>)
+in postgres, inserting a row in table A with a foreign key reference to a row in table B
+involves acquiring a `FOR KEY SHARE` lock on the row in table B. (see <https://www.cybertec-postgresql.com/en/row-locks-in-postgresql/>.)
+use `FOR NO KEY UPDATE` if you don't want to conflict with this lock and you don't change the referenced columns.
 
 In PostgreSQL, if we do these concurrently,
 ```sql
