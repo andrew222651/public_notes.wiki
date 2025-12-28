@@ -80,9 +80,3 @@ formal specifications
   * Isabelle https://lawrencecpaulson.github.io/2022/10/12/verifying-distributed-systems-isabelle.html
   * https://spinroot.com/spin/whatispin.html
   * process calculus https://pron.github.io/posts/tlaplus_part3
-
-AI: LLMs can be used for
-* designing ad hoc distributed algorithms
-* writing TLA+
-* writing TLAPS proofs
-
