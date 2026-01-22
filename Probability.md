@@ -489,7 +489,7 @@ $`L^p`$ convergence: For $`p>0`$,
 
 ``` math
 
-\| X \|_p = E(|X|^p)^{1/p}, \qquad
+\Vert X \Vert_p = E(|X|^p)^{1/p}, \qquad
 X_n \overset{L^p}{\rightarrow} X \iff E(|X_n - X|^p) \rightarrow 0.
 ```
 
@@ -559,10 +559,10 @@ and $`E(|X|^p), E(|Y|^q) < \infty`$, then
 |E(XY)| \leq E(|XY|) \leq E(|X|^p)^{1/p} E(|Y|^q)^{1/q}.
 ```
 
-Or $`\|XY\|_{1/s} \leq \|X\|_a \|Y\|_b, s = 1/a + 1/b, a, b > 0`$.
+Or $`\Vert XY\Vert_{1/s} \leq \Vert X\Vert_a \Vert Y\Vert_b, s = 1/a + 1/b, a, b > 0`$.
 
 Application of Hoelder’s inequality: If $`X \in L^p`$ and
-$`X \in L^{p'}`$ and $`p' < p`$, then $`\| X \|_{p'} \leq \| X \|_{p}`$.
+$`X \in L^{p'}`$ and $`p' < p`$, then $`\Vert X \Vert_{p'} \leq \Vert X \Vert_{p}`$.
 
 *Minkowski inequality* (breaking up a sum): For $`1 \leq p < \infty`$,
 assume $`X,Y
@@ -570,7 +570,7 @@ assume $`X,Y
 
 ``` math
 
-\| X + Y \|_p \leq \|X\|_p + \|Y\|_p.
+\Vert X + Y \Vert_p \leq \Vert X\Vert_p + \Vert Y\Vert_p.
 ```
 
 *Jensen’s inequality*: Suppose $`u: ℝ \rightarrow ℝ`$
@@ -1270,3 +1270,4 @@ a.s., then $`X_{v_t} / \sqrt{t} \Rightarrow N`$.
 
 Note that the summands here are the $`Y_n`$. A generalization of the
 Lindeberg CLT relaxation is true too.
+
