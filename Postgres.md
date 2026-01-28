@@ -31,6 +31,7 @@ Postgres-backed task queues:
 * [Procrastinate](https://procrastinate.readthedocs.io/en/stable/)
 * [Hatchet](https://github.com/hatchet-dev/hatchet)
 * [apscheduler](https://github.com/agronholm/apscheduler)
+* [Oban](https://github.com/oban-bg/oban-py)
 
 
 In Postgres, the following will cause the error "[27000] ERROR: tuple to be updated was already modified by an operation triggered by the current command"; whereas if the trigger is `after update` the table will have one row with `n=2`:
