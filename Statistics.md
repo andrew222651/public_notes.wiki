@@ -92,10 +92,12 @@ to adapt a logistic regression model, the literature may have a derivation;
 there's at least something on p8 of
 [King - Logisitic Regression in Rare Events Data](https://gking.harvard.edu/files/gking/files/0s.pdf)
 
-Relationship between machine learning techniques and statistics: 
+Connections between machine learning techniques and statistics: 
 * SVM classification is approximate version of Gaussian process logistic
   regression -- see http://www.gaussianprocess.org/gpml/chapters/ Section 6.4.1
 * naive Bayes is approximate version of class-wise density estimation +
   independence of features
 * regularization is approximate version of prior information, see
   <https://stats.stackexchange.com/questions/163388/l2-regularization-is-equivalent-to-gaussian-prior>
+* unsupervised learning and anomaly detection are density estimation
+
