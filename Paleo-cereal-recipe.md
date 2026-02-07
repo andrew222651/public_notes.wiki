@@ -30,5 +30,6 @@ Other (¼ of volume):
 liquid:
 
 * almond milk
+* kefir
 
 not good: plaintain/banana chips, crunched pork rinds
