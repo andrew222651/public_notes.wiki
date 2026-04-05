@@ -1,18 +1,12 @@
-abstract:
-Practical evidential decision theory under assumption of costless computation, some computational
-approximations (e.g. simulation)
+Bayesianism, a.k.a. evidential decision theory: <http://jonathanweisberg.org/pdf/VarietiesvF.pdf> or [Fundamental Theorem of Asset Pricing](https://en.wikipedia.org/wiki/Fundamental_theorem_of_asset_pricing)
 
 "To the Bayesian all things are Bayesian" -"I.J. Good"
 
-benefits (as opposed to frequentism or machine learning):
-* ability to incorporate prior info/beliefs
-* produces a probability distribution rather than point estimate
-* results have theoretical basis in Bayesianism/finance
-
-costs:
-* computational complexity
+In statistics, the fundamental problem with the assumptions of Bayesianism is that computation is not free. If this causes sufficient difficulties, other methods are appropriate. Specifically, these steps have costs:
+* computational complexity of inference
 * writing down high-dimensional prior may be infeasible even if it theoretically
   exists in our brains
+
 
 Generalized linear model = non-normal errors
 
