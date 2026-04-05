@@ -1271,3 +1271,8 @@ a.s., then $`X_{v_t} / \sqrt{t} \Rightarrow N`$.
 Note that the summands here are the $`Y_n`$. A generalization of the
 Lindeberg CLT relaxation is true too.
 
+
+# Applications
+
+Mathematical finance and (Bayesian) statistics are very thin layers on top of probability theory. 
+
