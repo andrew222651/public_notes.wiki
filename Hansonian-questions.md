@@ -1,21 +1,6 @@
 (These are some questions, which may well be already addressed in the
 literature, I haven't checked.)
 
-<!--
-Should job candidates place [conditional
-bets](http://mason.gmu.edu/~rhanson/dumpceo.html) on how productive they’d be
-if hired?
-
-Should other people who know the candidate or company be able to bet too?
-redundant
--->
-<!-- answered
-https://www.overcomingbias.com/2022/05/new-hire-prediction-markets.html
--->
-
-Should someone start selling insurance against online mob victimization and
-other “life/career ruining” reputation attacks?
-
 How should a country transition to [futarchy](http://mason.gmu.edu/~rhanson/futarchy.html),
 if it starts with a highly corrupt government?
 
@@ -23,21 +8,6 @@ People have a tendency, perhaps intentional, to claim that policies themselves,
 rather than the policies’ apparent goals, are axiomatic good things.
 Is this a vulnerability in futarchy, since then they would be voted on as
 values rather than bet on as beliefs?
-
-<!--
-How should we apply and evaluate informal models, e.g. the broad theories of
-Carl Jung and
-[Stephen Wolfram](https://www.wolframscience.com/nks/)?
-Does abstract/vague/informal/subjective/qualitative imply unfalsifiable or is
-there a way of formalizing the informal?
-
-[answered in notes]
--->
-
-If the health system is
-[inefficient](http://www.overcomingbias.com/2007/05/rand_health_ins.html), how
-much of the problem is caused by doctors (and their guilds)? Similarly for
-legal system and lawyers.
 
 Why are "theories" helpful in science but "ideologies" unhelpful in politics?
 
@@ -51,36 +21,9 @@ one? Seasteading? Form more-dynamic enclave within the country? Work in
 digital/crypto realm? Is this a [farmer-forager](http://www.overcomingbias.com/2010/10/fear-made-farmers.html)
 issue? Can foragers be dynamic?
 
-<!--
-In Japan, finding a defendant not guilty is culturally frowned upon, and
-the consequences of this are predictably bizarre; see
-[link1](https://www.youtube.com/watch?v=IRn4xzaugbk),
-[link2](https://en.wikipedia.org/wiki/I_Just_Didn't_Do_It).
-Is there a hidden rationality here?
-
-They care more about false positives than we do.
-https://en.wikipedia.org/wiki/Conviction_rate#Japan
-So prosecutors (who probably have most of the information a court would) don't take cases if they think the suspect didn't do it, which doesn't sound unreasonable. 
--->
-
-<!-- see comments
-The fact that classical utilitarianism and preference utilitarianism are
-different is an example of how my preferences for you might not be the same as
-your preferences for yourself.
-How much of regulatory paternalism is explained by the government having
-different preferences about citizens’ lives than the citizens do,
-relative to [other theories](http://www.overcomingbias.com/2019/08/explaining-paternalism.html)?
-[Robert Wiblin discussed in [2012](http://www.overcomingbias.com/2012/10/paternalism-can-be-kind-just-not-to-present-you.html).]
--->
-
 If tastes in physical beauty
 [change](https://www.nytimes.com/1977/10/23/archives/when-fat-was-in-fashion-abundant-flesh-was-a-thing-of-beauty-to.html)
 a lot, to what extent can they be explained by sexual selection?
-
-<!--
-Why are criminals so disliked?
-answered: https://www.overcomingbias.com/p/to-sue-or-to-shun
--->
 
 In schools, why do teachers but not students get comfortable office chairs?
 
@@ -98,7 +41,4 @@ Why is anonymous criticism good in peer review but bad in internet comment secti
 
 Some people say they only sleep 3-5 hours a night. Are they more productive than people who sleep 8?
 
-<!--
-Under what circumstances can there be something that most people believe but everyone is afraid to say?
-[see Sunstein - How Change Happens]
--->
+How should decision markets be modified to be BNIC without losing too much efficiency? 
