@@ -55,11 +55,13 @@ Work by cases where different variables are positive.
 A player's _prudential strategy_ is the optimal strategy in a game where the
 player assumes the opponent's payoffs are the negatives of his own
 
-_Solvable in the strict sense_ (SSS):
+"Solution": Set $S$ of pairs $s=(r_1, t_2)$ such that $s$ is an optimal (possibly mixed) strategy profile:
 
-1. There is at least one Nash equilibrium outcome which is Pareto optimal, and
-2. if there is more than one Pareto optimal equilibrium, all of them are
-equivalent (same outcome) and interchangeable (cartesian product)
+1. Optimal strategy profiles are Nash equilibria. Say $(s_1, s_2)$ is the optimal strategy profile of a game $G$. Then player two will use $s_2$ because it is optimal. If $s_1$ is not optimal vs. $s_2$ then player one can use a better strategy, hence $(s_1, s_2)$ is not the "optimal solution".
+2. Optimal strategy profiles are Pareto optimal among all profiles in the game
+3. $S = R \times T$ where $R$ is a set of Colin strategies and $T$ is a set of Rose strategies
+
+The set $S$ is the set of all Pareto optimal Nash equilibria if such a set is nonempty and satisfies part 3, otherwise $S = \emptyset$. If $S = \emptyset$, optimal/rational strategies/outcomes/solutions are not defined. According to these axioms, the prisoner's dilemma does not have an optimal solution; "rational" play has no model. Even if $S = \emptyset$, some strategies may be unadvisable due to e.g. strong dominance (maximum payoff of $r_1$ less than minimum payoff of $r_2$). Iff $S$ is not $\emptyset$, $S$ is "solvable in the strict sense" and all strategies in $R$ are equivalently optimal/rational, as with strategies in $T$.
 
 Brouwer's fixed point theorem:
 Let $f: S \rightarrow S$ be a continuous function, where
