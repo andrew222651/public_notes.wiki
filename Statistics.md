@@ -7,6 +7,8 @@ In statistics, the fundamental problem with the assumptions of Bayesianism is th
 * writing down high-dimensional prior may be infeasible even if it theoretically
   exists in our brains
 
+Theoretically, the inputs to a statistical analysis are
+data and a decision to be made.
 
 Generalized linear model = non-normal errors
 
