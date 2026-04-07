@@ -3,7 +3,6 @@
 * japanese-style vending machines in North America that sell food like burgers
 * android app that periodically deletes old files in Downloads folder
 * postgresql code formatter that works
-* insurance against online mob victimization and other “life/career ruining” reputation attacks
 * manually-generated database of math techniques at a lower level than heuristics ("tricks")? e.g.
   * change the order of summation
   * break integral into sum of integrals on intervals and bound each integral
