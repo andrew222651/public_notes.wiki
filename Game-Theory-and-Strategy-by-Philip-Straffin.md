@@ -134,7 +134,7 @@ $(y_1, \ldots, y_n)$ iff there is some coalition $S$ such that
 $x_i > y_i$ for all $i \in S$ and $\sum_{i \in S} x_i \leq v(S)$.
 I.e. all coalition members benefit and the coalition could threaten to obtain
 these payoffs by forming a coalition (instead of everyone cooperating and
-dividing up $v(N)$).
+dividing up $`v(N)`$).
 
 Stable set $J$ of imputations:
 no imputation in $J$ is dominated by another imputation in $J$, and
