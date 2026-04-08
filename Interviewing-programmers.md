@@ -22,14 +22,6 @@ can they code?
   * this includes writing: web Q&A contributions or expository articles about technology (again, invite
     them to write something new if they don't have anything already)
 * coding tests
-  * I reliably make errors on exams that I wouldn't make otherwise, so I often
-    got worse results than I thought I deserved. Whiteboard problems with
-    someone looking over my shoulder are even worse, I reliably think of the
-    solution within 30 minutes afterwards. If all candidates are affected
-    equally by this and the interviewers take it into account then there's no
-    problem, but I don't know how plausible that is.
-    On the other hand, tests are better than nothing. So I'm happy with tests if
-    other signals aren't available or if the candidate doesn't mind.
   * an idea for a short but realistic test: code review a PR
   * ideally use previous results from centralized testing service like
     [Otherbranch](https://www.otherbranch.com/),
