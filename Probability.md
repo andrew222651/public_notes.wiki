@@ -1276,3 +1276,75 @@ Lindeberg CLT relaxation is true too.
 
 Mathematical finance and (Bayesian) statistics are very thin layers on top of probability theory. 
 
+
+## Bayesian topics
+
+[Doob's theorem](https://arxiv.org/pdf/1801.03122.pdf): posterior converges to parameter
+
+Gaussian process regression:
+* book: <abbr title="Williams - Prediction with Gaussian processes: From linear regression to linear prediction and beyond (1998)" data-bibtex="@incollection{williams1998prediction,
+    author = &quot;Williams, Christopher KI&quot;,
+    title = &quot;Prediction with Gaussian processes: From linear regression to linear prediction and beyond&quot;,
+    booktitle = &quot;Learning in graphical models&quot;,
+    pages = &quot;599--621&quot;,
+    year = &quot;1998&quot;,
+    publisher = &quot;Springer&quot;,
+    url = &quot;http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.84.1226\&amp;rep=rep1\&amp;type=pdf&quot;
+}
+">[W98]</abbr>
+  also
+<abbr title="Williams and Rasmussen - Gaussian processes for machine learning (2006)" data-bibtex="@book{williams2006gaussian,
+    author = &quot;Williams, Christopher K and Rasmussen, Carl Edward&quot;,
+    title = &quot;Gaussian processes for machine learning&quot;,
+    journal = &quot;the MIT Press&quot;,
+    year = &quot;2006&quot;,
+    url = &quot;http://www.gaussianprocess.org/gpml/chapters/&quot;
+}
+">[WR06, Sec. 4.2.2, 4.3]</abbr>, <abbr title="Jin - Gaussian processes: Karhunen-Loeve expansion, small ball estimates and applications in time series models (2014)" data-bibtex="@phdthesis{jin2014gaussian,
+    author = &quot;Jin, Shi&quot;,
+    title = &quot;Gaussian processes: Karhunen-Loeve expansion, small ball estimates and applications in time series models&quot;,
+    year = &quot;2014&quot;,
+    school = &quot;University of Delaware&quot;,
+    url = &quot;http://dspace.udel.edu/bitstream/handle/19716/16807/2014\_JinShi\_PhD.pdf?sequence=1\&amp;isAllowed=y&quot;
+}
+">[J14]</abbr>
+* [Understanding Gaussian Process Regression via infinite dimensional basis function view](https://stats.stackexchange.com/q/163983/11065)
+* linear covariance function = linear regression: <https://www.cs.toronto.edu/~duvenaud/cookbook/>, 
+<abbr title="Williams and Rasmussen - Gaussian processes for machine learning (2006)" data-bibtex="@book{williams2006gaussian,
+    author = &quot;Williams, Christopher K and Rasmussen, Carl Edward&quot;,
+    title = &quot;Gaussian processes for machine learning&quot;,
+    journal = &quot;the MIT Press&quot;,
+    year = &quot;2006&quot;,
+    url = &quot;http://www.gaussianprocess.org/gpml/chapters/&quot;
+}
+">[WR06, Sec. 4.1, 4.2.2]</abbr>
+* properties of covariance functions: <abbr title="Duvenaud - Automatic model construction with Gaussian processes (2014)" data-bibtex="@phdthesis{duvenaud2014automatic,
+    author = &quot;Duvenaud, David&quot;,
+    url = &quot;https://www.cs.toronto.edu/\textasciitilde duvenaud/thesis.pdf&quot;,
+    title = &quot;Automatic model construction with Gaussian processes&quot;,
+    year = &quot;2014&quot;,
+    school = &quot;University of Cambridge&quot;
+}
+">[D14, Ch. 2]</abbr>
+
+more on infinite-dimensional hypothesis spaces ("non-parametric models"), especially posterior convergence:
+Ghoshal - _Fundamentals of Nonparametric Bayesian Inference_
+
+Whether random infinite series that are considered in time series models are
+well defined: <abbr title="Resnick - A Probability Path (1999)" data-bibtex="@book{resnick,
+    AUTHOR = &quot;Resnick, Sidney I.&quot;,
+    TITLE = &quot;A Probability Path&quot;,
+    PUBLISHER = {Birkh\&quot;auser Boston, Inc., Boston, MA},
+    YEAR = &quot;1999&quot;,
+    PAGES = &quot;xii+453&quot;,
+    MRCLASS = &quot;60-01&quot;,
+    MRNUMBER = &quot;1664717&quot;,
+    MRREVIEWER = &quot;Lajos Horv\\textasciitilde A!`th&quot;
+}
+">[R99, p. 227]</abbr>
+
+[de Finetti's theorem](https://grokipedia.com/page/De_Finetti's_theorem)
+
+[Disintegration_theorem](https://grokipedia.com/page/Disintegration_theorem)
+
+[Bayesian Manifold Learning: LL-LVM](https://arxiv.org/pdf/1410.6791.pdf)
