@@ -1345,6 +1345,6 @@ well defined: <abbr title="Resnick - A Probability Path (1999)" data-bibtex="@bo
 
 [de Finetti's theorem](https://grokipedia.com/page/De_Finetti's_theorem)
 
-[Disintegration_theorem](https://grokipedia.com/page/Disintegration_theorem)
+[Disintegration theorem](https://grokipedia.com/page/Disintegration_theorem)
 
 [Bayesian Manifold Learning: LL-LVM](https://arxiv.org/pdf/1410.6791.pdf)
