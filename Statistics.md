@@ -97,3 +97,18 @@ Connections between machine learning techniques and statistics:
   <https://stats.stackexchange.com/questions/163388/l2-regularization-is-equivalent-to-gaussian-prior>
 * unsupervised learning and anomaly detection are density estimation
 
+Noise/error in a linear regression model is assumed to be normal, with
+mean 0. After learning a model, say we are given an input. What is the
+probability distribution on the output? If variance of noise is given,
+then the answer is given by the "predictive" distribution in
+<abbr title="Williams and Rasmussen - Gaussian processes for machine learning (2006)" data-bibtex="@book{williams2006gaussian,
+    author = &quot;Williams, Christopher K and Rasmussen, Carl Edward&quot;,
+    title = &quot;Gaussian processes for machine learning&quot;,
+    journal = &quot;the MIT Press&quot;,
+    year = &quot;2006&quot;,
+    url = &quot;http://www.gaussianprocess.org/gpml/chapters/&quot;
+}
+">[WR06]</abbr> Chapter 2. We then have to integrate out the
+variance, the distribution of which is described in Chapter 5.2.
+This is a common example of a hierarchical model as in Gelman's book
+
