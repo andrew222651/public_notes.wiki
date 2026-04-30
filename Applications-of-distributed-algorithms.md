@@ -42,6 +42,7 @@ it committed (if there isn't one saved the tx didn't get going).
     publisher = &quot;Maarten van Steen Leiden, The Netherlands&quot;
 }
 ">[ST17, §8.3.2]</abbr> gives some terminology.
+See also <https://docs.dbos.dev/python/tutorials/step-tutorial#transactions>.
 the algorithm in <abbr title="Lee and Park and Kejriwal et al - Implementing linearizability at large scale and low latency (2015)" data-bibtex="@inproceedings{lee2015implementing,
     author = &quot;Lee, Collin and Park, Seo Jin and Kejriwal, Ankita and Matsushita, Satoshi and Ousterhout, John&quot;,
     title = &quot;Implementing linearizability at large scale and low latency&quot;,
