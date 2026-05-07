@@ -235,3 +235,50 @@ extract the locks acquired using a sequence of `explain (format json)` calls.
 we'd still have to inspect application code though. maybe an LLM checker could
 work.
 
+
+tricky deadlock scenario:
+```sql
+-- setup
+
+CREATE TABLE parent (
+    id integer PRIMARY KEY
+);
+
+CREATE TABLE child (
+    id integer PRIMARY KEY,
+    parent_id integer NOT NULL REFERENCES parent(id) ON DELETE CASCADE,
+    payload integer NOT NULL DEFAULT 0
+);
+
+INSERT INTO parent (id) VALUES (1);
+INSERT INTO child (id, parent_id, payload) VALUES (1, 1, 0);
+
+
+-- tx A
+UPDATE child SET payload = payload + 1 WHERE id = 1;
+
+/*
+the child row is locked. because `parent_id` is not changed AND
+the row was not already inserted/updated in this tx, the fk is
+not checked
+*/
+
+
+-- tx B
+DELETE FROM parent WHERE id = 1;
+
+/*
+This locks/deletes the `parent` row. The `ON DELETE CASCADE` action then tries
+to delete the referencing `child` row, but tx A already locked that
+row. Transaction B waits for tx A.
+*/
+
+-- tx A
+UPDATE child SET payload = payload + 1 WHERE id = 1;
+
+/*
+Now the fk is checked since the row we're updating
+was written by this transaction.
+tx A waits for a `key share` lock on the parent row, deadlock!
+*/
+```
