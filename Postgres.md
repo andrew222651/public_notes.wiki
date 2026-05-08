@@ -27,7 +27,7 @@ patching, etc:
 
 
 Postgres-backed task queues:
-* [pgq](https://github.com/pgq/pgq)
+* [PgQue](https://github.com/NikolayS/pgque)
 * [Procrastinate](https://procrastinate.readthedocs.io/en/stable/)
 * [Hatchet](https://github.com/hatchet-dev/hatchet)
 * [apscheduler](https://github.com/agronholm/apscheduler)
