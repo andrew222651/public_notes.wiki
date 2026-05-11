@@ -1,3 +1,5 @@
+🔮
+
 Bayesianism, a.k.a. evidential decision theory: <http://jonathanweisberg.org/pdf/VarietiesvF.pdf> or [Fundamental Theorem of Asset Pricing](https://en.wikipedia.org/wiki/Fundamental_theorem_of_asset_pricing)
 
 "To the Bayesian all things are Bayesian" -"I.J. Good"
