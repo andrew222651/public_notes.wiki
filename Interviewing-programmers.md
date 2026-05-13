@@ -21,8 +21,6 @@ just ask you current employees where they'd look for a job.
 
 ### Criteria
 
-are they smart? apparently this is a good predictor of career success
-
 can they code?
 * work experience ("best predictor of future performance")
 * past open source contributions. if they don't have any, give them an [open
@@ -39,6 +37,30 @@ can they code?
     not need to do much additional testing.
 
 are they socially skilled? how's their English?
+
+
+#### are they smart?
+
+apparently this is a good predictor of career success
+
+measuring intelligence without tests:
+* intelligence ~= problem solving ability.
+* problems are solved either with a previous preprocessing step or not.
+* preprocessing is integrating knowledge to apply later, i.e. learning, so
+  we ask questions about their skills that use this preprocessing
+* without preprocessing: problems are discrete and memorable. so we ask about
+  problems solved in the past.
+  * the earlier and more frequent the better
+  * some are direct from resumes: scientific publications (especially
+    single-author)
+* "we can easily judge other people's intelligence if we hear them say [...]
+  insightful things" -Geoffrey Miller
+* "it's very easy [to identify the people who aren't smart]. you you talk to
+  them and you can rapidly surface whether they're smart or not. You know, what
+  was your master's thesis? What did you do? how did it exactly work? Well, how
+  did you deal with error conditions? how many processes did you have? Why
+  didn't you use threads? I only ask them technical deep technical quest
+  questions." -Stonebraker
 
 
 ### In the interview
