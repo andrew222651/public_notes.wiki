@@ -65,6 +65,9 @@ measuring intelligence without tests:
 
 ### In the interview
 
+Keep it short. Resumes already contain a lot of information.
+Interviews can verify resume facts and address remaining uncertainty.
+
 interview goals to keep in mind
 * make them feel good about themselves
 * make them want to work there
