@@ -59,6 +59,11 @@ update t set n = 1;
 postgres throws an error if you try to put a null character in a text
 field ("\x00" in Python). this is a non-printable ascii character.
 
+Connection-scoped text variables:
+* `SELECT set_config('session.user_id', '51', false)`
+* `SELECT current_setting('session.user_id')`
+
+
 ## SQL
 
 type checker <https://github.com/okbob/plpgsql_check>
