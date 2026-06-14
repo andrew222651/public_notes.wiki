@@ -49,21 +49,6 @@ $$\sin(x + iy) = \sin x\cosh y + i\cos x\sinh y,\ \ x,y\in ℝ$$
 
 $$\cosh u = \frac{1}{2}\left( e^{u} + e^{- u} \right),\ \ \sinh u = \frac{1}{2}\left( e^{u} - e^{- u} \right)$$
 
-The $\sin$ function maps the strip
-$0 \leq x \leq \frac{\pi}{2},0 \leq y$ to the whole closed first
-quadrant bijectively, and similarly for the other quadrants (the strip
-$- \frac{\pi}{2} \leq x \leq 0,\ 0 \leq y$ maps to the second quadrant,
-etc.).
-We also see that $\sin$ maps
-$\left\lbrack - \frac{\pi}{2},\frac{\pi}{2} \right\rbrack \cup i\left\lbrack - \frac{\pi}{2},\frac{\pi}{2} \right\rbrack$
-to itself bijectively. Thus we can define the inverse of $\sin$ to have
-image $`\left\{ x + iy: - \frac{\pi}{2} < x < \frac{\pi}{2} \right\}`$ on
-the domain of the plane slit along $( - \infty, - 1\rbrack$ and
-$\lbrack 1,\infty)$. If $\sin z$ lies in one of the slits, then so does
-$\sin\overline{z}.$ So for example on $\lbrack 1,\infty)$ we can give
-values in $`\left\{ \frac{\pi}{2} + iy:y \leq 0 \right\}`$, and along the
-slit $( - \infty, - 1\rbrack$ we can give values in
-$`\left\{ - \frac{\pi}{2} + iy:y \geq 0 \right\}`$.
 
 ## Analytic Functions
 
