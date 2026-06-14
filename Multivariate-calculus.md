@@ -269,7 +269,7 @@ $$y = \rho\sin(\theta)\sin(\phi)$$
 
 $$z = \rho\cos(\phi)$$
 
-$$|J| = - \rho^{2}\sin(\phi)$$
+$$|J| = \rho^{2}\sin(\phi)$$
 
 Here $\theta$ is longitude and $\phi$ is angle from positive $z$ axis.
 
@@ -319,6 +319,8 @@ If $\sum_{}^{}a_{n}$ and $\sum_{}^{}b_{n}$ are absolutely convergent
 then $\sum_{}^{}c_{n}$ is absolutely convergent and
 $\sum_{}^{}c_{n} = \left( \sum_{}^{}a_{n} \right)\left( \sum_{}^{}b_{n} \right)$,
 where $c_{n} = \sum_{k = 0}^{n}{a_{k}b_{n - k}}$.
+
+If $a_n, b_n \geq 0$,
 
 $$\sum_{k = 0}^{n}c_{k} \leq \left( \sum_{k = 0}^{n}a_{k} \right)\left( \sum_{k = 0}^{n}b_{k} \right) \leq \sum_{k = 0}^{2n}c_{k}$$
 
