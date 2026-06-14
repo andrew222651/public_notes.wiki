@@ -23,7 +23,7 @@ equations),
 P_{i,j}^{n+m}=\sum _{k\geq 0} P_{i,k}^nP_{k,j}^m, \,\forall n,m,i,j\geq 0.
 ```
 
-Let $`a=\left(\alpha _1,\alpha _2,\text{...}\right)`$, where
+Let $`a=\left(\alpha_0, \alpha _1,\alpha _2,\text{...}\right)`$, where
 $`\alpha _i=P\left(X_0=i\right)`$. Let
 ``` math
 \Pi (n)=\left(P\left(X_n=0\right),P\left(X_n=1\right),P\left(X_n=2\right),\text{...}\right),
@@ -145,7 +145,7 @@ by conditioning on the next state the chain visits.
 A branching process models the size of a population at discrete
 generation-steps. During each generation, each individual has $`i`$
 children with probability $`P_i`$ then dies. A branching process is a
-markov chain consisting of only transient states.
+markov chain.
 
 Let $`\mu =\sum _{j=0}^{\infty }j P_j`$ be the expected number of
 offspring of an individual, and let
@@ -155,7 +155,7 @@ individual $`i`$ in generation $`n`$. Let $`X_n`$ be the size of the
 population at time $`n`$. We have
 
 ``` math
-X_n=\sum _{i=1}^{X_{n-1}} Z_i.
+X_n=\sum _{i=1}^{X_{n-1}} Z_{i,n}.
 ```
 
 We have
@@ -230,7 +230,7 @@ If $`X_i\sim \exp \left(\lambda _i\right)`$ for $`1\leq i\leq n`$ and
 they are independent, then
 
 ``` math
-P\left(\min \left(X_1,\text{...},X_n\right)>x\right)=\exp \left(-\left(\sum _{i=1}^n \mu _i\right)x\right),\text{    }P\left(X_i=\min _jX_j\right)=\frac{\lambda
+P\left(\min \left(X_1,\text{...},X_n\right)>x\right)=\exp \left(-\left(\sum _{i=1}^n \lambda _i\right)x\right),\text{    }P\left(X_i=\min _jX_j\right)=\frac{\lambda
 _i}{\sum _{j=1}^n\lambda _j}.
 ```
 
