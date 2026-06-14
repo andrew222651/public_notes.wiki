@@ -197,7 +197,7 @@ y_{n}
 The matrix on the left is
 [Vandermonde](http://en.wikipedia.org/wiki/Vandermonde_matrix) with
 determinant $\ \prod_{i,j = 0,i < j}^{n}{(x_{i} - x_{j}})$. Solving
-system using [Guassian
+system using [Gaussian
 elimination](http://en.wikipedia.org/wiki/Gaussian_elimination) takes
 $O\left( n^{3} \right)$ time. One can show
 
