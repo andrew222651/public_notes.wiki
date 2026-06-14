@@ -93,10 +93,6 @@ $$\frac{\left| x \oplus y - (x + y) \right|}{|x + y|} \leq \frac{u(1 + u)\left( 
 
 ## [Fixed Point Method](http://en.wikipedia.org/wiki/Fixed_point_iteration)
 
-If $f \in C^{0}(I)$ and $f(I) \subseteq I$ and
-$u_{0} \in I,\ u_{n + 1} = f\left( u_{n} \right)$ then
-$u_{n} \rightarrow l = f(l)$.
-
 The function $g$ is
 [k-Lipshitz](http://en.wikipedia.org/wiki/Lipschitz_continuity) on the
 interval $I$ iff for all $x_{1},x_{2} \in I$,
@@ -141,7 +137,7 @@ $e_{n + 1} = \frac{f''\left( \xi_{n} \right)}{2f'\left( x_{n} \right)}e_{n}^{2}$
 If $f \in C^{2}\left( ℝ \right)$ is strictly increasing, convex
 and has a zero $l$, then the zero is unique and the Newton method will
 converge to it from any starting point.
-Proof idea: The sequence $`(x_n)_n`$ is decreasing and bounded by $l$.
+Proof idea: The sequence $`(x_n)_n`$ is eventually decreasing and bounded by $l$.
 Say $`e_{n} \rightarrow e^{*},\ x_{n} \rightarrow x^{*}`$ then
 
 $$e_{n + 1} = e_{n} - \frac{f\left( x_{n} \right)}{f'\left( x_{n} \right)}$$
@@ -265,7 +261,7 @@ $d_{1,j} = y_{j}$ for $1 \leq j \leq n$; and we have
 $d_{i,j} = \frac{d_{i - 1,j} - d_{i - 1,j - 1}}{x_{j} - x_{j - i + 1}}$
 for $2 \leq i \leq j \leq n$. Proof: Extract leading coefficient from
 
-$$P_{\lbrack j - i + 1,j\rbrack}(x) = \frac{\left( x - x_{j + 1} \right)P_{\lbrack j - i + 1,j - 1\rbrack}(x) - \left( x - x_{j - i - 1} \right)P_{\lbrack j - i + 2,j\rbrack}(x)\ }{x_{j - i + 1} - x_{j}}.$$
+$$P_{\lbrack j - i + 1,j\rbrack}(x) = \frac{\left( x - x_{j} \right)P_{\lbrack j - i + 1,j - 1\rbrack}(x) - \left( x - x_{j - i + 1} \right)P_{\lbrack j - i + 2,j\rbrack}(x)\ }{x_{j - i + 1} - x_{j}}.$$
 
 Corollary: $P(x) = \sum_{j = 1}^{n}{d_{j,j}w_{j - 1}(x)}$. Running time:
 $O\left( n^{2} \right)$ yet again.
