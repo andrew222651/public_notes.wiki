@@ -6,7 +6,7 @@ Let $f: ℝ \rightarrow ℝ$ be $k + 1$ times differentiable on the
 open interval and continuous on the closed interval between $x$ and $a$.
 Then there exists $\xi$ in between $a$ and $x$ such that
 
-$$f(x) = \sum_{j = 0}^{k}{\frac{f^{(k)}(a)}{k!}(x - a)^{k}} + \frac{f^{(k + 1)}(\xi)}{(k + 1)!}(x - a)^{k + 1}.$$
+$$f(x) = \sum_{j = 0}^{k}{\frac{f^{(j)}(a)}{j!}(x - a)^{j}} + \frac{f^{(k + 1)}(\xi)}{(k + 1)!}(x - a)^{k + 1}.$$
 
 The remainder term is $o\left( |x - a|^{k} \right)$ as
 $x \rightarrow a$.
