@@ -13,7 +13,7 @@ A norm on a real or complex vector space $V$ is a function $\Vert\cdot\Vert:V\ri
 * the triangle inequality: $\Vert x+y \Vert \le \Vert x \Vert + \Vert y \Vert$ for all $x,y\in V$.
 
 
-For $1\le p<\infty$, $\Vert x \Vert_{p}=(\sum_{n=1}^{\infty}|x_{n}|^{p})^{1/p}$ and $\ell_{p}=\ell_{p}(ℕ)=\left\{ (x_{n}): \Vert x \Vert_{p}<\infty \right\}$. Also, $\ell_{\infty}=\ell_{\infty}(ℕ)$ is the space of bounded sequences with norm $\Vert x \Vert_{\infty}=\sup_n |x_n|$. These sequence spaces are normed vector spaces.
+For $1\le p<\infty$, $\Vert x \Vert_{p}=(\sum_{n=1}^{\infty}|x_{n}|^{p})^{1/p}$ and $`\ell_{p}=\ell_{p}(ℕ)=\left\{ (x_{n}): \Vert x \Vert_{p}<\infty \right\}`$. Also, $\ell_{\infty}=\ell_{\infty}(ℕ)$ is the space of bounded sequences with norm $\Vert x \Vert_{\infty}=\sup_n |x_n|$. These sequence spaces are normed vector spaces.
 
 **Cauchy-Schwarz Inequality:** $\sum|x_{i}y_{i}|\le\Vert x\Vert_{2} \Vert y \Vert_{2}$ for all $x, y\in \ell_{2}$.
 
@@ -51,7 +51,7 @@ A normed vector space is complete iff every absolutely convergent series is conv
 
 A metric space $(\hat{M},\hat{d})$ is a completion for $(M,d)$ iff $(\hat{M},\hat{d})$ is complete and $(M, d)$ is isometric to a dense subset of $(\hat{M},\hat{d})$. Completions always exist and are unique up to isometry.
 
-"$M$ is compact" = "every sequence has a convergent subsequence with limit in $M$" = "every open cover has a finite subcover".
+"$`M`$ is compact" = "every sequence has a convergent subsequence with limit in $M$" = "every open cover has a finite subcover".
 
 In a metric space, compact subsets are closed and bounded.
 
