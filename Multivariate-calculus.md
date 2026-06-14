@@ -28,13 +28,7 @@ A [continuous](http://en.wikipedia.org/wiki/Continuous_function)
 function on a closed bounded region is bounded and attains its bounds. A
 continuous function of continuous functions is continuous.
 
-A [uniformly
-continuous](http://en.wikipedia.org/wiki/Uniform_continuity) function on
-a region is one s.t. for every $\epsilon > 0$ there is a $\delta > 0$
-such that for any point $x_{1}$ in the region,
-$0 < \left| x - x_{1} \right| < \delta$ implies
-$\left| f\left( x_{1} \right) - f(x) \right| < \epsilon$. A continuous
-function on a closed bounded region is uniformly continuous.
+A [uniformly continuous](http://en.wikipedia.org/wiki/Uniform_continuity) function on a region is one s.t. for every $\epsilon > 0$ there is a $\delta > 0$ such that for any points $x$ and $x_{1}$ in the region, $\left| x - x_{1} \right| < \delta$ implies $\left| f\left( x_{1} \right) - f(x) \right| < \epsilon$. A continuous function on a closed bounded region is uniformly continuous.
 
 [Heine-Borel](http://en.wikipedia.org/wiki/Heine-Borel_theorem) theorem:
 For a subset $S$ of $ℝ^{n}$, the following two statements are
@@ -165,7 +159,7 @@ If $AC - B^{2} = 0$ 🡪 test inconclusive
 # Integration 1
 
 “[Integrable](http://en.wikipedia.org/wiki/Darboux_integral)”: a) l.u.b.
-of upper sums = g.l.b of upper sums b) there is always a partition such
+of lower sums = g.l.b of upper sums b) there is always a partition such
 that the lower sum and upper sum are within $\epsilon$ of each other c)
 $\lim_{n \rightarrow \infty}{\sum_{i = 1}^{n}{f\left( x_{i} \right)\mathrm{\Delta}x_{i}}}$
 exists
@@ -275,7 +269,7 @@ $$y = \rho\sin(\theta)\sin(\phi)$$
 
 $$z = \rho\cos(\phi)$$
 
-$$J = - \rho^{2}\sin(\phi)$$
+$$|J| = - \rho^{2}\sin(\phi)$$
 
 Here $\theta$ is longitude and $\phi$ is angle from positive $z$ axis.
 
@@ -353,13 +347,13 @@ $\sum_{}^{}{2^{n}a_{\left( 2^{n} \right)}}$ converges.
 $$\lim_{n \rightarrow \infty}\frac{a_{n}}{b_{n}} = L > 0,$$
 
 then $\sum_{}^{}a_{n}$ converges iff $\sum_{}^{}b_{n}$ converges. In
-particular, if $a_{n}\sim b_{n}$, this is true. If $\sum_{}^{}a_{n}$
+particular, if $a_{n}\sim b_{n}$, this is true. If $a_n$ is non-negative and $\sum_{}^{}a_{n}$
 converges then $\sum O\left( a_{n} \right)$ converges.
 
  
 
 [Root test](http://en.wikipedia.org/wiki/Root_test): If
-$\lim_{n \rightarrow \infty}{\sqrt[n]{a_{n}}\ }=L$,
+$\lim_{n \rightarrow \infty}{\sqrt[n]{|a_{n}|}\ }=L$,
 
 - if $L > 1$, $\sum_{}^{}a_{n}$ diverges,
 
@@ -450,7 +444,7 @@ interval $S$ which converges uniformly to $f$.
 
 <!-- -->
 
-- If $`\left\{ f_{n} \right\}_{n}`$ are integrable functions, then $f$ is
+- If $`\left\{ f_{n} \right\}_{n}`$ are integrable functions and $S$ is bounded, then $f$ is
   [integrable](http://en.wikipedia.org/wiki/Uniform_convergence#To_integrability)
   on $S$ and the integral is equal to the limit of the integrals.
 
