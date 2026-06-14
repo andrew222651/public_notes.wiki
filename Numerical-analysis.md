@@ -342,7 +342,7 @@ R = \left\{ (t,x):\left| t - t_{0} \right| \leq \alpha,\ \left| x - x_{0} \right
 
 then there is a solution
 $`x:\left\{ t:\left| t - t_{0} \right| \leq \min\left( \alpha,\frac{\beta}{M} \right) \right\}\rightarrow ℝ`$,
-where $M = \max_{R}f$. If $\frac{\partial f}{\partial x}$ exists and is
+where $M = \max_{R} |f|$. If $\frac{\partial f}{\partial x}$ exists and is
 continuous on $R$ then the solution is unique.
 
 Forward [Euler
@@ -394,7 +394,7 @@ which is explicit if $b_{k} = 0$ and implicit if $b_{k} \neq 0$.
 
 Let $`p(z) = a_{k}z^{k} + a_{k - 1}z^{k - 1} + \ldots + a_{0}`$, and
 let $q(z) = b_{k}z^{k} + b_{k - 1}z^{k - 1} + \ldots + b_{0}$. Then the
-multistep scheme is stable if the roots of $p$ have modulus equal to $1$
+multistep scheme is stable if the roots of $p$ have modulus at most $1$
 and each root of modulus $1$ has multiplicity $1.$ The multistep scheme
 is consistent if $p(1) = 0,\ p'(1) = q(1)$. Multistep methods are
 convergent iff they are consistent and stable.
