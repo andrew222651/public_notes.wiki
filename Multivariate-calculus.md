@@ -340,11 +340,11 @@ $$\left( 1 + \frac{x}{n} \right)^{n} \rightarrow e^{x},\ \ x\in ℝ$$
 [Convergence tests](http://en.wikipedia.org/wiki/Convergence_tests)
 
 [Cauchy condensation
-test](http://en.wikipedia.org/wiki/Cauchy_condensation_test): If $a_{n}$
+test](http://en.wikipedia.org/wiki/Cauchy_condensation_test): If $a_{n} \geq 0$
 is nonincreasing, then $\sum a_{n}$ converges iff
 $\sum_{}^{}{2^{n}a_{\left( 2^{n} \right)}}$ converges.
 
-*Limit form of comparison test*: If
+*Limit form of comparison test*: If $a_n \geq 0$ and $b_n > 0$ and
 
 $$\lim_{n \rightarrow \infty}\frac{a_{n}}{b_{n}} = L > 0,$$
 
@@ -363,7 +363,7 @@ $\lim_{n \rightarrow \infty}{\sqrt[n]{|a_{n}|}\ }=L$,
 
 [Integral
 test](http://en.wikipedia.org/wiki/Integral_test_for_convergence): If
-$f:ℝ \rightarrow ℝ$ is continuous and nonincreasing on
+$f:ℝ \rightarrow ℝ$ is continuous, non-negative, and nonincreasing on
 $\lbrack 1,\infty)$, then
 $\sum_{}^{}{f(n)}$ converges iff $\int_{1}^{\infty}{f(x)dx}$ converges.
 
@@ -398,7 +398,8 @@ $\sum_{}^{}b_{n}$ converges implies $\sum_{}^{}a_{n}$ converges.
 
 [Raabe's
 Test](http://en.wikipedia.org/wiki/Raabe%27s_test#Raabe.27s_test):
-Suppose that  
+Suppose that $a_n > 0$ and
+
 $$\lim_{n \rightarrow \infty}{n\left( 1 - \frac{a_{n + 1}}{a_{n}} \right)} = \lambda.$$
 
 Then if $\lambda > 1$, then $\sum_{}^{}a_{n}$ converges,
