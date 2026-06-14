@@ -8,8 +8,9 @@ Then there exists $\xi$ in between $a$ and $x$ such that
 
 $$f(x) = \sum_{j = 0}^{k}{\frac{f^{(j)}(a)}{j!}(x - a)^{j}} + \frac{f^{(k + 1)}(\xi)}{(k + 1)!}(x - a)^{k + 1}.$$
 
-The remainder term is $o\left( |x - a|^{k} \right)$ as
-$x \rightarrow a$.
+If $f^{(k + 1)}$ is bounded near $a$, the remainder term is
+$O\left( |x - a|^{k + 1} \right)$, hence $o\left( |x - a|^{k} \right)$,
+as $x \rightarrow a$.
 
 [Cesaro’s
 lemma](http://planetmath.org/?op=getobj&from=objects&name=CesaroMean):
@@ -22,10 +23,10 @@ Say $u_{n} \rightarrow l$. If
 $\lim_{n \rightarrow \infty}{\left| u_{n + 1} - l \right|/\left| u_{n} - l \right|} \in (0,1)$,
 the *order of convergence* is 1, and the limit is the *rate of
 convergence*. If $p > 1$ and
-$\lim_{n \rightarrow \infty}{\left| u_{n + 1} - l \right|/\left| u_{n} - l \right|^{p}} > 0$
+$\lim_{n \rightarrow \infty}{\left| u_{n + 1} - l \right|/\left| u_{n} - l \right|^{p}} \in (0,\infty)$
 then the order of convergence is $p$.
 
-The order of convergence is at least $p \neq 1$ if there exists $N$ and
+The order of convergence is at least $p > 1$ if there exists $N$ and
 $c > 0$ such that for all $n > N$,
 ```math
 \left| u_{n + 1} - l \right| \leq c\left| u_{n} - l \right|^{p}.
@@ -55,8 +56,7 @@ bounds for $e$ are fixed. Let
 $`\mathbb{F}(b,t,L,U) = \left\{ 0 \right\} \cup \left\{ \pm \xi b^{e - t} \middle| L \leq e \leq U,b^{t - 1} \leq \xi \leq b^{t} - 1 \right\}`$.
 Looking at positive elements,
 
-$${\min{\mathbb{F}(b,t,L,U) = b^{L - 1}},
-}{\max{\mathbb{F}(b,t,L,U)} = \left( 1 - b^{- t} \right)b^{U}.}$$
+$$\min(\mathbb{F}(b,t,L,U) \cap (0,\infty)) = b^{L - 1},\quad \max(\mathbb{F}(b,t,L,U)) = \left( 1 - b^{- t} \right)b^{U}.$$
 
 Define $fl:ℝ_{+}\rightarrow \mathbb{F}(b,t,L,U)$
 ```math
@@ -66,16 +66,16 @@ b^{e}\left( 0.a_{1}\ldots a_{t} \right)_{b} + b^{e}(0.0\ldots 01)_{b},\ \ if\fra
 \end{array} \right.
 ```
 
-If $`b^{L - 1} \leq b^{e}\left( 0.a_{1}a_{2}\ldots \right)_{b} \leq \left( 1 - b^{- t} \right)b^{U}`$
-and infinitely many $a_{n}$ are not $b - 1$. Thus $fl$ maps numbers to
-their closest approximation in $\mathbb{F}$, rounding up. Note that $fl$
+For $`x = b^{e}\left( 0.a_{1}a_{2}\ldots \right)_{b}`$ satisfying $`b^{L - 1} \leq x \leq \left( 1 - b^{- t} \right)b^{U}`$
+and not ending in an infinite string of digits $b - 1$, $fl(x)$ is a closest
+approximation in $\mathbb{F}$, rounding ties up. Note that $fl$
 preserves nonstrict order. We have
 
 $$fl(x) = x(1 + \delta),\ \ with\ |\delta| \leq u = \frac{1}{2}b^{1 - t}.$$
 
 Here $u$ is called the machine precision or rounding error. We also have
 
-$$\frac{\left| x - fl(x) \right|}{|x|} \leq |u|,\ \ \left| x - fl(x) \right| \leq \frac{1}{2}b^{e - t},$$
+$$\frac{\left| x - fl(x) \right|}{|x|} \leq u,\ \ \left| x - fl(x) \right| \leq \frac{1}{2}b^{e - t},$$
 
 where $e$, the *exponent* of the representation, comes from the
 representation of $x$ as in the definition of $fl$, above.
@@ -94,14 +94,14 @@ $$\frac{\left| x \oplus y - (x + y) \right|}{|x + y|} \leq \frac{u(1 + u)\left( 
 ## [Fixed Point Method](http://en.wikipedia.org/wiki/Fixed_point_iteration)
 
 The function $g$ is
-[k-Lipshitz](http://en.wikipedia.org/wiki/Lipschitz_continuity) on the
+[k-Lipschitz](http://en.wikipedia.org/wiki/Lipschitz_continuity) on the
 interval $I$ iff for all $x_{1},x_{2} \in I$,
 
 $$\left| g\left( x_{1} \right) - g\left( x_{2} \right) \right| \leq k\left| x_{1} - x_{2} \right|.$$
 
-A $k$-Lipshitz function with $k \in \lbrack 0,1)$ is called a
+A $k$-Lipschitz function with $k \in \lbrack 0,1)$ is called a
 [contraction](http://en.wikipedia.org/wiki/Contraction_mapping). Being
-$k$-Lipshitz implies being uniform continuous.
+$k$-Lipschitz implies being uniformly continuous.
 
 Let $I$ be a closed interval in $ℝ$, $g:I \rightarrow I$ be a
 contraction, $x_{0} \in I$, and $x_{n + 1} = g\left( x_{n} \right).$
@@ -113,7 +113,7 @@ $x_{n} \rightarrow l = g(l)$. Then if
 $0 \leq \left| g'(l) \right| < 1$ the order of convergence is at
 least 1, and at least 2 if $g'(l) = 0$. Key step in proof of second
 part: $e_{n + 1} = g\left( x_{n} \right) - g(l)$ and
-$g\left( x_{n} \right) = \sum_{i = 0}^{1}{\frac{g^{i}(l)}{i!}\left( x_{n} - l \right)^{i}} + \frac{\left( x_{n} - l \right)^{2}}{2}g''\left( \xi_{n} \right)$,
+$g\left( x_{n} \right) = \sum_{i = 0}^{1}{\frac{g^{(i)}(l)}{i!}\left( x_{n} - l \right)^{i}} + \frac{\left( x_{n} - l \right)^{2}}{2}g''\left( \xi_{n} \right)$,
 $\xi_{n}$ between $l$ and $x_{n}$.
 
 ## [Newton Method](http://en.wikipedia.org/wiki/Newton_method#Analysis)
@@ -124,8 +124,8 @@ is "close enough" to $l$ and
 
 $$x_{n + 1} = x_{n} - \frac{f\left( x_{n} \right)}{f'\left( x_{n} \right)},$$
 
-Then $x_{n} \rightarrow l$. And if $f$ is $C^{2}$, the rate of
-convergence is at least $2$ (and exactly $2$ if $f''(l) \neq 0.$ Key
+Then $x_{n} \rightarrow l$. And if $f$ is $C^{2}$, the order of
+convergence is at least $2$ (and exactly $2$ if $f''(l) \neq 0$). Key
 step in proof: Note
 
 $$e_{n + 1} = \frac{e_{n}f'\left( x_{n} \right) - f\left( x_{n} \right)}{f'\left( x_{n} \right)},$$
@@ -137,10 +137,10 @@ $e_{n + 1} = \frac{f''\left( \xi_{n} \right)}{2f'\left( x_{n} \right)}e_{n}^{2}$
 If $f \in C^{2}\left( ℝ \right)$ is strictly increasing, convex
 and has a zero $l$, then the zero is unique and the Newton method will
 converge to it from any starting point.
-Proof idea: The sequence $`(x_n)_n`$ is eventually decreasing and bounded by $l$.
-Say $`e_{n} \rightarrow e^{*},\ x_{n} \rightarrow x^{*}`$ then
+Proof idea: The sequence $`(x_n)_n`$ is eventually decreasing and bounded below by $l$.
+Say $`x_{n} \rightarrow x^{*}`$; then
 
-$$e_{n + 1} = e_{n} - \frac{f\left( x_{n} \right)}{f'\left( x_{n} \right)}$$
+$$x_{n + 1} = x_{n} - \frac{f\left( x_{n} \right)}{f'\left( x_{n} \right)}$$
 
 implies $f\left( x^{*} \right) = 0$.
 
@@ -151,11 +151,11 @@ $\left( x_{i},y_{i} \right),\ \ i = 1,\ldots,n$ is the unique polynomial
 $`P \in ℝ_{n - 1}\lbrack x\rbrack`$ such that
 $P\left( x_{i} \right) = y_{i}$, $i = 1,\ldots,n$. Uniqueness follows
 from the identity principle (if
-$\mathfrak{p,q \in}ℝ_{n - 1}\lbrack x\rbrack$ are equal at $n$
-points, then $\mathfrak{p - q} = 0$).
+$p,q \in ℝ_{n - 1}\lbrack x\rbrack$ are equal at $n$
+points, then $p - q = 0$).
 
 Let $f:\lbrack a,b\rbrack\rightarrow ℝ$ be a continuous
-function and $x_{1} < x_{2} < \ldots < x_{n} \in \lbrack a,b\rbrack$.
+function and $a \leq x_{1} < x_{2} < \ldots < x_{n} \leq b$.
 Let $w_{n}(x) = \left( x - x_{1} \right)\ldots\left( x - x_{n} \right)$
 and let $P$ be the Lagrange polynomial (aka interpolation polynomial) of
 $f$ at $x_{1},\ldots,x_{n}$. Say $f$ is $n$ times differentiable on
@@ -173,31 +173,31 @@ And, if $`M \geq \left\| f^{(n)} \right\|_{\infty}`$ then
 ```
 
 To find the Lagrange polynomial
-$P(x) = a_{n}x^{n} + a_{(n - 1)}x^{n - 1} + \ldots + a_{2}x^{2} + a_{1}x + a_{0}$
+$P(x) = a_{n - 1}x^{n - 1} + \ldots + a_{2}x^{2} + a_{1}x + a_{0}$
 for $\left( x_{i},y_{i} \right),\ i = 1,\ldots,n$, we have this equation
 to solve:
 
 $$\begin{bmatrix}
-x_{0}^{n} & x_{0}^{n - 1} & x_{0}^{n - 2} & \cdots & x_{0} & 1 \\
-x_{1}^{n} & x_{1}^{n - 1} & x_{1}^{n - 2} & \cdots & x_{1} & 1 \\
- \vdots & \vdots & \vdots & & \vdots & \vdots \\
-x_{n}^{n} & x_{n}^{n - 1} & x_{n}^{n - 2} & \cdots & x_{n} & 1
+x_{1}^{n - 1} & x_{1}^{n - 2} & \cdots & x_{1} & 1 \\
+x_{2}^{n - 1} & x_{2}^{n - 2} & \cdots & x_{2} & 1 \\
+ \vdots & \vdots & & \vdots & \vdots \\
+x_{n}^{n - 1} & x_{n}^{n - 2} & \cdots & x_{n} & 1
 \end{bmatrix}\begin{bmatrix}
-a_{n} \\
 a_{n - 1} \\
+a_{n - 2} \\
  \vdots \\
 a_{0}
 \end{bmatrix} = \begin{bmatrix}
-y_{0} \\
 y_{1} \\
+y_{2} \\
  \vdots \\
 y_{n}
 \end{bmatrix}.$$
 
 The matrix on the left is
 [Vandermonde](http://en.wikipedia.org/wiki/Vandermonde_matrix) with
-determinant $\ \prod_{i,j = 0,i < j}^{n}{(x_{i} - x_{j}})$. Solving
-system using [Gaussian
+determinant $\prod_{1 \leq i < j \leq n}(x_{i} - x_{j})$. Solving
+the system using [Gaussian
 elimination](http://en.wikipedia.org/wiki/Gaussian_elimination) takes
 $O\left( n^{3} \right)$ time. One can show
 
@@ -297,7 +297,9 @@ $`R_{1}(f) \leq \frac{(b - a)^{3}}{12}\left\| f'' \right\|_{\infty}`$.
 
 [Simpson’s rule](http://en.wikipedia.org/wiki/Simpson%27s_rule):
 $n = 2,\ x_{1} = a,x_{2} = \frac{b + a}{2},x_{3} = b$,
-$`R_{2} \leq \frac{(b - a)^{4}}{6}\left\| f^{(3)} \right\|_{\infty}`$.
+$`R_{2}(f) \leq \frac{(b - a)^{4}}{6}\left\| f^{(3)} \right\|_{\infty}`$. If $f$ is
+$C^{4}$,
+$`R_{2}(f) \leq \frac{(b - a)^{5}}{2880}\left\| f^{(4)} \right\|_{\infty}`$.
 
 ## Composite Method
 
@@ -365,10 +367,12 @@ except that
 $x_{n + 1} = x_{n} + \frac{h}{6}\left( F_{1} + 2F_{2} + 2F_{3} + F_{4} \right)$,
 where
 
-$${F_{1} = f\left( t_{n},x_{n} \right)
-}{F_{2} = f\left( t_{n} + \frac{h}{2},x_{n} + \frac{hF_{1}}{2} \right)
-}{F_{3} = f\left( t_{n} + \frac{h}{2},x_{n} + \frac{hF_{2}}{2} \right)
-}{F_{4} = f\left( t_{n + 1},x_{n} + hF_{3} \right).}$$
+$$\begin{aligned}
+F_{1} &= f\left( t_{n},x_{n} \right), \\
+F_{2} &= f\left( t_{n} + \frac{h}{2},x_{n} + \frac{hF_{1}}{2} \right), \\
+F_{3} &= f\left( t_{n} + \frac{h}{2},x_{n} + \frac{hF_{2}}{2} \right), \\
+F_{4} &= f\left( t_{n + 1},x_{n} + hF_{3} \right).
+\end{aligned}$$
 
 [Properties of algorithms for numerical ODE
 solving](http://en.wikipedia.org/wiki/Numerical_ordinary_differential_equations#Analysis):
@@ -395,7 +399,7 @@ which is explicit if $b_{k} = 0$ and implicit if $b_{k} \neq 0$.
 Let $`p(z) = a_{k}z^{k} + a_{k - 1}z^{k - 1} + \ldots + a_{0}`$, and
 let $q(z) = b_{k}z^{k} + b_{k - 1}z^{k - 1} + \ldots + b_{0}$. Then the
 multistep scheme is stable if the roots of $p$ have modulus at most $1$
-and each root of modulus $1$ has multiplicity $1.$ The multistep scheme
+and each root of modulus $1$ has multiplicity $1$. The multistep scheme
 is consistent if $p(1) = 0,\ p'(1) = q(1)$. Multistep methods are
 convergent iff they are consistent and stable.
 
