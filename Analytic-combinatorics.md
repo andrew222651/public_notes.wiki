@@ -4,16 +4,18 @@ asymptotic estimates are derived from them.” -A. Odlyzko
 
 # Coefficient sequence asymptotics
 
-Pringsheim’s theorem: functions w/ finite radius of convergence must have a
-positive dominant singularity
+Pringsheim’s theorem: power series with nonnegative coefficients and finite
+positive radius of convergence have a dominant singularity at that positive
+radius.
 
 GFs from iterative specs always have effectively computable RoC
 
 <abbr title="Flajolet and Sedgewick, Analytic Combinatorics (2009)">[AC]</abbr>
-p266: Daffodil lemma. If we get $|f(z)| = f(|z|)$ for some nonpositive
-$z$, by “strong triangle inequality”, all terms in $f(z)$ have the same
-argument. So $z$ is a root of unity, times $|z|$, and coefficients are
-only nonzero at indices of certain residue related to $z$.
+p266: Daffodil lemma. For a power series with nonnegative coefficients,
+if we get $|f(z)| = f(|z|)$ for some nonzero $z$, then equality in the
+triangle inequality implies all nonzero terms in $f(z)$ have the same
+argument. So $z$ is a root of unity times $|z|$, and coefficients are
+only nonzero at indices in residue classes related to $z$.
 
 
 ## Rational and meromorphic functions
@@ -24,11 +26,13 @@ only nonzero at indices of certain residue related to $z$.
 * How to use: locate poles, compute residues
 
 gcd of set of parts for integer partitions: determines whether there are
-roots of unity other than $1$ which are zeros of all factors of GF.
+roots of unity other than $1$ that are common zeros of the denominator
+factors.
 
 <abbr title="Flajolet and Sedgewick, Analytic Combinatorics (2009)">[AC]</abbr>
 p258: Meromorphic function coefficient asymptotics. Take a circle
-around $0$ with radius $R$ containing poles. Decompose into sum of
+around $0$ with radius $R$, with the relevant poles inside and no pole on
+the contour. Decompose into sum of
 singular parts of expansions around each pole (which are analytic
 everywhere else) and remainder term (which is now analytic). The
 remainder term is $O(R^{-n})$ by Cauchy’s formula.
@@ -45,9 +49,10 @@ and automata, transfer matrix method
 
 * Susceptible functions: finite set of dominant singularities with slow
   growth
-* Singularity type: branch cut Typical example: implicit function,
+* Singularity type: algebraic/logarithmic branch point
+* Typical example: implicit function,
   solution to linear ODE with regular singular point
-I How to use: find analytic $\Delta$-domain and get expansions at dominant
+* How to use: find analytic $\Delta$-domain and get expansions at dominant
   singularities
 * Shortcuts: closure properties and elementary susceptible functions
   (polylogarithms, radicals), expansions from Taylor series e.g. analytic
@@ -70,16 +75,16 @@ Let $A(z) = 1-z, L(z) = \log\frac{1}{1-z}$.
 <abbr title="Flajolet and Sedgewick, Analytic Combinatorics (2009)">[AC]</abbr>
 p390: Alg-log transfer theorem. Let $\alpha, \beta$ be any real
 numbers. Let $f$ be a function analytic in some
-$\Delta = \Delta(\phi, R)$ If as $z\to 1$ in $\Delta$,
+$\Delta = \Delta(\phi, R)$. If as $z\to 1$ in $\Delta$,
 $$f = O(A^{-\alpha}L^{\beta}),$$ then
 $$[z^n]f(z) = O(n^{\alpha-1} (\log n)^\beta).$$ If as $z\to 1$ in
 $\Delta$, $$f = o(A^{-\alpha}L^{\beta}),$$ then
 $$[z^n]f(z) = o(n^{\alpha-1} (\log n)^\beta).$$ Proof: Cauchy’s formula
 with particular contour related to $\Delta$.
 
-Note that this is not always tight! E.g. if $f = A^{-\alpha}L^\beta$ and
-$\alpha \in ℤ_{\leq 0}$ and
-$\beta \not\in ℤ_{\geq 0}$.
+Note that this is not always tight! E.g. when
+$\alpha \in ℤ_{\leq 0}$, the leading Gamma-factor term can
+vanish, causing lower logarithmic order or eventual cancellation.
 
 If this gives $O$ results, why is the method usually used to get very
 precise results? Generally you will start with an exact specification of
@@ -123,18 +128,18 @@ asymptotics.
 * Singularity type: essential singularity
 * Typical example: solution to linear
   ODE with irregular singular point
-* How to use: verify conditions on Cauchy integral so central piece (around
-  saddle point) is small enough to have uniformly locally quadratic property,
-  tail pieces small enough to be negligible when taken out or put back in
-  different integrals. this is called H-admissibility.
+* How to use: verify conditions on Cauchy integral so the central piece
+  (around the saddle point) has a uniform local quadratic approximation, and
+  tail pieces are small enough to be negligible when taken out or put back in
+  different integrals. This is called H-admissibility.
 * Shortcuts: closure properties and elementary susceptible functions, use weaker
   saddle point bound rather than saddle point method
 
 
 # Convergence in distribution and multivariate series
 
-Typically, convergent first and second moments imply discrete limit,
-first and second moments going to infinity implies continuous limit
+Typically, bounded or convergent moments suggest a discrete limit, while
+growing mean and variance suggest a continuous limit after normalization.
 
 **Discrete to discrete**
 
@@ -146,8 +151,8 @@ first and second moments going to infinity implies continuous limit
   Alternatively, on unit disc boundary via CHF.
 
 <abbr title="Flajolet and Sedgewick, Analytic Combinatorics (2009)">[AC]</abbr>
-p624: Continuity: PGFs. Say $X_n$ has PGF $p_n(u)$. If
-$p_n(u) \to p_0(u)$ pointwise for $u$ in the unit disc. Then
+p624: Continuity: PGFs. Say $X_n$ has PGF $p_n(u)$ and $p_0$ is the
+PGF of $X_0$. If $p_n(u) \to p_0(u)$ pointwise for $|u| < 1$, then
 $X_n \Rightarrow X_0$.
 
 **Discrete to continuous**
@@ -159,7 +164,7 @@ $X_n \Rightarrow X_0$.
 - Method 3: Substitute $e^{it}$ into PGF, normalize, find pointwise
   limit
 
-Basin of attraction theorems. The only [stable
+Basin of attraction theorems. The only nondegenerate [stable
 distribution](https://en.wikipedia.org/wiki/Stable_distribution) with
 finite variance is the normal distribution. The limit of normalized RVs
 must have finite variance, by Fatou’s lemma. Thus we may ask if there’s
@@ -168,9 +173,10 @@ an easy condition that implies convergence to $N(0,1)$.
 If the PGFs look like those of a sum of IID RVs, then the normalized CHF
 tends to $\phi_N$. (Need uniformity in that theorem because
 normalization hasn’t been done yet, but because of normalization, the
-property only need hold around a point.) This turns out to be an easy
-property to show. The CLT for RVs with finite moments always involves a
-normal limit, and in the discrete case we always have those moments.
+property only needs to hold around a point.) This turns out to be an easy
+property to show. In combinatorial families with finite support at each size,
+finite-n moments exist, but a normal limit still requires quasi-power/basin
+hypotheses.
 [Higher dimensional quasi-power theorem.](https://arxiv.org/pdf/1609.09599.pdf)
 
 The schemas of Singularity Analysis generally give limiting normal distributions
