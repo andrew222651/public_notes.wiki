@@ -1,7 +1,6 @@
 ## Properties of Complex Numbers
 
-$$
-{|a + ib| = \sqrt{a^{2} + b^{2}} = \sqrt{(a + ib)\overline{(a + ib)}} \geq 0,\ \ a,b\in ℝ}$$
+$$|a + ib| = \sqrt{a^{2} + b^{2}} = \sqrt{(a + ib)\overline{(a + ib)}} \geq 0,\ \ a,b\in ℝ$$
 
 $$|z + w| \leq |z| + |w|,\ \ \left| |z| - |w| \right| \leq |z - w|$$
 
@@ -9,8 +8,7 @@ $$|z - p| = \rho|z - q|,\ 0 < \rho < 1\  \Longleftrightarrow \ \left| z - q - \f
 
 ## Elementary Complex Functions
 
-$${e^{a + ib} = e^{a}\left( \cos b + i\sin b \right)
-}{= \sum_{j \geq 0}^{}\frac{(a + ib)^{j}}{j!},\ \ a,b\in ℝ}$$
+$$e^{a + ib} = e^{a}\left( \cos b + i\sin b \right) = \sum_{j \geq 0}^{}\frac{(a + ib)^{j}}{j!},\ \ a,b\in ℝ$$
 
 The [exponential
 function](http://en.wikipedia.org/wiki/Exponential_function) maps
@@ -23,7 +21,7 @@ $$\theta \in \arg(z) \Longleftrightarrow z = |z|e^{i\theta}$$
 
 $$\log z = \ln|z| + i\arg(z),\ \ e^{z} = w\  \Longleftrightarrow z \in \log w$$
 
-$$\log z = \ln|z| + i\arg z,\ \ \log\ z^{a} ≢ a\ \log\ z$$
+$$\log z = \ln|z| + i\arg z,\ \ \log(z^{a}) \not\equiv a\log z$$
 
 $$u^{w} = e^{w\log u}$$
 
@@ -43,7 +41,7 @@ $$\tan z = \frac{\sin z}{\cos z},\ \ \cot z = \frac{\cos z}{\sin z},\ \ \sec z =
 
 $$\sin(z + 2\pi) = \sin(z),\ \ \cos(z + 2\pi) = \cos(z)$$
 
-$$\cos{(x + iy) = \cos x\cosh y - i\sin x\sinh y},\ \ x,y\in ℝ$$
+$$\cos(x + iy) = \cos x\cosh y - i\sin x\sinh y,\ \ x,y\in ℝ$$
 
 $$\sin(x + iy) = \sin x\cosh y + i\cos x\sinh y,\ \ x,y\in ℝ$$
 
@@ -115,13 +113,13 @@ $\Omega = D(0, 2)$;
 then on $\Omega$, $f_n$ does not converge uniformly or to an analytic limit.
 
 Rudin p214:
-Let $`\{f_n\}`$ be a sequence of analytic functions that locally uniformly
-converges to $f$. Then $f$ is analytic and in fact $`\{f_n'\} \to f'`$.
+Let $\{f_n\}$ be a sequence of analytic functions that locally uniformly
+converges to $f$. Then $f$ is analytic and in fact $\{f_n'\} \to f'$.
 Proof: Morera's theorem.
 
 <https://math.stackexchange.com/questions/386545/showing-a-sequence-of-analytic-functions-converges-locally-uniformly>
 
-the func $z \mapsto |z|^2$ has a complex derivative at 0 but not in any 'hood
+The function $z \mapsto |z|^2$ has a complex derivative at 0 but not in any neighborhood of 0.
 
 Rudin 2 p212. Flajolet&Sedgewick p275
 Maximum modulus theorem. Suppose $f$ is analytic on $D(a, r)$.
@@ -141,19 +139,23 @@ complex series converges iff the real and the imaginary series converge.
 
 If $\sum_{}^{}{a_{n}z^{n}}$ has radius of convergence
 $`r \in ℝ_{+} \cup \left\{ \infty \right\}`$, then
+
 ```math
-{\frac{1}{r} = {\lim\ \sup}_{n \rightarrow \infty}\sqrt[n]{\left| a_{n} \right|}
-}{= \lim_{n \rightarrow \infty}{\left| \frac{a_{n + 1}}{a_{n}} \right|\ } = \lim_{n \rightarrow \infty}\sqrt[n]{\left| a_{n} \right|},}
+\frac{1}{r} = \limsup_{n \rightarrow \infty}\sqrt[n]{\left| a_{n} \right|}.
 ```
 
-if the limits exist.
+If the following limits exist, then
+
+```math
+\frac{1}{r} = \lim_{n \rightarrow \infty}{\left| \frac{a_{n + 1}}{a_{n}} \right|} = \lim_{n \rightarrow \infty}\sqrt[n]{\left| a_{n} \right|}.
+```
 
 Let $f:D\rightarrow ℂ$, $z \mapsto \sum_{}^{}{a_{n}z^{n}}$ be
 defined (converge) on an open disc centered at zero. Then $f$ is
 differentiable on $D$, with derivative $z \mapsto \sum na_{n}z^{n - 1}$.
-If $g:D\rightarrow ℂ$ is differentiable in a neighborhood of a point, then its
+If $g:D\rightarrow ℂ$ is analytic in a neighborhood of a point, then its
 Taylor series at the point has nonzero radius of convergence and is
-equal to $g$ where it converges. A power series may converge at all,
+equal to $g$ on some neighborhood of the point. A power series may converge at all,
 some, or none of the points on the boundary of the disc of convergence.
 Furthermore, even if the series converges on the boundary, it does not
 necessarily converge absolutely (convergence is guaranteed to be
@@ -167,12 +169,12 @@ This is a requirement for the use case of Darboux's method beyond singularity
 analysis (Flajolet&Sedgewick p436). Also see Flajolet&Sedgewick VI.32.
 
 Flajolet&Sedgewick IV.23:
-If a series has integer coefficients and converges in the unit disc, either it
-defines a rational function or is lacunary
+If a power series has integer coefficients and radius of convergence 1, either
+it defines a rational function or the unit circle is a natural boundary.
 
 Suppose $f$ is holomorphic around 0 and has no singularities on the disc
-$`\{z: |z| \leq 1\}`$. Then for some $\epsilon > 0$, $f$ has no singularities
-on the disc $`\{z: |z| < 1 + \epsilon\}`$.
+$\{z: |z| \leq 1\}$. Then for some $\epsilon > 0$, $f$ has no singularities
+on the disc $\{z: |z| < 1 + \epsilon\}$.
 * Proof 1: functions holomorphic at 0 are holomorphic for $|z| < R$ where $R$
   is the minimum absolute value of singularities. $R$ cannot be $1$ because
   $f$ is holomorphic for $|z| = 1$ so $R > 1$.
@@ -240,7 +242,7 @@ Say $f$ is defined and continuous on an open set $D$ that contains
 $\Omega$ and $\Gamma.$ Let $f(x + iy) = f(x,y) = p(x,y) + iq(x,y),$
 where $p$ and $q$ are real, and say
 $\frac{\partial p}{\partial x},\frac{\partial p}{\partial y},\frac{\partial q}{\partial x},$
-and $\frac{\partial p}{\partial y}$ are continuous on the
+and $\frac{\partial q}{\partial y}$ are continuous on the
 $ℝ^{2}$ version of $D$. Let
 
 $$\frac{\partial f}{\partial x} = \frac{\partial p}{\partial x} + i\frac{\partial q}{\partial x},\ \ \frac{\partial f}{\partial y} = \frac{\partial p}{\partial y} + i\frac{\partial q}{\partial y},$$
@@ -255,7 +257,7 @@ If $f$ is analytic on a simply connected domain $D$, then there exists
 $g:D\rightarrow ℂ$ such that $g' = f$ on $D$, and for any
 piecewise smooth curve $\gamma:\lbrack 0,1\rbrack \rightarrow D$,
 
-$$\int_{\gamma}^{}{f(z)dz} = g(1) - g(0).$$
+$$\int_{\gamma}^{}{f(z)dz} = g(\gamma(1)) - g(\gamma(0)).$$
 
 This implies that if $\gamma$ is a piecewise smooth curve with endpoints
 $z_{0}$ and $z$, and if
@@ -271,8 +273,8 @@ $`\left\{ z:\left| z - z_{0} \right| < R \right\}`$ lies in $D$ then
 
 $$f(z) = \sum_{k \geq 0}^{}{\left( \frac{1}{2\pi i}\int_{\gamma}^{}{\frac{f(s)}{\left( s - z_{0} \right)^{k + 1}}ds} \right)\left( z - z_{0} \right)^{k}\ }$$
 
-for all $z$ in the disc, where $\gamma$ is a positively oriented circle
-around $z_{0}$ lying inside the disc. This is another formula for the
+for all $z$ inside $\gamma$, where $\gamma$ is a positively oriented circle
+$|s-z_0|=\rho$ with $0<\rho<R$. This is another formula for the
 Taylor series.
 
 [Morera’s Theorem](http://en.wikipedia.org/wiki/Morera%27s_theorem): If
@@ -301,14 +303,14 @@ singularities](http://en.wikipedia.org/wiki/Isolated_singularity):
 
 An analytic function $f$ has a
 [zero](http://en.wikipedia.org/wiki/Zero_%28complex_analysis%29) of
-order $`m \in \{1, 2, \ldots\}`$ at $z_{0}$ iff, for $z$ in a ‘hood of
+order $m \in \{1, 2, \ldots\}$ at $z_{0}$ iff, for $z$ in a neighborhood of
 $z_{0}$, $f(z) = g(z)\left( z - z_{0} \right)^{m}$ where $g$ is analytic
-$g(z_{0}) \neq 0$.
+and $g(z_{0}) \neq 0$.
 
-An analytic function $f$ has a pole of order $`m \in \{1, 2, \ldots\}`$ at
+An analytic function $f$ has a pole of order $m \in \{1, 2, \ldots\}$ at
 $z_{0}$ if $1/f$ has a zero of order $m$ at $z_{0}$.
 
-If $f$ has a pole at $z_{0}$, but is analytic on the punctured disc
+If $f$ has an isolated singularity at $z_{0}$ and is analytic on the punctured disc
 $0 < \left| z - z_{0} \right| < r$ and $0 < s < r$ then the
 [residue](http://en.wikipedia.org/wiki/Residue_%28complex_analysis%29)
 of $f$ at $z_{0}$ is
@@ -329,11 +331,12 @@ $$Res\left( f,z_{0} \right) = \frac{g\left( z_{0} \right)}{h'\left( z_{0} \right
 
 Rudin 2 p225. Flajolet&Sedgewick p270.
 Locating zeros: Argument principle and Rouché's theorem.
-The number of zeros (counting multiplicities) of $f$ in an analytic domain
-bounded by $C$ is $\frac{1}{2\pi i} \int_C \frac{f'(z)}{f(z)}dz$, which is the
-same as the winding number of $f \circ C$.
+If $f$ is analytic inside and on a positively oriented simple closed contour
+$C$ and has no zeros on $C$, then the number of zeros of $f$ inside $C$,
+counting multiplicities, is $\frac{1}{2\pi i} \int_C \frac{f'(z)}{f(z)}dz$,
+which is the same as the winding number of $f \circ C$.
 Proof: straightforward computation.
-For analytic functions $f$ and $g$, if $|f(z) - g(z)| < |f(z)|$ on $C$ then
+If $f$ and $g$ are analytic inside and on $C$, and if $|f(z) - g(z)| < |f(z)|$ on $C$, then
 they have equal numbers of zeros inside $C$.
 Cor: Fundamental thm of algebra with $f(z)=p_n z^n$, $g(z) = p(z) - f(z)$.
 
@@ -346,16 +349,16 @@ continuity.
 But around $0$ we have $f(z) = z^k g(z)$ where $g(0) \neq 0$.
 By continuity there is a neighborhood of $0$ where $g(z) \neq 0$, so $0$ cannot
 be a limit point of zeros.
-Cor: meromorphic functions have isolated poles, so the set of poles in a finite
-domain is finite.
+Cor: meromorphic functions have isolated poles, so the set of poles in any
+compact subset of the domain is finite.
 
 Rudin p304: If $A \subseteq \mathbb{C}$ has no limit point, there is an entire
 function which interpolates any given values on $A$.
 
 Singular inversion: Flajolet&Sedgewick p277.
-If $f$ is analytic at $z_0$ but $f'(z_0) = 0$ (and $f''(z_0) \neq 0$),
-there are two local inverses of $f$ around $z_0$ and they both have a branch
-cut at $f(z_0)$.
+If $f$ is analytic at $z_0$ but $f'(z_0) = 0$ and $f''(z_0) \neq 0$,
+then near $w_0=f(z_0)$ the inverse has two local branches away from a branch
+cut ending at $w_0$.
 Proof: See Flajolet&Sedgewick. number of solutions given by zero counting. Any
 solution at a point can be continued in at most one way on the (simply
 connected) slit disc.
@@ -366,7 +369,7 @@ are two inverses around that point, meaning more than two nearby.
 ## Laurent Series
 
 Let $f$ be analytic on the [annular
-region](en.wikipedia.org/wiki/Annulus_(mathematics)#Complex_structure)
+region](https://en.wikipedia.org/wiki/Annulus_(mathematics)#Complex_structure)
 $0 \leq r < \left| z - z_{0} \right| < R$. Then on this region, $f$ has
 a [Laurent series](http://en.wikipedia.org/wiki/Laurent_series)
 expansion
@@ -395,7 +398,7 @@ finite set of isolated singularities at points $z_{1},\ldots,z_{N}$ of
 $D$. Let $\gamma$ be a piecewise smooth positively oriented simple
 closed curve in $D$ that doesn’t pass through any of the $z$’s. Then
 
-$$\int_{\gamma}^{}{f(z)dz} = 2\pi i\sum_{z_{k}\ inside\ \gamma}^{}{Res\left( f;z_{k} \right)}.$$
+$$\int_{\gamma}^{}{f(z)dz} = 2\pi i\sum_{z_{k}\text{ inside }\gamma}^{}{Res\left( f;z_{k} \right)}.$$
 
 ## Real Integrals
 
@@ -415,11 +418,11 @@ $$\left| \int_{\gamma_{1}}^{}{\frac{P(z)}{Q(z)}dz} \right| \rightarrow 0\ \ as\ 
 
 If $r(x)$ is a rational function and maps reals to reals, we can use
 
-$$\int_{- \infty}^{\infty}{r(x)\cos(x)dx} = Re\left( \int_{- \infty}^{\infty}{r(x)e^{ix}dx} \right)$$
+$$\int_{- \infty}^{\infty}{r(x)\cos(x)dx} = {Re}\left( \int_{- \infty}^{\infty}{r(x)e^{ix}dx} \right)$$
 
 and apply the previous method. Jordan’s Lemma can be helpful:
 
-$$\left| \int_{\binom{|z| = R}{Im\ z \geq 0}}^{}{e^{iz}dz} \right| < \pi.$$
+$$\left| \int_{\substack{|z| = R\\ Im\ z \geq 0}}^{}{e^{iz}dz} \right| < \pi.$$
 
 For integrals of trigonometric functions on $\lbrack 0,2\pi\rbrack$, we
 can rewrite the integrand in terms of exponentials and use the reverse
@@ -439,12 +442,12 @@ residue theorem gives the real integral.
 A [linear fractional
 transformation](http://mathworld.wolfram.com/LinearFractionalTransformation.html)
 is a function
-$`f:ℂ \smallsetminus\left\{ - \frac{d}{c} \right\}\rightarrow ℂ`$
+$f:\{z\in ℂ:cz+d\neq 0\}\rightarrow ℂ$
 in the form
 
 $$f(z) = \frac{az + b}{cz + d},$$
 
-where $ad - bc \neq 0,$ so $f'(z) \neq 0$ for all $z$. The function
+where $ad - bc \neq 0,$ so $f'(z) \neq 0$ for all $z$ in the domain. The function
 $f$ is injective and $f^{- 1}\left( f(z) \right) = z$ for all $z$ in the
 domain of $f$ where
 
@@ -462,10 +465,10 @@ Let $z_{0}$ be a point in a domain $D$. Let
 $\gamma_{1}:\lbrack 0,1\rbrack \rightarrow D$ and
 $\gamma_{2}:\lbrack 0,1\rbrack \rightarrow D$ be smooth curves such that
 $\gamma_{1}\left( t_{0} \right) = \gamma_{2}\left( s_{0} \right) = z_{0}$
-for some $t_{0},s_{0} \in (0,1)$. The $f:D\rightarrow ℂ$ is
+for some $t_{0},s_{0} \in (0,1)$. Then $f:D\rightarrow ℂ$ is
 [conformal](http://en.wikipedia.org/wiki/Conformal_map) at $z_{0}$ iff
 
-$$\arg{\gamma_{1}'\left( t_{0} \right)} - \arg{\gamma_{2}'\left( t_{0} \right)} = \arg{\left( f \circ \gamma_{1} \right)'\left( t_{0} \right)} - \arg{\left( f \circ \gamma_{2} \right)'\left( t_{0} \right)}.$$
+$$\arg{\gamma_{1}'\left( t_{0} \right)} - \arg{\gamma_{2}'\left( s_{0} \right)} = \arg{\left( f \circ \gamma_{1} \right)'\left( t_{0} \right)} - \arg{\left( f \circ \gamma_{2} \right)'\left( s_{0} \right)}.$$
 
 A function $f$ is conformal on $D$ iff it is analytic on $D$ and
 $0 \notin f'(D)$.
