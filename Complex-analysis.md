@@ -35,9 +35,9 @@ Fixing a branch of $\arg$ can be used to fix a branch of $\log$. For
 example, restrict $Arg$ to values in $\lbrack - \pi,\pi)$. The function
 $Arg$ is then continuous on the plane slit along $( - \infty,0\rbrack$.
 
-$${sin'}z = \cos z = \frac{1}{2}\left( e^{iz} + e^{- iz} \right) = \sum_{i = 0}^{\infty}{( - 1)^{i}\frac{x^{2i}}{(2i)!}}$$
+$${sin'}z = \cos z = \frac{1}{2}\left( e^{iz} + e^{- iz} \right) = \sum_{i = 0}^{\infty}{( - 1)^{i}\frac{z^{2i}}{(2i)!}}$$
 
-$$- {cos'}z = \sin z = \frac{1}{2i}\left( e^{iz} - e^{- iz} \right) = \sum_{i = 0}^{\infty}{( - 1)^{i}\frac{x^{2i + 1}}{(2i + 1)!}}$$
+$$- {cos'}z = \sin z = \frac{1}{2i}\left( e^{iz} - e^{- iz} \right) = \sum_{i = 0}^{\infty}{( - 1)^{i}\frac{z^{2i + 1}}{(2i + 1)!}}$$
 
 $$\tan z = \frac{\sin z}{\cos z},\ \ \cot z = \frac{\cos z}{\sin z},\ \ \sec z = \frac{1}{\cos z},\ \ \csc z = \frac{1}{\sin z}$$
 
@@ -53,11 +53,12 @@ The $\sin$ function maps the strip
 $0 \leq x \leq \frac{\pi}{2},0 \leq y$ to the whole closed first
 quadrant bijectively, and similarly for the other quadrants (the strip
 $- \frac{\pi}{2} \leq x \leq 0,\ 0 \leq y$ maps to the second quadrant,
-etc.). We also see that $\sin$ maps
+etc.).
+We also see that $\sin$ maps
 $\left\lbrack - \frac{\pi}{2},\frac{\pi}{2} \right\rbrack \cup i\left\lbrack - \frac{\pi}{2},\frac{\pi}{2} \right\rbrack$
 to itself bijectively. Thus we can define the inverse of $\sin$ to have
 image $`\left\{ x + iy: - \frac{\pi}{2} < x < \frac{\pi}{2} \right\}`$ on
-the domain of the plain slit along $( - \infty, - 1\rbrack$ and
+the domain of the plane slit along $( - \infty, - 1\rbrack$ and
 $\lbrack 1,\infty)$. If $\sin z$ lies in one of the slits, then so does
 $\sin\overline{z}.$ So for example on $\lbrack 1,\infty)$ we can give
 values in $`\left\{ \frac{\pi}{2} + iy:y \leq 0 \right\}`$, and along the
@@ -110,7 +111,7 @@ derivative $z \mapsto az^{a - 1}$.
 [Liouville’s
 Theorem](http://en.wikipedia.org/wiki/Liouville%27s_theorem_%28complex_analysis%29):
 If $f$ is an entire function and there exists $M \geq 0$ such that
-$f(z) \leq M$ for all $z$, then $f$ is constant.
+$|f(z)| \leq M$ for all $z$, then $f$ is constant.
 
 Analytic inversion. Rudin 2 p214-217:
 Analytic functions $f$ locally have analytic inverses $f^{-1}$ around points
@@ -165,7 +166,7 @@ if the limits exist.
 Let $f:D\rightarrow ℂ$, $z \mapsto \sum_{}^{}{a_{n}z^{n}}$ be
 defined (converge) on an open disc centered at zero. Then $f$ is
 differentiable on $D$, with derivative $z \mapsto \sum na_{n}z^{n - 1}$.
-If $g:D\rightarrow ℂ$ is differentiable at a point, then its
+If $g:D\rightarrow ℂ$ is differentiable in a neighborhood of a point, then its
 Taylor series at the point has nonzero radius of convergence and is
 equal to $g$ where it converges. A power series may converge at all,
 some, or none of the points on the boundary of the disc of convergence.
@@ -234,7 +235,7 @@ contour.
 
 We have
 
-$$\int_{\gamma_{1} + \gamma_{2}}^{}u = \int_{\gamma_{1}}^{}u + \int_{\gamma_{2}}^{}u,\ \ \int_{\gamma}^{}{au + bv} = a\int_{\gamma}^{}u + b\int_{\gamma}^{}v,\ \ \int_{- \gamma}^{}u = - \int_{\gamma}^{}u,\ \ \left| \int_{\gamma}^{}u \right| \leq \int_{\gamma}^{}|u|.$$
+$$\int_{\gamma_{1} + \gamma_{2}}^{}u = \int_{\gamma_{1}}^{}u + \int_{\gamma_{2}}^{}u,\ \ \int_{\gamma}^{}{au + bv} = a\int_{\gamma}^{}u + b\int_{\gamma}^{}v,\ \ \int_{- \gamma}^{}u = - \int_{\gamma}^{}u,\ \ \left| \int_{\gamma}^{}u \right| \leq \int_{\gamma}^{} |u(z)||dz|.$$
 
 The length of a smooth curve $\gamma$ is
 $\int_{0}^{1}{\left| \gamma'(t) \right|dt}$.
@@ -329,11 +330,11 @@ of $f$ at $z_{0}$ is
 
 $$Res\left( f;z_{0} \right) = \frac{1}{2\pi i}\int_{\left| \zeta - z_{0} \right| = s}^{}{f(\zeta)d\zeta}.$$
 
-If $z_{0}$ is a pole of order $n$, then then
+If $z_{0}$ is a pole of order $n$, then
 
 $$Res\left( f;z_{0} \right) = \frac{1}{(n - 1)!}\lim_{z \rightarrow z_{0}}{\frac{d^{n - 1}}{dz^{n - 1}}\left( \left( z - z_{0} \right)^{n}\ f(z) \right)}.$$
 
-If $f(z) = g(z)/h(z)$, where $g$ and $h$ are holomorphic in a punctured
+If $f(z) = g(z)/h(z)$, where $g$ and $h$ are holomorphic in a
 neighbourhood of $z_{0}$ and
 $h\left( z_{0} \right) = 0,h'(z_{0}) \neq 0$, then
 
