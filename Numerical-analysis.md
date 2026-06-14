@@ -55,7 +55,7 @@ bounds for $e$ are fixed. Let
 $`\mathbb{F}(b,t,L,U) = \left\{ 0 \right\} \cup \left\{ \pm \xi b^{e - t} \middle| L \leq e \leq U,b^{t - 1} \leq \xi \leq b^{t} - 1 \right\}`$.
 Looking at positive elements,
 
-$${\min{\mathbb{F}(b,t,L,U) = b^{l - 1}},
+$${\min{\mathbb{F}(b,t,L,U) = b^{L - 1}},
 }{\max{\mathbb{F}(b,t,L,U)} = \left( 1 - b^{- t} \right)b^{U}.}$$
 
 Define $fl:ℝ_{+}\rightarrow \mathbb{F}(b,t,L,U)$
@@ -66,7 +66,7 @@ b^{e}\left( 0.a_{1}\ldots a_{t} \right)_{b} + b^{e}(0.0\ldots 01)_{b},\ \ if\fra
 \end{array} \right.
 ```
 
-If $`b^{l - 1} \leq b^{e}\left( 0.a_{1}a_{2}\ldots \right)_{b} \leq \left( 1 - b^{- t} \right)b^{U}`$
+If $`b^{L - 1} \leq b^{e}\left( 0.a_{1}a_{2}\ldots \right)_{b} \leq \left( 1 - b^{- t} \right)b^{U}`$
 and infinitely many $a_{n}$ are not $b - 1$. Thus $fl$ maps numbers to
 their closest approximation in $\mathbb{F}$, rounding up. Note that $fl$
 preserves nonstrict order. We have
