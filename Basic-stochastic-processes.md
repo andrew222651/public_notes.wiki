@@ -44,7 +44,7 @@ Markov chain (see "Lumpability and commutativity of Markov processes" by Tian
 ### Classification of states
 
 A state $`j`$ is *accessible* from state $`i`$ iff $`P_{i,j}^n>0`$ for
-some $`n\geq 0`$. Iff $`i`$ and $`j`$ are two states that are accessible
+some $`n\geq 0`$. If $`i`$ and $`j`$ are two states that are accessible
 to each other, they are said to *communicate*, and we write
 $`i\leftrightarrow j`$. The equivalence classes under the communication
 relation are called *classes*. An *irreducible* Markov chain is a Markov
@@ -92,8 +92,8 @@ $`P_{i,j}^k>0, P_{j,i}^m>0`$ so
 \sum _{n\geq 1}P_{j,j}^n\geq \sum _{n\geq 1}P_{j,j}^{m+n+k}\geq P_{j,i}^mP_{i,j}^k\sum _{n\geq 1}P_{i,i}^n=\infty.
 ```
 
-Let $`T_j`$ be the first time that the chain is in state $`j`$. Let
-$`M_j`$ be the total number of visits to state $`j`$. We have
+Let $`T_j`$ be the first time after time 0 that the chain is in state $`j`$. Let
+$`M_j`$ be the total number of visits to state $`j`$ after time 0. We have
 
 ``` math
 
@@ -101,12 +101,12 @@ E\left[M_j|X_0=i\right]=\sum _{n=1}^{\infty }P_{i,j}^n,
 ```
 ``` math
 
-P\left(M_j\geq l|X_0=i\right)=f_{i,j}\left(f_{j,j}\right){}^{l-1},
+P\left(M_j\geq l|X_0=i\right)=f_{i,j}\left(f_{j,j}\right){}^{l-1},\quad l\geq 1,
 ```
 ``` math
 
 E\left[M_j|X_0=i\right]=\sum
-_{l=1}^{\infty }P\left[M_j\geq l|X_0=i\right]=\frac{f_{i,j}}{1-f_{j,j}}.
+_{l=1}^{\infty }P\left[M_j\geq l|X_0=i\right]=\frac{f_{i,j}}{1-f_{j,j}}\quad \text{when } f_{j,j}<1.
 ```
 
 ### Limiting probabilities
@@ -132,7 +132,7 @@ return to a state
 Let $`𝑷_T`$ be the transition matrix restricted to the transient
 states, let $`s_{i,j}`$ be the expected number of time periods that the
 chain is in $`j`$, given that it starts in state $`i`$, and let
-$`𝑺=\left\{s_{i,j}\right\}`$. Then
+$`𝑺=\left[s_{i,j}\right]`$. Then
 
 ``` math
 𝑺=𝑰+𝑷_T𝑺,
@@ -145,7 +145,7 @@ by conditioning on the next state the chain visits.
 A branching process models the size of a population at discrete
 generation-steps. During each generation, each individual has $`i`$
 children with probability $`P_i`$ then dies. A branching process is a
-markov chain.
+Markov chain.
 
 Let $`\mu =\sum _{j=0}^{\infty }j P_j`$ be the expected number of
 offspring of an individual, and let
@@ -182,9 +182,9 @@ Assume $`X_0=1`$. Then
 Since $`\mu ^n\to 0`$ if $`\mu <1`$, it follows that
 $`P\left(X_n\geq 1\right)\to 0`$, so $`P\left(X_n=0\right)\to 1`$.
 
-It turns out that $`\pi _0=1`$ even when $`\mu =1`$. It also turns out
-that if $`\mu >1`$, $`P\left(X_{\infty }=0\right)`$ is the smallest
-positive number $`\pi _0`$ satisfying
+If $`\mu =1`$ and $`P_1<1`$, then the extinction probability is also $`\pi _0=1`$. It also turns out
+that if $`\mu >1`$, the extinction probability is the smallest
+number $`\pi _0\in [0,1]`$ satisfying
 
 ``` math
 
@@ -198,18 +198,18 @@ positive number $`\pi _0`$ satisfying
 
 The exponential distribution with parameter $`\lambda`$ has probability
 density function given by
-$`f(x)=[x\geq 0]\lambda  e^{-\text{$\lambda $x}}`$. It has mean
-$`\frac{1}{\lambda },`$ variance $`\frac{1}{\lambda ^2}`$, and MGF
-$`m(t)=E\left[e^{t X}\right]=\frac{\lambda }{\lambda -t}`$.
+$`f(x)=[x\geq 0]\lambda e^{-\lambda x}`$. It has mean
+$`\frac{1}{\lambda }`$, variance $`\frac{1}{\lambda ^2}`$, and MGF
+$`m(t)=E\left[e^{t X}\right]=\frac{\lambda }{\lambda -t}`$ for $`t<\lambda`$.
 
 The exponential distribution is memoryless. This means if
-$`X\sim \exp`$,
+$`X\sim \exp(\lambda)`$,
 
 ``` math
 P(X>s+t|X>t)=P(X>s) \text{ for all } s,t\geq 0.
 ```
 
-The only continuous memoryless distribution is the exponential
+The only nonnegative continuous memoryless distribution is the exponential
 distribution ($`g(m/n)=g(1)^{m/n}`$).
 
 The failure rate function ($`\frac{f}{1-F}`$) of a random variable
@@ -252,7 +252,7 @@ that occur in the interval $`(s,t]`$.
 
 A counting process possesses *independent increments* iff the numbers of
 events that occur in disjoint time intervals are independent. A counting
-process posesses *stationary increments* iff the distribution of the
+process possesses *stationary increments* iff the distribution of the
 number of events that occur in any interval of time depends only on the
 length of the interval.
 
@@ -275,7 +275,7 @@ $`\left\{N(t),t\in ℝ_{\geq 0}\right\}`$ satisfying
 Let $`T_1`$ be the time of the first event, and for $`n>1`$, let $`T_n`$
 denote the elapsed time between the $`(n-1)`$th and the $`n`$th event.
 
-$`P\left(T_1>t\right)=P(N(t)=0)=e^{-\text{$\lambda $t}}`$
+$`P\left(T_1>t\right)=P(N(t)=0)=e^{-\lambda t}`$
 
 The RVs $`T_n`$ are iid exponential with mean $`1/\lambda`$.
 
@@ -285,10 +285,11 @@ $`N(t)\geq n\Leftrightarrow S_n\leq t`$.
 If a Poisson process $`N(t)`$ has rate $`\lambda`$ and each event has
 probability $`p`$ of being a type 1 event and probability $`1-p`$ of
 being a type 2 event, let $`N_1(t)`$ and $`N_2(t)`$ be the number of
-type 1 and type 2 events occuring by time $`t`$. Then $`N_1(t)`$ and
-$`N_2(t)`$ are Poisson processes with rate $`\text{$\lambda $p}`$ and
-$`\lambda (1-p)`$.
+type 1 and type 2 events occurring by time $`t`$. Then $`N_1(t)`$ and
+$`N_2(t)`$ are Poisson processes with rates $`\lambda p`$ and
+$`\lambda (1-p)`$, respectively.
 
-If $`N_1(t)`$ and $`N_2(t)`$ are two independent processes, then
-$`N(t)=N_1(t)+N_2(t)`$ is also a Poisson process.
+If $`N_1(t)`$ and $`N_2(t)`$ are independent Poisson processes with rates
+$`\lambda_1`$ and $`\lambda_2`$, then $`N(t)=N_1(t)+N_2(t)`$ is also a
+Poisson process with rate $`\lambda_1+\lambda_2`$.
 
