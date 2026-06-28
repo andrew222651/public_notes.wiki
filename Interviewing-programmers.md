@@ -59,7 +59,7 @@ measuring intelligence without tests:
   them and you can rapidly surface whether they're smart or not. You know, what
   was your master's thesis? What did you do? how did it exactly work? Well, how
   did you deal with error conditions? how many processes did you have? Why
-  didn't you use threads? I only ask them technical deep technical quest
+  didn't you use threads? I only ask them deep technical
   questions." -Stonebraker
 
 
