@@ -2,7 +2,7 @@ All logarithms are base 2. Fix an optimal prefix-free universal machine $U$. Let
 
 Let $\mathbf m(x)$ be the Solomonoff-Levin universal a priori semimeasure. By the coding theorem, $\mathbf m(x)=\Theta(2^{-K(x)})$. Thus one may replace $2^{-K(x)}$ by $\mathbf m(x)$ in the estimates below at the cost of changing constants.
 
-For length-$n$ statements, define $Z_n=\sum_{|x|=n}2^{-K(x)}$ and
+For length-n statements, define $Z_n=\sum_{|x|=n}2^{-K(x)}$ and
 
 $$\mu_n(x)=\frac{2^{-K(x)}}{Z_n},\qquad |x|=n.$$
 
@@ -32,7 +32,7 @@ Let $s(x)\ge 0$ be a total computable score, such as running time, space usage, 
 
 $$\mathbb E_{x\sim\mu_n}[s(x)]=\Theta(S(n)).$$
 
-The upper bound is immediate. For the lower bound, let $x_n$ be the lexicographically first length-$n$ string attaining $S(n)$. Since $s$ is computable, $x_n$ is computable from $n$, so $K(x_n)\le K(n)+O_s(1)$. Hence $\mu_n(x_n)=\Omega_s(1)$, and therefore $\mathbb E_{\mu_n}[s(x)]=\Omega_s(S(n))$.
+The upper bound is immediate. For the lower bound, let $x_n$ be the lexicographically first length-n string attaining $S(n)$. Since $s$ is computable, $x_n$ is computable from $n$, so $K(x_n)\le K(n)+O_s(1)$. Hence $\mu_n(x_n)=\Omega_s(1)$, and therefore $\mathbb E_{\mu_n}[s(x)]=\Omega_s(S(n))$.
 
 Equivalently, in unnormalized form,
 
@@ -62,7 +62,7 @@ Since $K(n)\le \log n+2\log\log n+O(1)$, every total computable approximator sat
 \rho_A(n)=\Omega_A\!\left(\sqrt{\frac{n}{\log n}}\right).
 ```
 
-Proof. Choose $y\in\{0,1\}^n$ with $K(y)\ge n$. Then $A(y)\ge n/\rho_A(n)$. Let $x$ be the lexicographically first length-$n$ string maximizing $A(x)$. Since $A$ is computable, $K(x)\le K(n)+O_A(1)$. Also $A(x)\ge A(y)$, while $A(x)\le \rho_A(n)K(x)$. Hence
+Proof. Choose $y\in\{0,1\}^n$ with $K(y)\ge n$. Then $A(y)\ge n/\rho_A(n)$. Let $x$ be the lexicographically first length-n string maximizing $A(x)$. Since $A$ is computable, $K(x)\le K(n)+O_A(1)$. Also $A(x)\ge A(y)$, while $A(x)\le \rho_A(n)K(x)$. Hence
 
 $$\frac{n}{\rho_A(n)}\le A(x)\le \rho_A(n)(K(n)+O_A(1)),$$
 
@@ -140,13 +140,13 @@ Returning $n$ remains a $1+O(\log n/n)$ uniform-average approximation to $K^t(x)
 
 ## Heuristic decision algorithms under the universal distribution
 
-Let $L\subseteq\{0,1\}^\ast$ be decidable, and let $A(x;n)$ be a deterministic heuristic algorithm. Define the length-$n$ error set by
+Let $L\subseteq\{0,1\}^\ast$ be decidable, and let $A(x;n)$ be a deterministic heuristic algorithm. Define the length-n error set by
 
 $$\textrm{Err}_n(A,L)=\{x\in\{0,1\}^n:A(x;n)\ne L(x)\}.$$
 
 The normalized universal error probability is $\varepsilon_A(n)=\mu_n(\textrm{Err}_n(A,L))$.
 
-If $\textrm{Err}_n(A,L)\ne\varnothing$, then $\varepsilon_A(n)\ge c_{A,L,U}>0$. Indeed, let $x_n$ be the lexicographically first error at length $n$. Since $L$ is decidable and $A$ is fixed, $x_n$ is computable from $n$. Hence $K(x_n)\le K(n)+O_{A,L}(1)$, so
+If $`\textrm{Err}_n(A,L) \ne \varnothing`$, then $\varepsilon_A(n) \ge c_{A,L,U} > 0$. Indeed, let $x_n$ be the lexicographically first error at length $n$. Since $L$ is decidable and $A$ is fixed, $x_n$ is computable from $n$. Hence $K(x_n)\le K(n)+O_{A,L}(1)$, so
 
 $$\mu_n(x_n)=\frac{2^{-K(x_n)}}{Z_n}=\Omega_{A,L,U}(1).$$
 
