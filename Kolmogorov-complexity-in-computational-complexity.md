@@ -16,7 +16,9 @@ Also, $Z_n=\Theta(2^{-K(n)})$. The lower bound again follows from $0^n$. For the
 
 There is constant $\mu_n$-mass on very simple strings. For example, $\mu_n(0^n)=\Omega(1)$. There is also constant mass on nearly incompressible strings: for some constant $c>0$,
 
-$$\mu_n\{x:K(x)\ge n+K(n)-c\}=\Omega(1).$$
+```math
+\mu_n\{x:K(x)\ge n+K(n)-c\}=\Omega(1).
+```
 
 Consequently, $K(x)$ is usually linear in $n$ under $\mu_n$, but its normalized average is bounded away from 1. More precisely, there are constants $0<c<C<1$ such that
 
@@ -40,7 +42,7 @@ $$\sum_{|x|=n}2^{-K(x)}s(x)=\Theta(2^{-K(n)}S(n)).$$
 
 This is the length-conditioned form of the Li-Vitányi principle that average time and space under the universal distribution have the same order as worst-case time and space.
 
-The computability hypothesis is essential. The theorem applies to approximation ratios for computable target functions, and to resource-bounded Kolmogorov complexity $K^t$ when $t$ is computable. It does not directly apply to the score $x\mapsto \max\{A(x)/K(x),K(x)/A(x)\}$, because $K(x)$ is not computable.
+The computability hypothesis is essential. The theorem applies to approximation ratios for computable target functions, and to resource-bounded Kolmogorov complexity $K^t$ when $t$ is computable. It does not directly apply to the score $`x\mapsto \max\{A(x)/K(x),K(x)/A(x)\}`$, because $K(x)$ is not computable.
 
 ## Worst-case multiplicative approximation of $K(x)$
 
@@ -62,7 +64,7 @@ Since $K(n)\le \log n+2\log\log n+O(1)$, every total computable approximator sat
 \rho_A(n)=\Omega_A\!\left(\sqrt{\frac{n}{\log n}}\right).
 ```
 
-Proof. Choose $y\in\{0,1\}^n$ with $K(y)\ge n$. Then $A(y)\ge n/\rho_A(n)$. Let $x$ be the lexicographically first length-n string maximizing $A(x)$. Since $A$ is computable, $K(x)\le K(n)+O_A(1)$. Also $A(x)\ge A(y)$, while $A(x)\le \rho_A(n)K(x)$. Hence
+Proof. Choose $`y\in\{0,1\}^n`$ with $K(y)\ge n$. Then $A(y)\ge n/\rho_A(n)$. Let $x$ be the lexicographically first length-n string maximizing $A(x)$. Since $A$ is computable, $K(x)\le K(n)+O_A(1)$. Also $A(x)\ge A(y)$, while $A(x)\le \rho_A(n)K(x)$. Hence
 
 $$\frac{n}{\rho_A(n)}\le A(x)\le \rho_A(n)(K(n)+O_A(1)),$$
 
@@ -84,7 +86,7 @@ for infinitely many $n$.
 
 ## Uniform-average approximation of $K(x)$
 
-Let $X_n$ be uniform on $\{0,1\}^n$. Approximating $K(x)$ by $|x|$ gives
+Let $X_n$ be uniform on $`\{0,1\}^n`$. Approximating $K(x)$ by $|x|$ gives
 
 ```math
 \mathbb E_{X_n}\left[\max\left\{\frac{K(X_n)}{n},\frac{n}{K(X_n)}\right\}\right]=1+O\!\left(\frac{K(n)}{n}\right)=1+O\!\left(\frac{\log n}{n}\right).
@@ -118,7 +120,9 @@ Thus $g(n)=n$ is excellent under the uniform distribution but poor under the len
 
 Let $t$ be a computable time bound, large enough to permit direct printing of an $n$-bit string. Define
 
-$$K^t(x)=\min\{|p|:U(p)=x\text{ within }t(|x|)\text{ steps}\}.$$
+```math
+K^t(x)=\min\{|p|:U(p)=x\text{ within }t(|x|)\text{ steps}\}.
+```
 
 Then $K(x)\le K^t(x)$. Also, $K^t(x)\le n+O(\log n)$ for every $|x|=n$, by a direct-print program.
 
@@ -140,9 +144,11 @@ Returning $n$ remains a $1+O(\log n/n)$ uniform-average approximation to $K^t(x)
 
 ## Heuristic decision algorithms under the universal distribution
 
-Let $L\subseteq\{0,1\}^\ast$ be decidable, and let $A(x;n)$ be a deterministic heuristic algorithm. Define the length-n error set by
+Let $`L\subseteq\{0,1\}^\ast`$ be decidable, and let $A(x;n)$ be a deterministic heuristic algorithm. Define the length-n error set by
 
-$$\textrm{Err}_n(A,L)=\{x\in\{0,1\}^n:A(x;n)\ne L(x)\}.$$
+```math
+\textrm{Err}_n(A,L)=\{x\in\{0,1\}^n:A(x;n)\ne L(x)\}.
+```
 
 The normalized universal error probability is $\varepsilon_A(n)=\mu_n(\textrm{Err}_n(A,L))$.
 
