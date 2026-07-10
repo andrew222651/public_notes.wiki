@@ -1,7 +1,13 @@
 distributed systems are not just concurrent but have potential for partial
 failure and don't have access to the same clock.
 
-proofs of correctness of distributed algorithms
+TLA book <https://lamport.azurewebsites.net/tla/science.pdf>:
+  * precedence: $\square F \vee G = (\square F) \vee G$
+  * weak fairness means roughly that a process cannot forever be able to do a state
+      transition but not do any
+
+proofs of correctness of distributed algorithms:
+* see material on proving safety and liveness in TLA book
 * Raft: thesis ch 8
 * paxos: <abbr title="Ghosh - Distributed systems: an algorithmic approach (2006)" data-bibtex="@book{ghosh2006distributed,
     author = &quot;Ghosh, Sukumar&quot;,
@@ -10,7 +16,6 @@ proofs of correctness of distributed algorithms
     publisher = &quot;Chapman and Hall/CRC&quot;
 }
 ">[G06, §13.4.1]</abbr>
-* see also TLA book
 
 TCP is reliable under temporary link failures, see
 <abbr title="Lynch - Distributed algorithms (1996)" data-bibtex="@book{lynch1996distributed,
@@ -64,10 +69,6 @@ formal specifications
 * TLA+
   * Raft specified
   * Paxos specified and proof checked
-  * TLA book https://lamport.azurewebsites.net/tla/science.pdf
-    * precedence: $\square F \vee G = (\square F) \vee G$
-    * weak fairness means roughly that a process cannot forever be able to do a state
-      transition but not do any
   * TLA+ book https://lamport.azurewebsites.net/tla/book-21-07-04.pdf
   * in TLA+ you're verifying a specification against its specification
   * cheatsheet: https://mbt.informal.systems/docs/tla_basics_tutorials/tla+cheatsheet.html
