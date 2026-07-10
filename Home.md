@@ -1,7 +1,5 @@
 Feed: <https://github.com/andrew222651/public_notes/wiki.atom>
 
-To add a **comment** on anything just put it in brackets if it's short or make it its own paragraph otherwise, and include your GitHub username.
-
 Disclaimer: Views expressed here by me are my own and in fact may no longer reflect my current thoughts.
 
 License: public domain
