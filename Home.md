@@ -2,7 +2,7 @@ Feed: <https://github.com/andrew222651/public_notes/wiki.atom>
 
 Disclaimer: Views expressed here by me are my own and in fact may no longer reflect my current thoughts.
 
-License: public domain
+This work is dedicated to the public domain under CC0 1.0. To view a copy of this dedication, visit <https://creativecommons.org/publicdomain/zero/1.0/>.
 
 Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_Page), [C2](http://wiki.c2.com/), [Xiangfeng Zhu](https://xzhu0027.gitbook.io/blog/)
 
