@@ -11,11 +11,6 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 ## Formal science (precise abstract reasoning)
 
-### Problem solving
-
-[Problem solving strategy in math and beyond](Problem-solving-strategy-in-math-and-beyond)
-
-
 ### Mathematics
 
 [Multivariate calculus](Multivariate-calculus)
@@ -85,11 +80,12 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 ## Other
 
-[Comparing cities by climate](Comparing-cities-by-climate)
-
 [Project ideas](Project-ideas)
 
 Recipes:
 * [Paleo meal-replacement shake recipes](Paleo-meal-replacement-shake-recipes)
 * [Paleo cereal recipe](Paleo-cereal-recipe)
 * [Italian sandwich bowl](Italian-sandwich-bowl)
+
+[Problem solving strategy in math and beyond](Problem-solving-strategy-in-math-and-beyond)
+
