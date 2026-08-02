@@ -1,6 +1,6 @@
 Predictably, Robin Hanson [suggests](https://www.overcomingbias.com/2022/05/new-hire-prediction-markets.html)
 using prediction markets to evaluate candidates.
-Variants to create a separating equilibrium include candidates paying an application fee, or offering free trials
+Variants to create a separating equilibrium include candidates paying an application fee (illegal), or offering free trials
 or money-back guarantees.
 Naturally there may be good reasons why such mechanisms aren't currently common.
 
