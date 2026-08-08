@@ -51,17 +51,29 @@ P(X=0 \,|\, \text{we only compute } \tilde{f})
 (The approximate equality holds if, say, we assume the location of the atom is
 a priori uniformly distributed on a large integer interval.)
 
-Note that this is not completely new. E.g. when [inferring how likely it is
-that software is bug-free based on a finite set of
-tests](https://www.nist.gov/publications/software-testing-statistical-methods-preliminary-success-estimates-approaches-based-0),
-we are putting probability distributions on mathematically determined
-statements, assuming the software is deterministic.
+The concept appears in "Bayesian inverse problems":
+In a Bayesian inverse problem, we observe data $y$ produced by some unknown quantity $\theta$ through a known mathematical model plus noise, for example $y = G(\theta)+\eta$; the
+  task is to infer $\theta$ from $y$ using Bayes's rule. Often $G(\theta)$ means "what the
+  observations would look like if $\theta$ had this value," but computing it exactly can be
+  too slow, so the literature (eg Kaipio & Somersalo, "Statistical inverse problems: Discretization, model reduction and
+  inverse crimes" (2007)) replaces it with a cheaper approximation $\tilde G(\theta)$ and
+  treats the error $G(\theta)-\tilde G(\theta)$ as another uncertain quantity. If this error
+  is modeled as Gaussian with mean $m_\epsilon$ and covariance $\Gamma_\epsilon$, and the
+  measurement noise has covariance $\Gamma_\eta$, then the likelihood can be approximated by
+  $y \mid \theta \sim N(\tilde G(\theta)+m_\epsilon,\Gamma_\eta+\Gamma_\epsilon)$, so the
+  posterior accounts for both noisy observations and uncertainty from the computation.
 
 Inference is approximated for computational reasons in many places such as
 linearization as mentioned already, clustering by compression using a zip
 algorithm (instead of computing Kolmogorov complexity), PASS-GLM, MCMC
 sampling, numerical methods, approximation algorithms, probabilistic
 data structures, et cetera.
+
+another example: when [inferring how likely it is
+that software is bug-free based on a finite set of
+tests](https://www.nist.gov/publications/software-testing-statistical-methods-preliminary-success-estimates-approaches-based-0),
+we are putting probability distributions on mathematically determined
+statements, assuming the software is deterministic.
 
 Is this ultimately rigorous in a decision theoretic sense? I don't think so, because the optimal computation would require proving something like an average-case hardness of approximation lower bound which is generally
 difficult.
