@@ -1,4 +1,4 @@
-Building on the framework in [Comment ranking algorithms](Comment-ranking-algorithms),
+Building on the framework in [Comment ranking formulas](Comment-ranking-formulas),
 if we add a new positive integer parameter called `max_unique_comments`, and we say that new comments are drawn uniformly at random from the set of unique comments with cardinality `max_unique_comments`, now users' experiences with a comment depend on comments they're previously seen. Using the Modified Bayes scoring system, we see the following results.
 Assume the comment section lasts for 24 hours, there are 10 visitors per hour, and the probability that a visitor makes a comment is 0.1.
 
