@@ -9,28 +9,11 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 # Contents
 
-## Formal science (precise abstract deductive reasoning)
-
-### Mathematics
-
-[Multivariate calculus](Multivariate-calculus)
-
-[Metric spaces](Metric-spaces)
-
-[Complex analysis](Complex-analysis)
-
-[Numerical analysis](Numerical-analysis)
-
-[Probability](Probability)
-* [Basic stochastic processes](Basic-stochastic-processes)
-
-[Analytic combinatorics](Analytic-combinatorics)
-
-### Computer science
+## Computer science
 
 [Kolmogorov complexity in computational complexity](Kolmogorov-complexity-in-computational-complexity)
 
-#### Distributed algorithms
+### Distributed algorithms
 
 [Fundamental distributed problems](Fundamental-distributed-problems)
 
