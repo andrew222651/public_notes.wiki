@@ -1,9 +1,5 @@
 🔮
 
-Bayesianism together with utility axioms makes evidential decision theory: <http://jonathanweisberg.org/pdf/VarietiesvF.pdf> or [Fundamental Theorem of Asset Pricing](https://en.wikipedia.org/wiki/Fundamental_theorem_of_asset_pricing)
-
-"To the Bayesian all things are Bayesian" -"I.J. Good"
-
 In statistics, the fundamental problem with the assumptions of Bayesianism is that computation is not free. If this causes sufficient difficulties, other methods are appropriate. Specifically, these steps have costs:
 * computational complexity of inference
 * writing down high-dimensional prior may be infeasible even if it theoretically
