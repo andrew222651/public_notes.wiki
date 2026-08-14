@@ -65,7 +65,7 @@ number of actual reviews. In other words, we imagine $C$ people have already
 reviewed the product, with an average rating of $m$, and do an average.
 
 Gaussian processes: Gaussian process prior on unknown function, normal noise.
-no MCMC required because everything's Gaussian?
+Exact inference takes $O(n^3)$ time.
 http://www.gaussianprocess.org/gpml/chapters/
 
 classification. unlike regression, the procedure generating labels is assumed
