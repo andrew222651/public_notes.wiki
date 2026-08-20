@@ -27,6 +27,7 @@ general heuristics
 * Schoenfeld, A.H. "Teaching problem-solving skills."
 * Ch. 1 of Larson, L. C. _Problem-solving through problems_.
 * if you're working from definitions try leveraging theory or vice versa
+* name and conquer
 
 Claude Shannon [suggests](http://www1.ece.neu.edu/~naderi/Claude%20Shannon.html)
   "try to restate [the problem] in just as many different forms as you can".
