@@ -30,11 +30,6 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 [Game Theory and Strategy by Philip Straffin](Game-Theory-and-Strategy-by-Philip-Straffin)
 
 
-## Engineering
-
-[Expressing confidence within a merge request](Expressing-confidence-within-a-merge-request)
-
-
 ## Other
 
 [Project ideas](Project-ideas)
