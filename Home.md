@@ -29,6 +29,8 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Game Theory and Strategy by Philip Straffin](Game-Theory-and-Strategy-by-Philip-Straffin)
 
+[Problem solving strategy in math and beyond](Problem-solving-strategy-in-math-and-beyond)
+
 
 ## Other
 
@@ -38,6 +40,4 @@ Recipes:
 * [Paleo meal-replacement shake recipes](Paleo-meal-replacement-shake-recipes)
 * [Paleo cereal recipe](Paleo-cereal-recipe)
 * [Italian sandwich bowl](Italian-sandwich-bowl)
-
-[Problem solving strategy in math and beyond](Problem-solving-strategy-in-math-and-beyond)
 
