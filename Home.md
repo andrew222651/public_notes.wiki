@@ -9,20 +9,9 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 # Contents
 
-## Computer science
+## Models
 
 [Kolmogorov complexity in computational complexity](Kolmogorov-complexity-in-computational-complexity)
-
-### Distributed algorithms
-
-[Fundamental distributed problems](Fundamental-distributed-problems)
-
-[Correctness of distributed algorithms](Correctness-of-distributed-algorithms)
-
-[Applications of distributed algorithms](Applications-of-distributed-algorithms)
-
-
-## Models
 
 [Statistics](Statistics)
 
@@ -42,21 +31,6 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 
 ## Engineering
-
-### Business (economic engineering)
-
-[Interviewing programmers](Interviewing-programmers)
-
-
-### Software development and IT in general
-
-[Database query API generation](Database-query-API-generation)
-
-[Postgres](Postgres)
-
-[Data modeling](Data-modeling)
-
-[UI graphics: Showing the next rectangle in a pile](Showing-the-next-rectangle-in-a-pile)
 
 [Expressing confidence within a merge request](Expressing-confidence-within-a-merge-request)
 
