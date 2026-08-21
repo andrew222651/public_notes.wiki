@@ -64,8 +64,7 @@ Since $K(n)\le \log n+2\log\log n+O(1)$, every total computable approximator sat
 \rho_A(n)=\Omega_A\!\left(\sqrt{\frac{n}{\log n}}\right).
 ```
 
-<details>
-<summary>Proof</summary>
+Proof:
 Choose $`y\in\{0,1\}^n`$ with $K(y)\ge n$. Then $A(y)\ge n/\rho_A(n)$. Let $x$ be the lexicographically first length-n string maximizing $A(x)$. Since $A$ is computable, $K(x)\le K(n)+O_A(1)$. Also $A(x)\ge A(y)$, while $A(x)\le \rho_A(n)K(x)$. Hence
 
 $$\frac{n}{\rho_A(n)}\le A(x)\le \rho_A(n)(K(n)+O_A(1)),$$
@@ -85,7 +84,8 @@ The sharper bound $\Omega_A(\sqrt{n/K(n)})$ can be much stronger on simple lengt
 ```
 
 for infinitely many $n$.
-</details>
+
+QED
 
 
 ## Uniform-average approximation of $K(x)$
