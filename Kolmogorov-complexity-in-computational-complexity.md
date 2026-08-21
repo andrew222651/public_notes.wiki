@@ -198,7 +198,7 @@ We must be able to define how good a computable approximation to Solomonoff's pr
 Given the above, we cannot use the usual framework of approximation algorithms. One
 option is given below.
 
-In Solomonoff's universal theory of induction, predictive performance on infinite binary streams $x \in \{0,1\}^\infty$ is measured by the cumulative squared error against an unknown computable environment $\mu$. For the incomputable universal prior $\mathbf m$, Solomonoff - Complexity-Based Induction Systems establishes that
+In Solomonoff's universal theory of induction, predictive performance on infinite binary streams $`x \in \{0, 1\}^\infty`$ is measured by the cumulative squared error against an unknown computable environment $\mu$. For the incomputable universal prior $\mathbf m$, Solomonoff - Complexity-Based Induction Systems establishes that
 
 ```math
 \sum_{t=1}^\infty \mathbb{E}_{x_{\lt t}\sim\mu} \left[\Big(\mathbf{m}(x_t = 1 \mid{} x_{\lt t}) - \mu(x_t = 1 \mid{} x_{\lt t}) \Big)^2\right] \le \frac{\ln{2}}{2} K(\mu).
