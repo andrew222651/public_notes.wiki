@@ -205,7 +205,7 @@ In Solomonoff's universal theory of induction, predictive performance on infinit
 ```
 
 This criterion is fundamental for three reasons:
-1. **Asymptotic convergence:** Because the infinite series converges to a finite bound, the instantaneous squared error must decay faster than $1/t$, guaranteeing that the conditional predictions converge almost surely to the true conditional probabilities $\mu(x_t=1\mid x_{\lt t})$.
+1. **Asymptotic convergence:** Because the infinite series converges to a finite bound, the instantaneous squared error must decay faster than $1/t$, guaranteeing that the conditional predictions converge to the true conditional probabilities $\mu(x_t=1\mid x_{\lt t})$.
 2. **Occam bound:** The total lifetime error is bounded strictly by the description complexity $K(\mu)$ of the environment; simpler regularities are learned rapidly.
 3. **Robustness:** Unlike horizon-dependent or one-step criteria, requiring finite cumulative error over the infinite horizon eliminates trivial static predictors without assuming prior knowledge of the sequence length.
 
@@ -215,33 +215,33 @@ Below we define the resource-bounded analog, show that trivial algorithms accumu
 
 Let $T: \mathbb N \to \mathbb N$ be a computable, monotone time bound per step.
 
-As in Hutter - Universal Artificial Intelligence, define the benchmark class $\mathcal M_T$ of $T$-time computable measures by
+As in Hutter - Universal Artificial Intelligence, define the benchmark class $𝓜_T$ of $T$-time computable measures by
 
 ```math
-\mathcal M_T = \left\{ \mu_p : p \in \{0,1\}^*, \; \forall t \ge 1, \; \forall x_{\lt t} \in \{0,1\}^{t-1}, \; \text{Time}\big(U(p, x_{\lt t})\big) \le T(t) \right\},
+𝓜_T = \left\{ \mu_p : p \in \{0,1\}^*, \; \forall t \ge 1, \; \forall x_{\lt t} \in \{0,1\}^{t-1}, \; \text{Time}\big(U(p, x_{\lt t})\big) \le T(t) \right\},
 ```
 
 where $p$ is a prefix-free program on $U$ of length $|p|$ computing the conditional distributions $\mu_p(x_t=1\mid x_{\lt t})$.
 
-Let $\mathcal A$ be the class of uniform, deterministic predictors $A$ computing $A(x_t=1\mid x_{\lt t}) \in [0,1]$ sequentially such that $\text{Time}(A(x_{\lt t})) \le O(t \cdot T(t))$.
+Let $𝓐$ be the class of uniform, deterministic predictors $A$ computing $A(x_t=1\mid x_{\lt t}) \in [0,1]$ sequentially such that $\text{Time}(A(x_{\lt t})) \le O(t \cdot T(t))$.
 
-For any predictor $A \in \mathcal A$ and environment $\mu \in \mathcal M_T$, the infinite-horizon cumulative error is
+For any predictor $A \in 𝓐$ and environment $\mu \in 𝓜_T$, the infinite-horizon cumulative error is
 
 ```math
-\mathcal E_\infty(A, \mu) = \sum_{t=1}^\infty \mathbb E_{x_{\lt t}\sim\mu}\left[\Big(A(x_t=1\mid x_{\lt t}) - \mu(x_t=1\mid x_{\lt t})\Big)^2\right].
+𝓔_\infty(A, \mu) = \sum_{t=1}^\infty \mathbb E_{x_{\lt t}\sim\mu}\left[\Big(A(x_t=1\mid x_{\lt t}) - \mu(x_t=1\mid x_{\lt t})\Big)^2\right].
 ```
 
-An algorithm $A^* \in \mathcal A$ is viable if for every $\mu_p \in \mathcal M_T$, $\mathcal E_\infty(A^*, \mu_p) \le C(p) < \infty$, where $C(p)$ depends on $|p|$ but not on the sequence length.
+An algorithm $A^* \in 𝓐$ is viable if for every $\mu_p \in 𝓜_T$, $𝓔_\infty(A^*, \mu_p) \le C(p) < \infty$, where $C(p)$ depends on $|p|$ but not on the sequence length.
 
 ### Divergence of the trivial predictor
 
-Let $A_{\text{triv}} \in \mathcal A$ be the static uniform predictor $A_{\text{triv}}(x_t=1\mid x_{\lt t}) = 1/2$ for all $t$.
+Let $A_{\text{triv}} \in 𝓐$ be the static uniform predictor $A_{\text{triv}}(x_t=1\mid x_{\lt t}) = 1/2$ for all $t$.
 
-**Theorem** The trivial predictor accumulates infinite cumulative error on simple deterministic environments in $\mathcal M_T$.
+**Theorem** The trivial predictor accumulates infinite cumulative error on simple deterministic environments in $𝓜_T$.
 
 Proof:
 
-Let $\mu_0 \in \mathcal M_T$ be the deterministic environment outputting $0^\infty$, so $\mu_0(x_t=1\mid x_{\lt t}) = 0$ for all $t$. The program generating $\mu_0$ has finite length $|p_0| = O(1)$ and runs in $O(1) \le T(t)$ time per step.
+Let $\mu_0 \in 𝓜_T$ be the deterministic environment outputting $0^\infty$, so $\mu_0(x_t=1\mid x_{\lt t}) = 0$ for all $t$. The program generating $\mu_0$ has finite length $|p_0| = O(1)$ and runs in $O(1) \le T(t)$ time per step.
 
 At every step $t$, the instantaneous error is
 
@@ -251,7 +251,7 @@ At every step $t$, the instantaneous error is
 
 Summing over all $t \ge 1$:
 
-$$\mathcal E_\infty(A_{\text{triv}}, \mu_0) = \sum_{t=1}^\infty \frac{1}{4} = \infty.$$
+$$𝓔_\infty(A_{\text{triv}}, \mu_0) = \sum_{t=1}^\infty \frac{1}{4} = \infty.$$
 
 Thus $A_{\text{triv}}$ fails the finite-error criterion.
 
@@ -260,58 +260,58 @@ QED
 
 ### Progressive mixture predictor $A^*$
 
-We construct $A^*$ by progressively activating longer programs from $\mathcal M_T$ as time increases.
+We construct $A^*$ by progressively activating longer programs from $𝓜_T$ as time increases.
 
 1. **Active hypothesis set:** At time step $t \ge 1$, define the active index set
 
   ```math
-  \mathcal M_T(t) = \left\{ q \in \{0,1\}^* : |q| \le \lfloor \log t \rfloor \text{ and } \mu_q \in \mathcal M_T \right\}.
+  𝓜_T(t) = \left\{ q \in \{0,1\}^* : |q| \le \lfloor \log t \rfloor \text{ and } \mu_q \in 𝓜_T \right\}.
   ```
 
 2. **Predictive distribution:** For $t=1$, set $A^*(x_1=1) = 1/2$. For $t \ge 2$, define, as in Levin - Universal Sequential Search Problems,
 
-   $$A^*(x_t=1\mid x_{\lt t}) = \frac{\sum_{q \in \mathcal M_T(t)} 2^{-|q|} \mu_q(x_{\lt t}1)}{\sum_{q \in \mathcal M_T(t)} 2^{-|q|} \mu_q(x_{\lt t})},$$
+   $$A^*(x_t=1\mid x_{\lt t}) = \frac{\sum_{q \in 𝓜_T(t)} 2^{-|q|} \mu_q(x_{\lt t}1)}{\sum_{q \in 𝓜_T(t)} 2^{-|q|} \mu_q(x_{\lt t})},$$
 
    where any program $q$ that fails to halt within $T(t)$ steps or outputs an invalid probability is assigned default output $1/2$.
 
 ### Complexity and computability
 
-**Theorem** The predictor $A^*$ belongs to class $\mathcal A$.
+**Theorem** The predictor $A^*$ belongs to class $𝓐$.
 
 <details>
 <summary>Proof</summary>
 The number of candidate programs of length at most $\lfloor \log t \rfloor$ is
 
-$$|\mathcal M_T(t)| \le \sum_{k=1}^{\lfloor \log t \rfloor} 2^k < 2^{\lfloor \log t \rfloor + 1} \le 2t.$$
+$$|𝓜_T(t)| \le \sum_{k=1}^{\lfloor \log t \rfloor} 2^k < 2^{\lfloor \log t \rfloor + 1} \le 2t.$$
 
 Simulating each active candidate for at most $T(t)$ steps gives
 
-$$\text{Time}\big(A^*(x_{\lt t})\big) \le |\mathcal M_T(t)| \cdot T(t) < 2t \cdot T(t) = O\big(t \cdot T(t)\big).$$
+$$\text{Time}\big(A^*(x_{\lt t})\big) \le |𝓜_T(t)| \cdot T(t) < 2t \cdot T(t) = O\big(t \cdot T(t)\big).$$
 
 If $T(t)$ is polynomial in $t$, $A^*$ runs in uniform polynomial time per step.
 </details>
 
 ### Finite error bound for $A^*$
 
-**Theorem** For every target environment $\mu_p \in \mathcal M_T$, the cumulative error of $A^*$ is finite and bounded by a function of $|p|$:
+**Theorem** For every target environment $\mu_p \in 𝓜_T$, the cumulative error of $A^*$ is finite and bounded by a function of $|p|$:
 
-$$\mathcal E_\infty(A^*, \mu_p) \le 2^{|p|} + \frac{\ln 2}{2} |p| < \infty.$$
+$$𝓔_\infty(A^*, \mu_p) \le 2^{|p|} + \frac{\ln 2}{2} |p| < \infty.$$
 
 Proof:
 
-Fix an arbitrary $\mu_p \in \mathcal M_T$ with program length $|p|$. Define the activation step $t_p = 2^{|p|}$. Decompose the total cumulative error into pre-activation and post-activation sums:
+Fix an arbitrary $\mu_p \in 𝓜_T$ with program length $|p|$. Define the activation step $t_p = 2^{|p|}$. Decompose the total cumulative error into pre-activation and post-activation sums:
 
 ```math
-\mathcal E_\infty(A^*, \mu_p) = \sum_{t=1}^{t_p - 1} \mathbb E_{\mu_p}\left[(A^*_t - \mu_{p,t})^2\right] + \sum_{t=t_p}^\infty \mathbb E_{\mu_p}\left[(A^*_t - \mu_{p,t})^2\right] = \mathcal E_{\text{pre}} + \mathcal E_{\text{post}}.
+𝓔_\infty(A^*, \mu_p) = \sum_{t=1}^{t_p - 1} \mathbb E_{\mu_p}\left[(A^*_t - \mu_{p,t})^2\right] + \sum_{t=t_p}^\infty \mathbb E_{\mu_p}\left[(A^*_t - \mu_{p,t})^2\right] = 𝓔_{\text{pre}} + 𝓔_{\text{post}}.
 ```
 
 1. **Pre-activation bound ($t < t_p$):**
    Since probabilities lie in $[0,1]$, $(A^*_t - \mu_{p,t})^2 \le 1$. Hence
 
-   $$\mathcal E_{\text{pre}} \le \sum_{t=1}^{t_p - 1} 1 = t_p - 1 = 2^{|p|} - 1.$$
+   $$𝓔_{\text{pre}} \le \sum_{t=1}^{t_p - 1} 1 = t_p - 1 = 2^{|p|} - 1.$$
 
 2. **Post-activation dominance ($t \ge t_p$):**
-   For all $t \ge t_p$, $|p| \le \lfloor \log t \rfloor$, so program $p$ is permanently included in $\mathcal M_T(t)$.
+   For all $t \ge t_p$, $|p| \le \lfloor \log t \rfloor$, so program $p$ is permanently included in $𝓜_T(t)$.
 
    For any finite horizon $N \ge t_p$, let $\xi(x_{t_p:N} \mid x_{\lt t_p}) = \prod_{t=t_p}^N A^*(x_t \mid x_{\lt t})$. By non-negativity of mixture terms,
 
@@ -326,14 +326,14 @@ Fix an arbitrary $\mu_p \in \mathcal M_T$ with program length $|p|$. Define the 
   We follow Solomonoff - Complexity-Based Induction Systems here.
   By Pinsker's inequality, $`(A^*(x_t=1\mid x_{\lt t}) - \mu_p(x_t=1\mid x_{\lt t}))^2 \le \frac{1}{2} D_{KL}(\mu_p(\cdot \mid x_{\lt t}) \,\|\, A^*(\cdot \mid x_{\lt t}))`$. Letting $N \to \infty$:
 
-   $$\mathcal E_{\text{post}} \le \frac{\ln 2}{2} |p|.$$
+   $$𝓔_{\text{post}} \le \frac{\ln 2}{2} |p|.$$
 
 3. **Total bound:**
    Summing both terms gives
 
-   $$\mathcal E_\infty(A^*, \mu_p) \le 2^{|p|} + \frac{\ln 2}{2} |p| < \infty.$$
+   $$𝓔_\infty(A^*, \mu_p) \le 2^{|p|} + \frac{\ln 2}{2} |p| < \infty.$$
 
-Since $|p|$ is finite, $`\mathcal E_\infty(A^*, \mu_p)`$ is finite for every $`\mu_p \in \mathcal M_T`$, which implies $`\lim_{t\to\infty} \mathbb E_{\mu_p}\left[(A^*(x_t=1\mid x_{\lt t}) - \mu_p(x_t=1\mid x_{\lt t}))^2\right] = 0`$.
+Since $|p|$ is finite, $`𝓔_\infty(A^*, \mu_p)`$ is finite for every $`\mu_p \in 𝓜_T`$, which implies $`\lim_{t\to\infty} \mathbb E_{\mu_p}\left[(A^*(x_t=1\mid x_{\lt t}) - \mu_p(x_t=1\mid x_{\lt t}))^2\right] = 0`$.
 
 QED
 
