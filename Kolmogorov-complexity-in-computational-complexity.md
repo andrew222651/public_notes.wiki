@@ -23,7 +23,7 @@ There is constant $\mu_n$-mass on very simple strings. For example, $\mu_n(0^n)=
 Consequently, $K(x)$ is usually linear in $n$ under $\mu_n$, but its normalized average is bounded away from 1. More precisely, there are constants $0<c<C<1$ such that
 
 ```math
-c\le \mathbb E_{x\sim\mu_n}\!\left[\frac{K(x)}{n}\right]\le C
+c\le 𝔼_{x\sim\mu_n}\!\left[\frac{K(x)}{n}\right]\le C
 ```
 
 for all sufficiently large $n$.
@@ -32,9 +32,9 @@ for all sufficiently large $n$.
 
 Let $s(x)\ge 0$ be a total computable score, such as running time, space usage, or approximation error for a computable target function. Let $S(n)=\max_{|x|=n}s(x)$. Then
 
-$$\mathbb E_{x\sim\mu_n}[s(x)]=\Theta(S(n)).$$
+$$𝔼_{x\sim\mu_n}[s(x)]=\Theta(S(n)).$$
 
-The upper bound is immediate. For the lower bound, let $x_n$ be the lexicographically first length-n string attaining $S(n)$. Since $s$ is computable, $x_n$ is computable from $n$, so $K(x_n)\le K(n)+O_s(1)$. Hence $\mu_n(x_n)=\Omega_s(1)$, and therefore $\mathbb E_{\mu_n}[s(x)]=\Omega_s(S(n))$.
+The upper bound is immediate. For the lower bound, let $x_n$ be the lexicographically first length-n string attaining $S(n)$. Since $s$ is computable, $x_n$ is computable from $n$, so $K(x_n)\le K(n)+O_s(1)$. Hence $\mu_n(x_n)=\Omega_s(1)$, and therefore $𝔼_{\mu_n}[s(x)]=\Omega_s(S(n))$.
 
 Equivalently, in unnormalized form,
 
@@ -93,7 +93,7 @@ QED
 Let $X_n$ be uniform on $`\{0,1\}^n`$. Approximating $K(x)$ by $|x|$ gives
 
 ```math
-\mathbb E_{X_n}\left[\max\left\{\frac{K(X_n)}{n},\frac{n}{K(X_n)}\right\}\right]=1+O\!\left(\frac{K(n)}{n}\right)=1+O\!\left(\frac{\log n}{n}\right).
+𝔼_{X_n}\left[\max\left\{\frac{K(X_n)}{n},\frac{n}{K(X_n)}\right\}\right]=1+O\!\left(\frac{K(n)}{n}\right)=1+O\!\left(\frac{\log n}{n}\right).
 ```
 
 The upper tail is harmless because $K(x)\le n+K(n)+O(1)$. The lower tail is controlled by the counting bound $\Pr[K(X_n)<n-d]\le 2^{-d+O(1)}$.
@@ -105,7 +105,7 @@ Thus returning the length is almost optimal under the uniform distribution, even
 Under $\mu_n$, returning the length has expected multiplicative ratio
 
 ```math
-\mathbb E_{x\sim\mu_n}\left[\max\left\{\frac{n}{K(x)},\frac{K(x)}{n}\right\}\right]=\Theta\!\left(\frac{n}{K(n)}\right).
+𝔼_{x\sim\mu_n}\left[\max\left\{\frac{n}{K(x)},\frac{K(x)}{n}\right\}\right]=\Theta\!\left(\frac{n}{K(n)}\right).
 ```
 
 The lower bound comes from the constant $\mu_n$-mass of strings such as $0^n$, whose complexity is $K(n)+O(1)$. The upper bound follows from $K(x)\ge K(n)-O(1)$ for every $|x|=n$, and $K(x)\le n+K(n)+O(1)$.
@@ -113,7 +113,7 @@ The lower bound comes from the constant $\mu_n$-mass of strings such as $0^n$, w
 More generally, for any length-only estimator $g(n)>0$,
 
 ```math
-\mathbb E_{x\sim\mu_n}\left[\max\left\{\frac{g(n)}{K(x)},\frac{K(x)}{g(n)}\right\}\right]=\Theta\!\left(\max\left\{\frac{g(n)}{K(n)},\frac{n}{g(n)}\right\}\right).
+𝔼_{x\sim\mu_n}\left[\max\left\{\frac{g(n)}{K(x)},\frac{K(x)}{g(n)}\right\}\right]=\Theta\!\left(\max\left\{\frac{g(n)}{K(n)},\frac{n}{g(n)}\right\}\right).
 ```
 
 If $K(n)$ were known, the optimal length-only choice would be $g(n)\asymp\sqrt{nK(n)}$, with expected ratio $\Theta(\sqrt{n/K(n)})$.
@@ -141,7 +141,7 @@ e_A^t(x)=\max\left\{\frac{A(x)}{K^t(x)},\frac{K^t(x)}{A(x)}\right\}-1
 is computable. Hence the universal average/worst-case equivalence applies:
 
 ```math
-\mathbb E_{\mu_n}[e_A^t(x)]=\Theta_A\!\left(\max_{|x|=n}e_A^t(x)\right).
+𝔼_{\mu_n}[e_A^t(x)]=\Theta_A\!\left(\max_{|x|=n}e_A^t(x)\right).
 ```
 
 Returning $n$ remains a $1+O(\log n/n)$ uniform-average approximation to $K^t(x)$, assuming $t$ allows direct printing. Under $\mu_n$, it need not be a constant-factor expected-ratio approximation: the string $0^n$ has constant $\mu_n$-mass and usually $K^t(0^n)=O(\log n)$, giving expected ratio at least $\Omega(n/\log n)$. Sharper bounds depend on how quickly short descriptions of $n$ can be decoded within the time bound $t$.
@@ -201,7 +201,7 @@ option is given below.
 In Solomonoff's universal theory of induction, predictive performance on infinite binary streams $`x \in \{0, 1\}^\infty`$ is measured by the cumulative squared error against an unknown computable environment $\mu$. For the incomputable universal prior $\mathbf m$, Solomonoff - Complexity-Based Induction Systems establishes that
 
 ```math
-\sum_{t=1}^\infty \mathbb{E}_{x_{\lt t}\sim\mu} \left[\Big(\mathbf{m}(x_t = 1 \mid{} x_{\lt t}) - \mu(x_t = 1 \mid{} x_{\lt t}) \Big)^2\right] \le \frac{\ln{2}}{2} K(\mu).
+\sum_{t=1}^\infty 𝔼_{x_{\lt t}\sim\mu} \left[\Big(\mathbf{m}(x_t = 1 \mid{} x_{\lt t}) - \mu(x_t = 1 \mid{} x_{\lt t}) \Big)^2\right] \le \frac{\ln{2}}{2} K(\mu).
 ```
 
 This criterion is fundamental for three reasons:
@@ -213,7 +213,7 @@ Below we define the resource-bounded analog, show that trivial algorithms accumu
 
 ### The resource-bounded induction setting
 
-Let $T: \mathbb N \to \mathbb N$ be a computable, monotone time bound per step.
+Let $T: 𝑁 \to 𝑁$ be a computable, monotone time bound per step.
 
 As in Hutter - Universal Artificial Intelligence, define the benchmark class $𝓜_T$ of $T$-time computable measures by
 
@@ -228,7 +228,7 @@ Let $𝓐$ be the class of uniform, deterministic predictors $A$ computing $A(x_
 For any predictor $A \in 𝓐$ and environment $\mu \in 𝓜_T$, the infinite-horizon cumulative error is
 
 ```math
-𝓔_\infty(A, \mu) = \sum_{t=1}^\infty \mathbb E_{x_{\lt t}\sim\mu}\left[\Big(A(x_t=1\mid x_{\lt t}) - \mu(x_t=1\mid x_{\lt t})\Big)^2\right].
+𝓔_\infty(A, \mu) = \sum_{t=1}^\infty 𝔼_{x_{\lt t}\sim\mu}\left[\Big(A(x_t=1\mid x_{\lt t}) - \mu(x_t=1\mid x_{\lt t})\Big)^2\right].
 ```
 
 An algorithm $A^* \in 𝓐$ is viable if for every $\mu_p \in 𝓜_T$, $𝓔_\infty(A^*, \mu_p) \le C(p) < \infty$, where $C(p)$ depends on $|p|$ but not on the sequence length.
@@ -246,7 +246,7 @@ Let $\mu_0 \in 𝓜_T$ be the deterministic environment outputting $0^\infty$, s
 At every step $t$, the instantaneous error is
 
 ```math
-\mathbb E_{\mu_0}\left[\Big(A_{\text{triv}}(x_t=1\mid x_{\lt t}) - \mu_0(x_t=1\mid x_{\lt t})\Big)^2\right] = \left(\frac{1}{2} - 0\right)^2 = \frac{1}{4}.
+𝔼_{\mu_0}\left[\Big(A_{\text{triv}}(x_t=1\mid x_{\lt t}) - \mu_0(x_t=1\mid x_{\lt t})\Big)^2\right] = \left(\frac{1}{2} - 0\right)^2 = \frac{1}{4}.
 ```
 
 Summing over all $t \ge 1$:
@@ -302,7 +302,7 @@ Proof:
 Fix an arbitrary $\mu_p \in 𝓜_T$ with program length $|p|$. Define the activation step $t_p = 2^{|p|}$. Decompose the total cumulative error into pre-activation and post-activation sums:
 
 ```math
-𝓔_\infty(A^*, \mu_p) = \sum_{t=1}^{t_p - 1} \mathbb E_{\mu_p}\left[(A^*_t - \mu_{p,t})^2\right] + \sum_{t=t_p}^\infty \mathbb E_{\mu_p}\left[(A^*_t - \mu_{p,t})^2\right] = 𝓔_{\text{pre}} + 𝓔_{\text{post}}.
+𝓔_\infty(A^*, \mu_p) = \sum_{t=1}^{t_p - 1} 𝔼_{\mu_p}\left[(A^*_t - \mu_{p,t})^2\right] + \sum_{t=t_p}^\infty 𝔼_{\mu_p}\left[(A^*_t - \mu_{p,t})^2\right] = 𝓔_{\text{pre}} + 𝓔_{\text{post}}.
 ```
 
 1. **Pre-activation bound ($t < t_p$):**
@@ -320,7 +320,7 @@ Fix an arbitrary $\mu_p \in 𝓜_T$ with program length $|p|$. Define the activa
    Taking logarithms and expectations under $\mu_p$ yields the conditional relative entropy bound
 
   ```math
-  \sum_{t=t_p}^N \mathbb E_{\mu_p}\left[ D_{KL}\Big(\mu_p(\cdot \mid x_{\lt t}) \,\|\, A^*(\cdot \mid x_{\lt t})\Big) \right] = \mathbb E_{\mu_p}\left[ \ln \frac{\mu_p(x_{t_p:N} \mid x_{\lt t_p})}{\xi(x_{t_p:N} \mid x_{\lt t_p})} \right] \le |p| \ln 2.
+  \sum_{t=t_p}^N 𝔼_{\mu_p}\left[ D_{KL}\Big(\mu_p(\cdot \mid x_{\lt t}) \,\|\, A^*(\cdot \mid x_{\lt t})\Big) \right] = 𝔼_{\mu_p}\left[ \ln \frac{\mu_p(x_{t_p:N} \mid x_{\lt t_p})}{\xi(x_{t_p:N} \mid x_{\lt t_p})} \right] \le |p| \ln 2.
   ```
 
   We follow Solomonoff - Complexity-Based Induction Systems here.
@@ -333,7 +333,7 @@ Fix an arbitrary $\mu_p \in 𝓜_T$ with program length $|p|$. Define the activa
 
    $$𝓔_\infty(A^*, \mu_p) \le 2^{|p|} + \frac{\ln 2}{2} |p| < \infty.$$
 
-Since $|p|$ is finite, $`𝓔_\infty(A^*, \mu_p)`$ is finite for every $`\mu_p \in 𝓜_T`$, which implies $`\lim_{t\to\infty} \mathbb E_{\mu_p}\left[(A^*(x_t=1\mid x_{\lt t}) - \mu_p(x_t=1\mid x_{\lt t}))^2\right] = 0`$.
+Since $|p|$ is finite, $`𝓔_\infty(A^*, \mu_p)`$ is finite for every $`\mu_p \in 𝓜_T`$, which implies $`\lim_{t\to\infty} 𝔼_{\mu_p}\left[(A^*(x_t=1\mid x_{\lt t}) - \mu_p(x_t=1\mid x_{\lt t}))^2\right] = 0`$.
 
 QED
 
