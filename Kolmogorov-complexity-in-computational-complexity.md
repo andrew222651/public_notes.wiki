@@ -324,7 +324,7 @@ Fix an arbitrary $\mu_p \in 𝓜_T$ with program length $|p|$. Define the activa
   ```
 
   We follow Solomonoff - Complexity-Based Induction Systems here.
-  By Pinsker's inequality, $`(A^*(x_t=1\mid x_{\lt t}) - \mu_p(x_t=1\mid x_{\lt t}))^2 \le \frac{1}{2} D_{KL}(\mu_p(\cdot \mid x_{\lt t}) \,\|\, A^*(\cdot \mid x_{\lt t}))`$. Letting $N \to \infty$:
+  By Pinsker's inequality, $`(A^*(x_t=1\mid x_{\lt t}) - \mu_p(x_t=1\mid x_{\lt t}))^2 \le \frac{1}{2} D_{KL}(\mu_p(\cdot \mid x_{\lt t}) \,\Vert\, A^*(\cdot \mid x_{\lt t}))`$. Letting $N \to \infty$:
 
    $$𝓔_{\text{post}} \le \frac{\ln 2}{2} |p|.$$
 
