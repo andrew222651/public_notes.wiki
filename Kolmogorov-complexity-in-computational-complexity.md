@@ -306,7 +306,7 @@ Fix an arbitrary $\mu_p \in 𝓜_T$ with program length $|p|$. Define the activa
 ```
 
 1. **Pre-activation bound ($t < t_p$):**
-   Since probabilities lie in $[0,1]$, $(A^*_t - \mu_{p,t})^2 \le 1$. Hence
+   Since probabilities lie in $[0,1]$, $`(A^*_t - \mu_{p,t})^2 \le 1`$. Hence
 
    $$𝓔_{\text{pre}} \le \sum_{t=1}^{t_p - 1} 1 = t_p - 1 = 2^{|p|} - 1.$$
 
