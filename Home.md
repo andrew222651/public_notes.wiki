@@ -19,6 +19,4 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Value of deduplication moderation for user submissions](Value-of-deduplication-moderation-for-user-submissions)
 
-[Belief aggregation with computational constraints](Belief-aggregation-with-computational-constraints)
-
 [Problem solving strategy in math and beyond](Problem-solving-strategy-in-math-and-beyond)
