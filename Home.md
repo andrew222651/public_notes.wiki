@@ -25,6 +25,4 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Ascending auction bidder strategy](Ascending-auction-bidder-strategy)
 
-[Game Theory and Strategy by Philip Straffin](Game-Theory-and-Strategy-by-Philip-Straffin)
-
 [Problem solving strategy in math and beyond](Problem-solving-strategy-in-math-and-beyond)
