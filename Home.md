@@ -21,6 +21,4 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 [Belief aggregation with computational constraints](Belief-aggregation-with-computational-constraints)
 
-[Ascending auction bidder strategy](Ascending-auction-bidder-strategy)
-
 [Problem solving strategy in math and beyond](Problem-solving-strategy-in-math-and-beyond)
