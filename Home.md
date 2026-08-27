@@ -16,5 +16,3 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 [Comment ranking formulas](Comment-ranking-formulas)
 
 [Value of deduplication moderation for user submissions](Value-of-deduplication-moderation-for-user-submissions)
-
-[Problem solving strategy in math and beyond](Problem-solving-strategy-in-math-and-beyond)
