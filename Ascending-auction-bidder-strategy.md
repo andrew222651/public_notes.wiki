@@ -1,3 +1,5 @@
+Last updated 2019
+
 Ascending auctions are a common mechanism for selling a set of products.
 The basics are covered in this video: <https://www.youtube.com/watch?v=oHkArtG9zO0>
 
