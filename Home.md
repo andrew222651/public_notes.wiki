@@ -11,8 +11,6 @@ Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_P
 
 ## Models
 
-[Kolmogorov complexity in computational complexity](Kolmogorov-complexity-in-computational-complexity)
-
 [Statistics](Statistics)
 
 [Uncertainty due to computational approximation in Bayesian inference](Uncertainty-due-to-computational-approximation-in-Bayesian-inference)
