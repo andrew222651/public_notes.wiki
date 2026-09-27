@@ -7,9 +7,4 @@ This work is dedicated to the public domain under CC0 1.0. To view a copy of thi
 Notesroll: [willpittman.net](https://willpittman.net:8080/index.php?title=Main_Page), [C2](http://wiki.c2.com/), [Xiangfeng Zhu](https://xzhu0027.gitbook.io/blog/)
 
 
-# Contents
-
-## Models
-
-[Uncertainty due to computational approximation in Bayesian inference](Uncertainty-due-to-computational-approximation-in-Bayesian-inference)
 
